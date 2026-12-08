@@ -3,10 +3,7 @@
 # 🛍️ UGC Video Kit
 ### One consistent AI persona · TikTok Shop clothing videos · planned with the H3 prompt library · rendered with Grok Imagine
 
-[![License: mixed](https://img.shields.io/badge/license-mixed%20(see%20SOURCES)-blue)](SOURCES.md)
-[![GitHub stars](https://img.shields.io/github/stars/Maliot100X/ugc-video-kit?style=flat&logo=github)](https://github.com/Maliot100X/ugc-video-kit/stargazers)
-[![Rendered with Grok Imagine](https://img.shields.io/badge/rendered%20with-Grok%20Imagine-black)](LINKS.md)
-[![Python 3.13](https://img.shields.io/badge/python-3.13-3776AB?logo=python&logoColor=white)](setup.sh)
+![License](https://img.shields.io/badge/license-mixed-blue) ![Grok Imagine](https://img.shields.io/badge/rendered%20with-Grok%20Imagine-black) ![Python](https://img.shields.io/badge/python-3.13-3776AB?logo=python&logoColor=white) ![TikTok Shop](https://img.shields.io/badge/TikTok-Shop-ff0050)
 
 </div>
 

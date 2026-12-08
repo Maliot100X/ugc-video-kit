@@ -12,7 +12,7 @@
 ## 🎬 Demo videos
 
 ### 🖤 lace_set_v2 — worn version (28.85 s)
-VIDEO_LACE_URL
+https://github.com/user-attachments/assets/6e6f7e3b-6d06-4252-a3d4-d75fa27f0883
 
 [![lace_set_v2 contact sheet](ugc-kit/samples/lace_set_v2/lace_set_v2_sheet.jpg)](ugc-kit/samples/lace_set_v2/lace_set_v2.mp4)
 
@@ -20,7 +20,7 @@ Hoodie hanger demo of the black lace set → palm over lens → black cut → ba
 **QC:** SyncNet 0 BAD (SEG02 0–3 s WEAK 4.37, offset 0) · identity SEG01 0.722 / SEG02 0.598 (just under the 0.60 gate) · 135 wpm · longest pause 0.94 s · -14.1 LUFS. [QC log](ugc-kit/samples/lace_set_v2/qc.md) · [Full-quality mp4](ugc-kit/samples/lace_set_v2/lace_set_v2.mp4)
 
 ### 👋 welcome_v1 — welcome video (20.1 s)
-VIDEO_WELCOME_URL
+https://github.com/user-attachments/assets/908e46e5-9d65-49fb-b66f-a5773fc176a7
 
 [![welcome_v1 contact sheet](ugc-kit/samples/welcome_v1/welcome_v1_sheet.jpg)](ugc-kit/samples/welcome_v1/welcome_v1.mp4)
 
@@ -28,7 +28,7 @@ Persona introduces her page and girls' clothing, 2 segments of ~10 s, captions v
 **Rating (user):** 50–60% — lip sync + movement; window and room good. [QC log](ugc-kit/samples/welcome_v1/qc.md) · [Full-quality mp4](ugc-kit/samples/welcome_v1/welcome_v1.mp4) · [No captions](ugc-kit/samples/welcome_v1/welcome_v1_nocaptions.mp4)
 
 ### 👗 outfit_change_v1 — hoodie → satin dress (27.7 s)
-VIDEO_OUTFIT_URL
+https://github.com/user-attachments/assets/a484e925-9a1f-4224-8dd9-b42a01869842
 
 [![outfit_change_v1 contact sheet](ugc-kit/samples/outfit_change_v1/outfit_change_v1_sheet.jpg)](ugc-kit/samples/outfit_change_v1/outfit_change_v1.mp4)
 

@@ -1,0 +1,78 @@
+{
+ "source_library": "/workspace/h3-prompt-journal/case-studies/2026-10-dance-motion-chain-library/dance-motion-chain-h3.md (Rev.1.14) + reports/BATCH5_单文件版_D002-D015.md",
+ "permission_level": "L1 (controlled adaptation: props swapped for lace set on hanger; force source, entry path and peak kept)",
+ "floor_layer": "calm breathing, soft knees, hair sways with every head move",
+ "used_chains": [
+  {
+   "id": "K139",
+   "segment": "SEG01",
+   "window": "0.6-2.4",
+   "use": "talking micro-activity on the hook, brow lift"
+  },
+  {
+   "id": "K166",
+   "segment": "SEG01",
+   "window": "2.4-5.4",
+   "use": "step in, hanger pushed toward lens until lace fills lower frame"
+  },
+  {
+   "id": "K169",
+   "segment": "SEG01",
+   "window": "2.4-5.4",
+   "use": "finger traces scalloped edge, eyes rise to lens first"
+  },
+  {
+   "id": "K137",
+   "segment": "SEG01",
+   "window": "5.4-8.4",
+   "use": "fingertips pinch the waistband, re-grip, gaze slides up (stretch demo)"
+  },
+  {
+   "id": "K248",
+   "segment": "SEG01",
+   "window": "8.4-11.0",
+   "use": "pinch-and-slide along a length (hair strand -> thin strap slider), gaze to fingers then flick to lens"
+  },
+  {
+   "id": "K349",
+   "segment": "SEG02",
+   "window": "0.3-3.0",
+   "use": "fingertip draws tiny strokes on the lace flower (self-pointing fingertips adapted to tracing)"
+  },
+  {
+   "id": "K170",
+   "segment": "SEG02",
+   "window": "3.0-6.0",
+   "use": "fingertip slides along the scalloped edge of the garment on the hanger (not on the body)"
+  },
+  {
+   "id": "K202",
+   "segment": "SEG02",
+   "window": "6.0-9.0",
+   "use": "one small tug on the lace band, springs back, gaze locks to lens"
+  },
+  {
+   "id": "K185",
+   "segment": "SEG02",
+   "window": "9.0-12.0",
+   "use": "step back and present the whole set held out beside her"
+  },
+  {
+   "id": "J9V8",
+   "segment": "SEG02",
+   "window": "12.0-15.0",
+   "use": "point down to the shop link, hand settles, held smile + nod (end hold)"
+  }
+ ],
+ "not_used_with_reason": {
+  "K22": "right hand holds the hanger at 0 s, hook is spoken + micro-expression",
+  "K320": "back turn banned for intimate-apparel compliance; K476 3/4 only",
+  "K170": "hands sliding down the body read as sexualized for lingerie; replaced by waistband touch",
+  "K280/K266": "no outfit change in plan A",
+  "K476": "no wearing segment in plan A",
+  "bed lay": "dropped: locked camera + bed behind her would need a back-turn; set shown up close in hand instead"
+ },
+ "hero": "SEG01 hero = lace to lens (K166); SEG02 hero = present whole set (K185)",
+ "rotations": 1,
+ "plan": "PLAN A (worn version refused by GenerateImage 4x): one continuous take chain, hoodie only, SEG02 chained from SEG01 last frame, no cut"
+}

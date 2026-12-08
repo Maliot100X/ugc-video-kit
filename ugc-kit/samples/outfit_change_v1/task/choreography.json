@@ -1,0 +1,27 @@
+{
+  "source_library": "/workspace/h3-prompt-journal/case-studies/2026-10-dance-motion-chain-library/dance-motion-chain-h3.md (Rev.1.14) + reports/BATCH5_单文件版_D002-D015.md",
+  "permission_level": "L1 (controlled adaptation: props/costume nouns swapped for dress/gloves, amplitude adapted; force source, entry path and peak kept)",
+  "floor_layer": "calm breathing, soft knees, weight settled, hair sways with every head move (sustained layer, not counted as a chain)",
+  "used_chains": [
+    {"id": "K139", "segment": "SEG01", "window": "0.0-2.6", "use": "talking micro-activity on the hook"},
+    {"id": "K185", "segment": "SEG01", "window": "2.6-5.4", "use": "item swings in first, free arm presents, head tilt (dress on hanger instead of board)"},
+    {"id": "K166", "segment": "SEG01", "window": "5.4-8.8", "use": "push the dress from chest toward the lens until it softens into the lower frame, smile blooms"},
+    {"id": "K169", "segment": "SEG01", "window": "6.6-8.8", "use": "pinch the fabric (strap/cowl) between thumb and index, eyes rise to lens first"},
+    {"id": "K242", "segment": "SEG01", "window": "8.8-11.8", "use": "sweep the item up beside the cheek turned toward the lens (glove instead of cup)"},
+    {"id": "K280", "segment": "SEG01", "window": "11.8-14.0", "use": "occluder in place over the lens = jump-cut cover for the outfit change"},
+    {"id": "K266", "segment": "SEG01", "window": "13.0-14.0", "use": "blur seam: dark out-of-focus fabric fills the frame, cut hidden in the blur"},
+    {"id": "K349", "segment": "SEG02", "window": "0.0-2.0", "use": "arms fall open to show the outfit (post-cut entry, reversed: from hips)"},
+    {"id": "K170", "segment": "SEG02", "window": "2.0-4.6", "use": "both hands slide down the fabric waist to hips, elbows flare"},
+    {"id": "K320", "segment": "SEG02", "window": "4.6-8.2", "use": "in-place back-turn, hair swings, look back, pivot to face lens (only rotation in the film)"},
+    {"id": "K248", "segment": "SEG02", "window": "8.2-11.0", "use": "pinch strand, slide down, tuck behind ear with gloved hand, gaze drops to fingers and flicks to lens"},
+    {"id": "K195", "segment": "SEG02", "window": "11.0-12.8", "use": "hand on chest, head tilt into smile, torso leans toward camera"},
+    {"id": "K74", "segment": "SEG02", "window": "12.8-14.0", "use": "wink then wide toothy smile held to the end"}
+  ],
+  "not_used_with_reason": {
+    "K22": "hook wave needs a free hand with five spread fingers; both hands hold product at 0 s (hook is spoken + micro-expression instead)",
+    "K202/K137": "covered by K170 smoothing; zero-repeat budget",
+    "K326": "pleated hem flip does not suit a bias-cut satin slip"
+  },
+  "hero": "G1 accent family: SEG01 hero = dress pushed to lens (K166); SEG02 hero = back-turn look-back (K320)",
+  "rotations": 1
+}

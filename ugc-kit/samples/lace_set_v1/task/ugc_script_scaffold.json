@@ -1,0 +1,133 @@
+{
+  "title": "black floral lace bralette and boyshort set: 30 s UGC draft",
+  "vertical": "fashion",
+  "product": {
+    "name": "black floral lace bralette and boyshort set",
+    "one_liner": ""
+  },
+  "platforms": [
+    "tiktok",
+    "reels",
+    "shorts"
+  ],
+  "aspect": "9:16",
+  "duration_s": 28,
+  "audience": "",
+  "presenter": {
+    "type": "ai_generated",
+    "description": ""
+  },
+  "hook": {
+    "type": "",
+    "text": "",
+    "why": ""
+  },
+  "style": "candid phone footage, natural light, realistic skin texture",
+  "shots": [
+    {
+      "id": 1,
+      "beat": "hook",
+      "start_s": 0,
+      "end_s": 2.0,
+      "visual": "[hook] what the viewer sees",
+      "camera": "handheld phone, eye level",
+      "caption": "AI-generated ad",
+      "voiceover": "",
+      "source": "image-to-video",
+      "prompt": {
+        "subject": "",
+        "action": "",
+        "setting": "",
+        "camera": "static handheld, slight sway",
+        "lighting": "",
+        "negative": ""
+      }
+    },
+    {
+      "id": 2,
+      "beat": "problem",
+      "start_s": 2.0,
+      "end_s": 6.6,
+      "visual": "[problem] what the viewer sees",
+      "camera": "handheld phone, eye level",
+      "caption": "",
+      "voiceover": "",
+      "source": "image-to-video",
+      "prompt": {
+        "subject": "",
+        "action": "",
+        "setting": "",
+        "camera": "static handheld, slight sway",
+        "lighting": "",
+        "negative": ""
+      }
+    },
+    {
+      "id": 3,
+      "beat": "demo",
+      "start_s": 6.6,
+      "end_s": 17.7,
+      "visual": "[demo] what the viewer sees",
+      "camera": "handheld phone, eye level",
+      "caption": "",
+      "voiceover": "",
+      "source": "image-to-video",
+      "prompt": {
+        "subject": "",
+        "action": "",
+        "setting": "",
+        "camera": "static handheld, slight sway",
+        "lighting": "",
+        "negative": ""
+      }
+    },
+    {
+      "id": 4,
+      "beat": "proof",
+      "start_s": 17.7,
+      "end_s": 24.2,
+      "visual": "[proof] what the viewer sees",
+      "camera": "handheld phone, eye level",
+      "caption": "",
+      "voiceover": "",
+      "source": "image-to-video",
+      "prompt": {
+        "subject": "",
+        "action": "",
+        "setting": "",
+        "camera": "static handheld, slight sway",
+        "lighting": "",
+        "negative": ""
+      }
+    },
+    {
+      "id": 5,
+      "beat": "cta",
+      "start_s": 24.2,
+      "end_s": 28,
+      "visual": "[cta] what the viewer sees",
+      "camera": "handheld phone, eye level",
+      "caption": "",
+      "voiceover": "",
+      "source": "image-to-video",
+      "prompt": {
+        "subject": "",
+        "action": "",
+        "setting": "",
+        "camera": "static handheld, slight sway",
+        "lighting": "",
+        "negative": ""
+      }
+    }
+  ],
+  "claims": [],
+  "cta": {
+    "text": "",
+    "on_screen": ""
+  },
+  "compliance": {
+    "ai_label": "AI-generated ad",
+    "platform_toggle": false,
+    "notes": []
+  }
+}

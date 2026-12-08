@@ -1,0 +1,87 @@
+{
+ "source_library": "/workspace/h3-prompt-journal/case-studies/2026-10-dance-motion-chain-library/dance-motion-chain-h3.md (Rev.1.14) + reports/BATCH5_单文件版_D002-D015.md",
+ "permission_level": "L1 (controlled adaptation: props swapped for lace set on hanger; force source, entry path and peak kept)",
+ "floor_layer": "calm breathing, soft knees, hair sways with every head move",
+ "used_chains": [
+  {
+   "id": "K139",
+   "segment": "SEG01",
+   "window": "0.6-2.4",
+   "use": "talking micro-activity on the hook, brow lift"
+  },
+  {
+   "id": "K166",
+   "segment": "SEG01",
+   "window": "2.4-5.4",
+   "use": "step in, hanger pushed toward lens until lace fills lower frame"
+  },
+  {
+   "id": "K169",
+   "segment": "SEG01",
+   "window": "2.4-5.4",
+   "use": "finger traces scalloped edge, eyes rise to lens first"
+  },
+  {
+   "id": "K137",
+   "segment": "SEG01",
+   "window": "5.4-8.4",
+   "use": "fingertips pinch the waistband, re-grip, gaze slides up (stretch demo)"
+  },
+  {
+   "id": "K248",
+   "segment": "SEG01",
+   "window": "8.4-11.0",
+   "use": "pinch-and-slide along a length (hair strand -> thin strap slider), gaze to fingers then flick to lens"
+  },
+  {
+   "id": "K280",
+   "segment": "SEG01",
+   "window": "11.0-14.0",
+   "use": "palm occluder over the lens = jump-cut cover for the outfit change"
+  },
+  {
+   "id": "K266",
+   "segment": "SEG01",
+   "window": "13.3-14.0",
+   "use": "dark seam hides the cut"
+  },
+  {
+   "id": "K349",
+   "segment": "SEG02",
+   "window": "0.4-2.4",
+   "use": "tiny self-pointing taps at collarbones, arms fall open (post-cut reveal)"
+  },
+  {
+   "id": "K130",
+   "segment": "SEG02",
+   "window": "2.4-5.0",
+   "use": "hand at shoulder, slides along (strap instead of hair), gaze to fingers then lens"
+  },
+  {
+   "id": "K476",
+   "segment": "SEG02",
+   "window": "5.0-8.6",
+   "use": "quarter turn to show the side, look back, return to front; no back view"
+  },
+  {
+   "id": "K202",
+   "segment": "SEG02",
+   "window": "8.6-11.6",
+   "use": "brush the waistband flat at the hip + one-centimetre tug"
+  },
+  {
+   "id": "J9V8",
+   "segment": "SEG02",
+   "window": "11.6-15.0",
+   "use": "point down to the shop link, hands back to hips, held smile + nod"
+  }
+ ],
+ "not_used_with_reason": {
+  "K320": "back view banned for intimate apparel",
+  "K170": "hands sliding down the body read as sexualized for lingerie",
+  "K22": "hanger in hand at 0 s"
+ },
+ "hero": "SEG01 hero = lace to lens (K166); SEG02 hero = quarter turn (K476)",
+ "rotations": 1,
+ "plan": "lace_set_v2 WORN: SEG01 hoodie hanger demo -> palm cover -> hard cut -> SEG02 from user-made try-on still (refs/seg2_start_crop.jpg)"
+}

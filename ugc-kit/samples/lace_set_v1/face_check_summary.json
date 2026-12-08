@@ -1,0 +1,45 @@
+{
+ "model": "buffalo_l",
+ "threshold_same": 0.28,
+ "threshold_likely": 0.2,
+ "refs": [
+  {
+   "name": "ref",
+   "path": "/workspace/ugc-kit/persona/ref.jpg",
+   "crop": null,
+   "detected": 1,
+   "n_faces": 1,
+   "pass": "640",
+   "det_score": 0.793,
+   "face_w": 301,
+   "face_h": 392,
+   "pitch": -7.9,
+   "yaw": -2.9,
+   "roll": -19.1,
+   "emb_norm": 18.74
+  }
+ ],
+ "ref_pairs": {},
+ "groups": {
+  "all": {
+   "n_images": 1,
+   "n_detected": 1,
+   "failed": [],
+   "vs_ref": {
+    "mean": 0.7346,
+    "min": 0.7346,
+    "max": 0.7346,
+    "n_same": 1,
+    "per_image": {
+     "seg2_start": 0.7346
+    }
+   },
+   "pairwise": {
+    "n_pairs": 0,
+    "mean": null,
+    "min": null,
+    "n_same": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,5182 @@
+[
+{
+"id": "K1",
+"cn": "双人跪撑驮负静持链",
+"en": "Partner kneeling-support \"carry\" static hold chain",
+"body": "floor / kneeling",
+"tag": "partner support/stretch",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2245",
+"film": "v01 \"Ayaka's Training Time\" (partner support/stretch, 10.4s, vertical)"
+},
+{
+"id": "K2",
+"cn": "俯卧天鹅垂帘链",
+"en": "Prone swan-neck / hanging-hair-curtain chain (micro-motion add-on)",
+"body": "hair, floor / kneeling",
+"tag": "micro-motion add-on",
+"dur": "2 beats",
+"src": "dance-motion-chain-h3.md:2251",
+"film": "v01 \"Ayaka's Training Time\" (partner support/stretch, 10.4s, vertical)"
+},
+{
+"id": "K3",
+"cn": "跪伏垂首启颜链",
+"en": "Kneeling bowed-head → face lifts up chain",
+"body": "head, floor / kneeling",
+"tag": "portrait/devout",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2262",
+"film": "v02 \"Saber White Gown\" (kneeling portrait, 9.6s, vertical)"
+},
+{
+"id": "K4",
+"cn": "腕系红绳过顶交叉链",
+"en": "Red-cord wrist, overhead crossed-arms chain",
+"body": "hands / gesture",
+"tag": "portrait/bound feeling",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2268",
+"film": "v02 \"Saber White Gown\" (kneeling portrait, 9.6s, vertical)"
+},
+{
+"id": "K5",
+"cn": "侧坐举拳宣誓链",
+"en": "Side-sit raised-fist oath chain",
+"body": "hands / gesture, floor / kneeling",
+"tag": "portrait/heroic",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2274",
+"film": "v02 \"Saber White Gown\" (kneeling portrait, 9.6s, vertical)"
+},
+{
+"id": "K6",
+"cn": "蹲伏触地蓄势链",
+"en": "Crouch-touch-ground gather-power chain",
+"body": "legs / feet, floor / kneeling",
+"tag": "Hero Action/source recreation",
+"dur": "2 beats",
+"src": "dance-motion-chain-h3.md:2285",
+"film": "v03 \"Saber Backbend Challenge\" (technical move / source recreation, 8.2s, 4K vertical)"
+},
+{
+"id": "K7",
+"cn": "贴墙下腰满弓链",
+"en": "Wall-supported backbend full-bow chain",
+"body": "full body",
+"tag": "Hero Action/technical peak",
+"dur": "8 beats",
+"src": "dance-motion-chain-h3.md:2291",
+"film": "v03 \"Saber Backbend Challenge\" (technical move / source recreation, 8.2s, 4K vertical)"
+},
+{
+"id": "K8",
+"cn": "蓝裙开场臂浪·三段抬臂+掩口偷笑链",
+"en": "Blue-dress opening arm wave: three-stage arm lift + hand-over-mouth giggle chain",
+"body": "face / expression, hands / gesture, clothing / fabric",
+"tag": "elegant/stage",
+"dur": "5 beats",
+"src": "dance-motion-chain-h3.md:2302",
+"film": "v04 \"Odette Outfit Change\" (3DCG/MMD-style outfit-change song & dance, 153.4s, horizontal)"
+},
+{
+"id": "K9",
+"cn": "背面指天迪斯科+扭胯走远链",
+"en": "From-behind point-to-sky disco + hip-twist walk-away chain",
+"body": "hands / gesture, legs / feet, hips / torso",
+"tag": "retro/back-view kill",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:2308",
+"film": "v04 \"Odette Outfit Change\" (3DCG/MMD-style outfit-change song & dance, 153.4s, horizontal)"
+},
+{
+"id": "K10",
+"cn": "鞠躬→心形手→低位爵士手→V字吐舌链",
+"en": "Bow → heart hands → low jazz hands → V-sign tongue-out chain",
+"body": "hands / gesture",
+"tag": "energetic/closing combo",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:2314",
+"film": "v04 \"Odette Outfit Change\" (3DCG/MMD-style outfit-change song & dance, 153.4s, horizontal)"
+},
+{
+"id": "K11",
+"cn": "遮面 peek-a-boo→惊吓爪→掌风 wave 链",
+"en": "Cover-face peek-a-boo → startle claws → palm-wind wave chain",
+"body": "hands / gesture",
+"tag": "cute/close-up",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2320",
+"film": "v04 \"Odette Outfit Change\" (3DCG/MMD-style outfit-change song & dance, 153.4s, horizontal)"
+},
+{
+"id": "K12",
+"cn": "聚光灯原地平转+背身收臂定格链",
+"en": "Spotlight in-place flat spin + back-turned arm-fold freeze chain",
+"body": "hands / gesture, spin / turn",
+"tag": "spin/extreme wide",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2326",
+"film": "v04 \"Odette Outfit Change\" (3DCG/MMD-style outfit-change song & dance, 153.4s, horizontal)"
+},
+{
+"id": "K13",
+"cn": "红高跟螺旋下沉→抱膝蹲→跪姿后弯链",
+"en": "Red-heel spiral sink → hug-knees squat → kneeling backbend chain",
+"body": "prop, legs / feet, floor / kneeling",
+"tag": "technical/floor",
+"dur": "5 beats",
+"src": "dance-motion-chain-h3.md:2332",
+"film": "v04 \"Odette Outfit Change\" (3DCG/MMD-style outfit-change song & dance, 153.4s, horizontal)"
+},
+{
+"id": "K14",
+"cn": "过顶交叉转身→背身 T 展→定妆头滚链",
+"en": "Overhead crossed arms turn → back-turned T-pose arms → styled head roll chain",
+"body": "head, hands / gesture, spin / turn",
+"tag": "closing/freeze",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2338",
+"film": "v04 \"Odette Outfit Change\" (3DCG/MMD-style outfit-change song & dance, 153.4s, horizontal)"
+},
+{
+"id": "K15",
+"cn": "指背拂额·初醒式撩发链",
+"en": "Back-of-finger brush forehead · waking-up hair-lift chain",
+"body": "hair, hands / gesture",
+"tag": "gentle/wind cooperation",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:2349",
+"film": "v05 \"Summer Is Over\" (live cosplay, seaside mood, 16.1s, vertical)"
+},
+{
+"id": "K16",
+"cn": "海风横甩·剪影怅望链",
+"en": "Sea-wind side toss · silhouette wistful-gaze chain",
+"body": "face / expression",
+"tag": "melancholy/backlight",
+"dur": "2 beats",
+"src": "dance-motion-chain-h3.md:2355",
+"film": "v05 \"Summer Is Over\" (live cosplay, seaside mood, 16.1s, vertical)"
+},
+{
+"id": "K17",
+"cn": "慢拢发离颈·忧郁提拉链",
+"en": "Slow hair-gather off neck · melancholy zipper chain",
+"body": "hair, clothing / fabric",
+"tag": "slow motion/melancholy",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2361",
+"film": "v05 \"Summer Is Over\" (live cosplay, seaside mood, 16.1s, vertical)"
+},
+{
+"id": "K18",
+"cn": "顽皮摇头弹发+抓发藏脸链",
+"en": "Playful head-shake hair bounce + grab-hair hide-face chain (happy → shy)",
+"body": "hair, head",
+"tag": "happy→shy",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2367",
+"film": "v05 \"Summer Is Over\" (live cosplay, seaside mood, 16.1s, vertical)"
+},
+{
+"id": "K19",
+"cn": "猫爪拳贴颊·wink 发言链",
+"en": "Cat-paw fist against cheek · wink talking chain",
+"body": "face / expression, hands / gesture",
+"tag": "cute/selfie",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:2378",
+"film": "v06 \"Ju Fufu\" (live cosplay, selfie fast cut, 27.6s, vertical)"
+},
+{
+"id": "K20",
+"cn": "草叶叼唇·deadpan 到破功链",
+"en": "Grass blade in lips · deadpan to breaking chain",
+"body": "face / expression, prop",
+"tag": "contrast-cute/prop",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:2384",
+"film": "v06 \"Ju Fufu\" (live cosplay, selfie fast cut, 27.6s, vertical)"
+},
+{
+"id": "K21",
+"cn": "摇镜拾雏菊·花瓣贴脸链",
+"en": "Camera shake pick-up daisy · petal against face chain",
+"body": "prop, camera / transition",
+"tag": "prop/camera geometry",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:2390",
+"film": "v06 \"Ju Fufu\" (live cosplay, selfie fast cut, 27.6s, vertical)"
+},
+{
+"id": "K22",
+"cn": "\"哇\"声张爪迎镜·指 wiggle 链",
+"en": "\"Wow\" open-claw greet-the-lens · finger wiggle chain",
+"body": "hands / gesture",
+"tag": "energetic/greeting",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:2396",
+"film": "v06 \"Ju Fufu\" (live cosplay, selfie fast cut, 27.6s, vertical)"
+},
+{
+"id": "K23",
+"cn": "狐耳写真链·盘坐 V 字手三连",
+"en": "Fox-ear portrait chain · cross-legged V-sign hands triple",
+"body": "hands / gesture",
+"tag": "AIGC/portrait · big-pose locked",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2406",
+"film": "v06 \"Ju Fufu\" (live cosplay, selfie fast cut, 27.6s, vertical)"
+},
+{
+"id": "K24",
+"cn": "狐耳写真链·绿酒瓶三连",
+"en": "Fox-ear portrait chain · green wine bottle triple",
+"body": "prop",
+"tag": "AIGC/portrait · prop chain",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:2412",
+"film": "v06 \"Ju Fufu\" (live cosplay, selfie fast cut, 27.6s, vertical)"
+},
+{
+"id": "K25",
+"cn": "走廊应援交叉跳步定格链",
+"en": "Corridor cheer cross-jump-step freeze chain",
+"body": "legs / feet",
+"tag": "energetic/single-frame reverse",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:2421",
+"film": "v06 \"Ju Fufu\" (live cosplay, selfie fast cut, 27.6s, vertical)"
+},
+{
+"id": "K26",
+"cn": "沙发高跟腿链(两景)",
+"en": "Sofa high-heel legs chain (two scenes)",
+"body": "prop, legs / feet",
+"tag": "lazy/leg line",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2432",
+"film": "v07 \"Good Girl — Vivian (test)\" (vampire portrait fast cut, 60.6s, vertical)"
+},
+{
+"id": "K27",
+"cn": "白床交叠蹭脚链",
+"en": "White bed crossed rubbing-feet chain (lazy)",
+"body": "legs / feet",
+"tag": "lazy",
+"dur": "2 beats",
+"src": "dance-motion-chain-h3.md:2438",
+"film": "v07 \"Good Girl — Vivian (test)\" (vampire portrait fast cut, 60.6s, vertical)"
+},
+{
+"id": "K28",
+"cn": "枕上转醒链",
+"en": "Waking-up on pillow chain (soft-focus narrative)",
+"body": "full body",
+"tag": "soft-focus narrative",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2444",
+"film": "v07 \"Good Girl — Vivian (test)\" (vampire portrait fast cut, 60.6s, vertical)"
+},
+{
+"id": "K29",
+"cn": "领结宝石微调链",
+"en": "Bow-tie gem adjustment chain (detail micro-motion)",
+"body": "full body",
+"tag": "detail micro-motion",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2450",
+"film": "v07 \"Good Girl — Vivian (test)\" (vampire portrait fast cut, 60.6s, vertical)"
+},
+{
+"id": "K30",
+"cn": "烛光捧杯链",
+"en": "Candlelight cup-holding chain (warm tone)",
+"body": "hands / gesture, prop",
+"tag": "warm tone",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2456",
+"film": "v07 \"Good Girl — Vivian (test)\" (vampire portrait fast cut, 60.6s, vertical)"
+},
+{
+"id": "K31",
+"cn": "玫瑰贴唇链",
+"en": "Rose to lips chain",
+"body": "prop",
+"tag": "romantic/prop",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2462",
+"film": "v07 \"Good Girl — Vivian (test)\" (vampire portrait fast cut, 60.6s, vertical)"
+},
+{
+"id": "K32",
+"cn": "\"十年后\"时间跳跃链",
+"en": "\"Ten years later\" time-jump chain",
+"body": "legs / feet",
+"tag": "edit structure/meme",
+"dur": "2 beats",
+"src": "dance-motion-chain-h3.md:2468",
+"film": "v07 \"Good Girl — Vivian (test)\" (vampire portrait fast cut, 60.6s, vertical)"
+},
+{
+"id": "K33",
+"cn": "分帘拨呆毛链",
+"en": "Part-curtain flick ahoge chain (soft-cute)",
+"body": "hair",
+"tag": "soft-cute",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:2479",
+"film": "v08 \"Verina\" (Wuthering Waves Verina cos, atmosphere portrait, 75.0s, vertical)"
+},
+{
+"id": "K34",
+"cn": "沙发慵懒腿链(两段)",
+"en": "Sofa lazy legs chain (two parts) (lazy)",
+"body": "legs / feet",
+"tag": "lazy",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:2485",
+"film": "v08 \"Verina\" (Wuthering Waves Verina cos, atmosphere portrait, 75.0s, vertical)"
+},
+{
+"id": "K35",
+"cn": "饼干轻咬眨眼链",
+"en": "Cookie small-bite blink chain (sweet)",
+"body": "face / expression, prop",
+"tag": "sweet",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2491",
+"film": "v08 \"Verina\" (Wuthering Waves Verina cos, atmosphere portrait, 75.0s, vertical)"
+},
+{
+"id": "K36",
+"cn": "风拢发托腮链",
+"en": "Wind-gathered hair, chin-on-hand chain (atmosphere)",
+"body": "hair, head, hands / gesture",
+"tag": "atmosphere",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2497",
+"film": "v08 \"Verina\" (Wuthering Waves Verina cos, atmosphere portrait, 75.0s, vertical)"
+},
+{
+"id": "K37",
+"cn": "拂面遮眼挥手链(两景)",
+"en": "Face-brush eye-cover wave chain (two scenes) (charming)",
+"body": "face / expression, hands / gesture",
+"tag": "charming",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2503",
+"film": "v08 \"Verina\" (Wuthering Waves Verina cos, atmosphere portrait, 75.0s, vertical)"
+},
+{
+"id": "K38",
+"cn": "慵懒腿脚三景链",
+"en": "Lazy legs and feet three-scene chain (lazy)",
+"body": "legs / feet",
+"tag": "lazy",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:2509",
+"film": "v08 \"Verina\" (Wuthering Waves Verina cos, atmosphere portrait, 75.0s, vertical)"
+},
+{
+"id": "K39",
+"cn": "咖啡舔唇-wink 收尾链",
+"en": "Coffee lip-lick - wink closing chain (slightly charming)",
+"body": "face / expression",
+"tag": "slightly charming",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2515",
+"film": "v08 \"Verina\" (Wuthering Waves Verina cos, atmosphere portrait, 75.0s, vertical)"
+},
+{
+"id": "K40",
+"cn": "开场双掌弹跳+错位指天拳托链",
+"en": "Opening double-palm bounce + offset point-to-sky fist-support chain",
+"body": "hands / gesture",
+"tag": "sweet · duo",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2527",
+"film": "v09 \"Two Cool Sisters Collab\" (duo mirror sweet dance, 14.9s, vertical)"
+},
+{
+"id": "K41",
+"cn": "对靠转身回眸链",
+"en": "Back-to-back turn look-back chain",
+"body": "head, spin / turn",
+"tag": "sweet · duo",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:2533",
+"film": "v09 \"Two Cool Sisters Collab\" (duo mirror sweet dance, 14.9s, vertical)"
+},
+{
+"id": "K42",
+"cn": "指天摇摆+胸前比心链",
+"en": "Point-to-sky sway + chest-level heart chain",
+"body": "hands / gesture, hips / torso",
+"tag": "sweet · duo",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:2539",
+"film": "v09 \"Two Cool Sisters Collab\" (duo mirror sweet dance, 14.9s, vertical)"
+},
+{
+"id": "K43",
+"cn": "摆臂推掌-脸侧摆掌-镜像 OK 环眼链",
+"en": "Swing-arm push palm - face-side swaying palm - mirrored OK-circle eye chain",
+"body": "face / expression, hands / gesture, hips / torso",
+"tag": "sweet · duo",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:2545",
+"film": "v09 \"Two Cool Sisters Collab\" (duo mirror sweet dance, 14.9s, vertical)"
+},
+{
+"id": "K44",
+"cn": "合手弹腕开场链",
+"en": "Joined-hands wrist bounce opening chain (cute)",
+"body": "hands / gesture",
+"tag": "cute",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2556",
+"film": "v10 \"Please Pick Xishi~\" (modern school-style solo otaku dance, 32.7s, 4K vertical)"
+},
+{
+"id": "K45",
+"cn": "对角举臂后踢小跳链",
+"en": "Diagonal arm raise, back-kick small hop chain (energetic)",
+"body": "hands / gesture, legs / feet",
+"tag": "energetic",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2562",
+"film": "v10 \"Please Pick Xishi~\" (modern school-style solo otaku dance, 32.7s, 4K vertical)"
+},
+{
+"id": "K46",
+"cn": "顶胯侧身框脸展示链",
+"en": "Hip pop, side-on face-frame showcase chain (cute)",
+"body": "hips / torso",
+"tag": "cute",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:2568",
+"film": "v10 \"Please Pick Xishi~\" (modern school-style solo otaku dance, 32.7s, 4K vertical)"
+},
+{
+"id": "K47",
+"cn": "背身平转甩发链",
+"en": "Back-turned flat spin with hair toss chain",
+"body": "hair, spin / turn",
+"tag": "film's only big spin · at 1/3 progress",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:2574",
+"film": "v10 \"Please Pick Xishi~\" (modern school-style solo otaku dance, 32.7s, 4K vertical)"
+},
+{
+"id": "K48",
+"cn": "行进冲拳托腮接侧踢展臂链",
+"en": "Traveling punch, chin-support, then side kick + open arms chain (energetic)",
+"body": "head, hands / gesture, legs / feet",
+"tag": "energetic",
+"dur": "8 beats",
+"src": "dance-motion-chain-h3.md:2580",
+"film": "v10 \"Please Pick Xishi~\" (modern school-style solo otaku dance, 32.7s, 4K vertical)"
+},
+{
+"id": "K49",
+"cn": "收尾双横杠比心谢幕链",
+"en": "Closing double horizontal-bar heart, curtain-call chain",
+"body": "hands / gesture",
+"tag": "cute · at ending",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:2586",
+"film": "v10 \"Please Pick Xishi~\" (modern school-style solo otaku dance, 32.7s, 4K vertical)"
+},
+{
+"id": "K50",
+"cn": "进场高踢接抱臂横移链",
+"en": "Entry high kick → crossed-arms side shuffle chain (fresh)",
+"body": "hands / gesture, legs / feet",
+"tag": "fresh",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:2597",
+"film": "v11 \"I Got Your Back\" (K-pop Japanese-TV debut stage group dance, 154.3s, horizontal)"
+},
+{
+"id": "K51",
+"cn": "屋顶手比划链",
+"en": "Rooftop hand-gesture chain (cute)",
+"body": "hands / gesture",
+"tag": "cute",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2603",
+"film": "v11 \"I Got Your Back\" (K-pop Japanese-TV debut stage group dance, 154.3s, horizontal)"
+},
+{
+"id": "K52",
+"cn": "收音机跳步展臂链",
+"en": "Radio-style jump step with open arms chain (retro vitality)",
+"body": "hands / gesture, legs / feet",
+"tag": "retro vitality",
+"dur": "8 beats",
+"src": "dance-motion-chain-h3.md:2609",
+"film": "v11 \"I Got Your Back\" (K-pop Japanese-TV debut stage group dance, 154.3s, horizontal)"
+},
+{
+"id": "K53",
+"cn": "背身甩发转身冲拳链",
+"en": "Back-turned hair toss, turn, punch chain (turn accent)",
+"body": "hair, spin / turn",
+"tag": "turn accent",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2615",
+"film": "v11 \"I Got Your Back\" (K-pop Japanese-TV debut stage group dance, 154.3s, horizontal)"
+},
+{
+"id": "K54",
+"cn": "深蹲横摆大扫臂链",
+"en": "Deep-squat side sway with big sweeping arms chain",
+"body": "hands / gesture, legs / feet, hips / torso",
+"tag": "groove · verse-2 signature",
+"dur": "8 beats",
+"src": "dance-motion-chain-h3.md:2621",
+"film": "v11 \"I Got Your Back\" (K-pop Japanese-TV debut stage group dance, 154.3s, horizontal)"
+},
+{
+"id": "K55",
+"cn": "交替甩臂下压步链",
+"en": "Alternating arm swings with pressing steps chain",
+"body": "hands / gesture, legs / feet",
+"tag": "main chorus chain · reused in both choruses",
+"dur": "8 beats",
+"src": "dance-motion-chain-h3.md:2627",
+"film": "v11 \"I Got Your Back\" (K-pop Japanese-TV debut stage group dance, 154.3s, horizontal)"
+},
+{
+"id": "K56",
+"cn": "肩拍推掌原地转回眸链",
+"en": "Shoulder-tap push palm, in-place turn look-back chain (final climax)",
+"body": "head, hands / gesture, spin / turn",
+"tag": "final climax",
+"dur": "8 beats",
+"src": "dance-motion-chain-h3.md:2633",
+"film": "v11 \"I Got Your Back\" (K-pop Japanese-TV debut stage group dance, 154.3s, horizontal)"
+},
+{
+"id": "K57",
+"cn": "猫爪翻腕摆掌链",
+"en": "Cat-paw wrist-flip swaying palm chain (soft-cute)",
+"body": "hands / gesture, hips / torso",
+"tag": "soft-cute",
+"dur": "8 beats",
+"src": "dance-motion-chain-h3.md:2644",
+"film": "v12 \"Rely on Big Sister\" (multi-scene outfit-change gesture dance + mood beat, 72.0s, vertical)"
+},
+{
+"id": "K58",
+"cn": "比心托掌转指链",
+"en": "Heart hands supporting palm, finger turn chain (sweet)",
+"body": "hands / gesture, spin / turn",
+"tag": "sweet",
+"dur": "8 beats",
+"src": "dance-motion-chain-h3.md:2650",
+"film": "v12 \"Rely on Big Sister\" (multi-scene outfit-change gesture dance + mood beat, 72.0s, vertical)"
+},
+{
+"id": "K59",
+"cn": "指脸颊握拳托腮链",
+"en": "Point cheek, fist chin-support chain (girl-next-door sweet)",
+"body": "head, hands / gesture",
+"tag": "girl-next-door sweet",
+"dur": "8 beats",
+"src": "dance-motion-chain-h3.md:2656",
+"film": "v12 \"Rely on Big Sister\" (multi-scene outfit-change gesture dance + mood beat, 72.0s, vertical)"
+},
+{
+"id": "K60",
+"cn": "卡点换装扫臂链",
+"en": "Beat-synced outfit-change sweeping arm chain",
+"body": "hands / gesture, clothing / fabric",
+"tag": "edit structure · film skeleton",
+"dur": "2 beats × 8 sets",
+"src": "dance-motion-chain-h3.md:2662",
+"film": "v12 \"Rely on Big Sister\" (multi-scene outfit-change gesture dance + mood beat, 72.0s, vertical)"
+},
+{
+"id": "K61",
+"cn": "海崖回眸甩发链",
+"en": "Sea-cliff look-back hair toss chain",
+"body": "hair, head",
+"tag": "atmospheric · at ending",
+"dur": "8 beats",
+"src": "dance-motion-chain-h3.md:2668",
+"film": "v12 \"Rely on Big Sister\" (multi-scene outfit-change gesture dance + mood beat, 72.0s, vertical)"
+},
+{
+"id": "K62",
+"cn": "盘腿双 V 喵语链",
+"en": "Cross-legged double-V cat-speak chain (cute)",
+"body": "full body",
+"tag": "cute",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2679",
+"film": "v13 \"I'm Yinyue❤\" (AIGC cute posing, 18.1s, vertical)"
+},
+{
+"id": "K63",
+"cn": "伸腿双猫爪链",
+"en": "Leg-stretch double cat-paw chain (cute)",
+"body": "hands / gesture, legs / feet",
+"tag": "cute",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:2685",
+"film": "v13 \"I'm Yinyue❤\" (AIGC cute posing, 18.1s, vertical)"
+},
+{
+"id": "K64",
+"cn": "桌沿托腮递葫芦链",
+"en": "Table-edge chin-support hand-over gourd chain (playful)",
+"body": "head, hands / gesture, prop",
+"tag": "playful",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2691",
+"film": "v13 \"I'm Yinyue❤\" (AIGC cute posing, 18.1s, vertical)"
+},
+{
+"id": "K65",
+"cn": "赤足悬摆链",
+"en": "Bare-foot dangling swing chain (detail)",
+"body": "legs / feet",
+"tag": "detail",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2697",
+"film": "v13 \"I'm Yinyue❤\" (AIGC cute posing, 18.1s, vertical)"
+},
+{
+"id": "K66",
+"cn": "抱膝低头抱葫芦链",
+"en": "Hug-knees bowed-head hugging gourd chain (healing)",
+"body": "head, prop, legs / feet",
+"tag": "healing",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:2703",
+"film": "v13 \"I'm Yinyue❤\" (AIGC cute posing, 18.1s, vertical)"
+},
+{
+"id": "K67",
+"cn": "举脸比心链",
+"en": "Heart hands raised to face chain (sweet)",
+"body": "hands / gesture",
+"tag": "sweet",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2714",
+"film": "v14 \"Event Fan-cam\" (live event, 11.6s, vertical)"
+},
+{
+"id": "K68",
+"cn": "收心垂手羞立链",
+"en": "Lower-the-heart, drop-hands shy stand chain (sweet)",
+"body": "hands / gesture",
+"tag": "sweet",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:2720",
+"film": "v14 \"Event Fan-cam\" (live event, 11.6s, vertical)"
+},
+{
+"id": "K69",
+"cn": "持心缓降收势链",
+"en": "Holding heart, slow lowering closing chain (sweet)",
+"body": "hands / gesture",
+"tag": "sweet",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:2726",
+"film": "v14 \"Event Fan-cam\" (live event, 11.6s, vertical)"
+},
+{
+"id": "K70",
+"cn": "掌花掩口飞扑链",
+"en": "Palm-flower cover-mouth pounce chain (alluring)",
+"body": "hands / gesture, prop",
+"tag": "alluring",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2737",
+"film": "v15 \"Qipao Night Scene\" (AIGC qipao night dance, 16.8s, vertical)"
+},
+{
+"id": "K71",
+"cn": "下扫交叉滚腕链",
+"en": "Downward sweep, crossed rolling wrists chain (dance)",
+"body": "full body",
+"tag": "dance",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2743",
+"film": "v15 \"Qipao Night Scene\" (AIGC qipao night dance, 16.8s, vertical)"
+},
+{
+"id": "K72",
+"cn": "举肘翘胯健身操链",
+"en": "Elbow-raise hip-cock aerobics chain (cool)",
+"body": "hands / gesture, hips / torso",
+"tag": "cool",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2749",
+"film": "v15 \"Qipao Night Scene\" (AIGC qipao night dance, 16.8s, vertical)"
+},
+{
+"id": "K73",
+"cn": "猫爪击掌回眸链",
+"en": "Cat-paw high-five look-back chain (alluring)",
+"body": "head, hands / gesture",
+"tag": "alluring",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2755",
+"film": "v15 \"Qipao Night Scene\" (AIGC qipao night dance, 16.8s, vertical)"
+},
+{
+"id": "K74",
+"cn": "特写眨眼收束链",
+"en": "Close-up blink closing chain (sweet)",
+"body": "face / expression",
+"tag": "sweet",
+"dur": "2 beats",
+"src": "dance-motion-chain-h3.md:2761",
+"film": "v15 \"Qipao Night Scene\" (AIGC qipao night dance, 16.8s, vertical)"
+},
+{
+"id": "K75",
+"cn": "交替高踢开场链",
+"en": "Alternating high-kick opening chain (otaku dance)",
+"body": "legs / feet",
+"tag": "otaku dance",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2772",
+"film": "v16 \"Nyaruko: Crawling with Love! W\" (otaku-dance cover, 97.8s, 4:3)"
+},
+{
+"id": "K76",
+"cn": "转体前伸链",
+"en": "Turn and reach-forward chain (otaku dance)",
+"body": "spin / turn",
+"tag": "otaku dance",
+"dur": "2 beats",
+"src": "dance-motion-chain-h3.md:2778",
+"film": "v16 \"Nyaruko: Crawling with Love! W\" (otaku-dance cover, 97.8s, 4:3)"
+},
+{
+"id": "K77",
+"cn": "横移交叉开链",
+"en": "Side-shuffle cross-open chain (can travel)",
+"body": "full body",
+"tag": "can travel",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2784",
+"film": "v16 \"Nyaruko: Crawling with Love! W\" (otaku-dance cover, 97.8s, 4:3)"
+},
+{
+"id": "K78",
+"cn": "背身甩发回转链",
+"en": "Back-turned hair toss, turn back chain (hair toss)",
+"body": "hair, spin / turn",
+"tag": "hair toss",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2790",
+"film": "v16 \"Nyaruko: Crawling with Love! W\" (otaku-dance cover, 97.8s, 4:3)"
+},
+{
+"id": "K79",
+"cn": "变身双马尾链",
+"en": "Transformation double-ponytail chain (transformation meme)",
+"body": "hair",
+"tag": "transformation meme",
+"dur": "2 beats",
+"src": "dance-motion-chain-h3.md:2796",
+"film": "v16 \"Nyaruko: Crawling with Love! W\" (otaku-dance cover, 97.8s, 4:3)"
+},
+{
+"id": "K80",
+"cn": "双马尾甩转链",
+"en": "Double-ponytail swing-turn chain",
+"body": "hair, spin / turn",
+"tag": "double ponytail · signature",
+"dur": "2 beats",
+"src": "dance-motion-chain-h3.md:2802",
+"film": "v16 \"Nyaruko: Crawling with Love! W\" (otaku-dance cover, 97.8s, 4:3)"
+},
+{
+"id": "K81",
+"cn": "宽蹲摆胯链",
+"en": "Wide squat hip sway chain (level change)",
+"body": "legs / feet, hips / torso",
+"tag": "level change",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2808",
+"film": "v16 \"Nyaruko: Crawling with Love! W\" (otaku-dance cover, 97.8s, 4:3)"
+},
+{
+"id": "K82",
+"cn": "大弓步展臂高潮链",
+"en": "Big lunge open-arms climax chain",
+"body": "hands / gesture",
+"tag": "chorus · largest amplitude in film",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:2814",
+"film": "v16 \"Nyaruko: Crawling with Love! W\" (otaku-dance cover, 97.8s, 4:3)"
+},
+{
+"id": "K83",
+"cn": "力竭躺倒收尾链",
+"en": "Exhausted collapse-lie-down closing chain (easter-egg ending)",
+"body": "floor / kneeling",
+"tag": "easter-egg ending",
+"dur": "8 beats",
+"src": "dance-motion-chain-h3.md:2820",
+"film": "v16 \"Nyaruko: Crawling with Love! W\" (otaku-dance cover, 97.8s, 4:3)"
+},
+{
+"id": "K84",
+"cn": "猫爪马尾横甩链",
+"en": "Cat-paw ponytail side-swing chain (cute)",
+"body": "hair, hands / gesture",
+"tag": "cute",
+"dur": "2 beats",
+"src": "dance-motion-chain-h3.md:2826",
+"film": "v16 \"Nyaruko: Crawling with Love! W\" (otaku-dance cover, 97.8s, 4:3)"
+},
+{
+"id": "K85",
+"cn": "横摆送胯开手链",
+"en": "Side sway hip send, open hands chain (AI otaku dance)",
+"body": "hands / gesture, hips / torso",
+"tag": "AI otaku dance",
+"dur": "2 beats",
+"src": "dance-motion-chain-h3.md:2837",
+"film": "v17 \"AnimateDiff Frame Interpolation\" (AI otaku dance, 8.0s, 9:16, 24fps)"
+},
+{
+"id": "K86",
+"cn": "抓马尾摆胯链",
+"en": "Grab ponytails, hip sway chain",
+"body": "hair, hips / torso",
+"tag": "double ponytail · signature",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2843",
+"film": "v17 \"AnimateDiff Frame Interpolation\" (AI otaku dance, 8.0s, 9:16, 24fps)"
+},
+{
+"id": "K87",
+"cn": "过顶钻石链",
+"en": "Overhead diamond chain (signature)",
+"body": "full body",
+"tag": "signature",
+"dur": "2 beats",
+"src": "dance-motion-chain-h3.md:2849",
+"film": "v17 \"AnimateDiff Frame Interpolation\" (AI otaku dance, 8.0s, 9:16, 24fps)"
+},
+{
+"id": "K88",
+"cn": "胯波浪收势链",
+"en": "Hip wave closing chain (ending)",
+"body": "hands / gesture, hips / torso",
+"tag": "closing",
+"dur": "2 beats",
+"src": "dance-motion-chain-h3.md:2855",
+"film": "v17 \"AnimateDiff Frame Interpolation\" (AI otaku dance, 8.0s, 9:16, 24fps)"
+},
+{
+"id": "K89",
+"cn": "双臂画弧三连-开合链",
+"en": "Both-arms arc triple - open/close chain",
+"body": "hands / gesture",
+"tag": "opening burst · at main-part start",
+"dur": "8 beats",
+"src": "dance-motion-chain-h3.md:2867",
+"film": "v18 \"To My First Love\" (H1-KEY Cho Hwiseon fancam, youth narrative, 213.5s, vertical)"
+},
+{
+"id": "K90",
+"cn": "叉腰背身转体甩发-绕头撩发链",
+"en": "Hands-on-hips back-turned turn hair toss - around-head hair lift chain (the film's only hands-on-hips quick turn)",
+"body": "hair, head, hands / gesture",
+"tag": "film's only hands-on-hips quick turn",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:2873",
+"film": "v18 \"To My First Love\" (H1-KEY Cho Hwiseon fancam, youth narrative, 213.5s, vertical)"
+},
+{
+"id": "K91",
+"cn": "挥手三连-转体甩发-领带回正链",
+"en": "Wave triple - turn hair toss - tie back-to-front chain (verse showcase interaction piece)",
+"body": "hair, hands / gesture, spin / turn",
+"tag": "verse showcase interaction piece",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:2879",
+"film": "v18 \"To My First Love\" (H1-KEY Cho Hwiseon fancam, youth narrative, 213.5s, vertical)"
+},
+{
+"id": "K92",
+"cn": "开臂跳-交臂下劈-360°转体甩发链",
+"en": "Open-arms jump - crossed-arms down chop - 360° turn hair toss chain",
+"body": "hair, hands / gesture, legs / feet",
+"tag": "chorus burst · only big jump",
+"dur": "8 beats",
+"src": "dance-motion-chain-h3.md:2885",
+"film": "v18 \"To My First Love\" (H1-KEY Cho Hwiseon fancam, youth narrative, 213.5s, vertical)"
+},
+{
+"id": "K93",
+"cn": "开立滑步-双臂波浪展开下压链",
+"en": "Open-stance glide step - both-arms wave open and press down chain (low-gravity glide piece)",
+"body": "hands / gesture, legs / feet",
+"tag": "low-gravity glide piece",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:2903",
+"film": "v20 \"ANDLESS\" (tripleS Joo Seoyeon fancam, cold futuristic, 183.8s, vertical, same song as v19)"
+},
+{
+"id": "K94",
+"cn": "上指-交握-斜下大展开-推掌回收链",
+"en": "Point up - clasp - big diagonal-down open - push-palm recover chain (chorus group-sync piece)",
+"body": "hands / gesture",
+"tag": "chorus group-sync piece",
+"dur": "7 beats",
+"src": "dance-motion-chain-h3.md:2909",
+"film": "v20 \"ANDLESS\" (tripleS Joo Seoyeon fancam, cold futuristic, 183.8s, vertical, same song as v19)"
+},
+{
+"id": "K95",
+"cn": "手部记忆点双式:爪形 spelling+脸侧屈肘",
+"en": "Hand signature double form: claw-shape spelling + face-side bent elbow",
+"body": "hands / gesture",
+"tag": "signature gesture · chorus slot",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2915",
+"film": "v20 \"ANDLESS\" (tripleS Joo Seoyeon fancam, cold futuristic, 183.8s, vertical, same song as v19)"
+},
+{
+"id": "K96",
+"cn": "双人镜像屈臂拉杆-推窗展开-流水压腕链",
+"en": "Duo mirrored bent-arm \"pull lever\" - \"push window\" open - flowing wrist press chain (duo cooperation piece)",
+"body": "hands / gesture",
+"tag": "duo cooperation piece",
+"dur": "8 beats",
+"src": "dance-motion-chain-h3.md:2921",
+"film": "v20 \"ANDLESS\" (tripleS Joo Seoyeon fancam, cold futuristic, 183.8s, vertical, same song as v19)"
+},
+{
+"id": "K97",
+"cn": "肩侧摇步-前推掌-交叉展翅-波浪压腕链",
+"en": "Shoulder-side rock step - forward push palm - cross spread-wings - wave wrist press chain (verse continuous combo piece)",
+"body": "hands / gesture, legs / feet",
+"tag": "verse continuous combo piece",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:2927",
+"film": "v20 \"ANDLESS\" (tripleS Joo Seoyeon fancam, cold futuristic, 183.8s, vertical, same song as v19)"
+},
+{
+"id": "K98",
+"cn": "INTRO 走位出列-仰头-开立定桩链",
+"en": "INTRO walk out of line - head tilt up - open-stance plant chain",
+"body": "head, legs / feet",
+"tag": "static showcase · at opening",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2933",
+"film": "v20 \"ANDLESS\" (tripleS Joo Seoyeon fancam, cold futuristic, 183.8s, vertical, same song as v19)"
+},
+{
+"id": "K99",
+"cn": "三人排上举-同步下蹲-起身链",
+"en": "Three-in-a-row arms up - synced squat - rise chain",
+"body": "hands / gesture, legs / feet",
+"tag": "group-shape sync · around dance break",
+"dur": "5 beats",
+"src": "dance-motion-chain-h3.md:2939",
+"film": "v20 \"ANDLESS\" (tripleS Joo Seoyeon fancam, cold futuristic, 183.8s, vertical, same song as v19)"
+},
+{
+"id": "K100",
+"cn": "后仰反弓甩发-回弹盖脸-半圈转体甩发链",
+"en": "Lean-back reverse-arch hair toss - rebound hair over face - half-turn hair toss chain",
+"body": "hair, spin / turn",
+"tag": "opening burst · heaviest hair toss",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:2951",
+"film": "v21 \"Looks Can Kill\" (IVE Kim Jiwon fancam, retro-future disco, 214.0s, vertical)"
+},
+{
+"id": "K101",
+"cn": "双臂上挥-头顶交叠-开花下落-蹲低回弹链",
+"en": "Both-arms up swing - overhead overlap - bloom fall - squat-low rebound chain (signature bloom piece)",
+"body": "hands / gesture, legs / feet",
+"tag": "signature bloom piece",
+"dur": "5 beats",
+"src": "dance-motion-chain-h3.md:2957",
+"film": "v21 \"Looks Can Kill\" (IVE Kim Jiwon fancam, retro-future disco, 214.0s, vertical)"
+},
+{
+"id": "K102",
+"cn": "拨浪摆-转身摆臂踢步-后仰对拉链",
+"en": "Wave sway - turn arm-swing kick step - lean-back pull chain",
+"body": "hands / gesture, legs / feet, hips / torso",
+"tag": "solo vertical strip · verse middle",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:2963",
+"film": "v21 \"Looks Can Kill\" (IVE Kim Jiwon fancam, retro-future disco, 214.0s, vertical)"
+},
+{
+"id": "K103",
+"cn": "双人箭头指-换位指线不断链",
+"en": "Duo arrow point - position-swap pointing line unbroken chain",
+"body": "hands / gesture",
+"tag": "duo spelling signature · chorus",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:2969",
+"film": "v21 \"Looks Can Kill\" (IVE Kim Jiwon fancam, retro-future disco, 214.0s, vertical)"
+},
+{
+"id": "K104",
+"cn": "合掌-V 举手-开花落-转体甩发-踮脚上举链",
+"en": "Clasp - V arms up - bloom fall - turn hair toss - tiptoe arms up chain (pre-ending closing piece)",
+"body": "hair, hands / gesture, legs / feet",
+"tag": "pre-ending closing piece",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:2975",
+"film": "v21 \"Looks Can Kill\" (IVE Kim Jiwon fancam, retro-future disco, 214.0s, vertical)"
+},
+{
+"id": "K105",
+"cn": "跪姿起链",
+"en": "Rise from kneeling chain (level change)",
+"body": "floor / kneeling",
+"tag": "level change",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2993",
+"film": "v23 \"Sakura Fan-cam\" (LE SSERAFIM Miyawaki Sakura, interactive singing, 17.1s, vertical)"
+},
+{
+"id": "K106",
+"cn": "转身甩发V臂链",
+"en": "Turn hair toss V-arms chain (spin)",
+"body": "hair, hands / gesture, spin / turn",
+"tag": "spin",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:2999",
+"film": "v23 \"Sakura Fan-cam\" (LE SSERAFIM Miyawaki Sakura, interactive singing, 17.1s, vertical)"
+},
+{
+"id": "K107",
+"cn": "俯身横扫起身链",
+"en": "Bend-forward sweep, rise chain (arm sweep)",
+"body": "hands / gesture",
+"tag": "arm sweep",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3005",
+"film": "v23 \"Sakura Fan-cam\" (LE SSERAFIM Miyawaki Sakura, interactive singing, 17.1s, vertical)"
+},
+{
+"id": "K108",
+"cn": "抱臂摇摆链",
+"en": "Crossed-arms sway chain (groove)",
+"body": "hands / gesture, hips / torso",
+"tag": "groove",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3011",
+"film": "v23 \"Sakura Fan-cam\" (LE SSERAFIM Miyawaki Sakura, interactive singing, 17.1s, vertical)"
+},
+{
+"id": "K109",
+"cn": "提膝挥拳掌浪链",
+"en": "Knee-lift punch + palm-wave chain (attitude)",
+"body": "hands / gesture, legs / feet",
+"tag": "attitude",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3017",
+"film": "v23 \"Sakura Fan-cam\" (LE SSERAFIM Miyawaki Sakura, interactive singing, 17.1s, vertical)"
+},
+{
+"id": "K110",
+"cn": "比V指枪甩发弓背链",
+"en": "V-sign finger-gun hair toss arched-back chain (playful)",
+"body": "hair, hands / gesture",
+"tag": "playful",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3023",
+"film": "v23 \"Sakura Fan-cam\" (LE SSERAFIM Miyawaki Sakura, interactive singing, 17.1s, vertical)"
+},
+{
+"id": "K111",
+"cn": "掌浪安抚手势链",
+"en": "Palm-wave soothing gesture chain (gesture)",
+"body": "hands / gesture",
+"tag": "gesture",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3029",
+"film": "v23 \"Sakura Fan-cam\" (LE SSERAFIM Miyawaki Sakura, interactive singing, 17.1s, vertical)"
+},
+{
+"id": "K112",
+"cn": "甩发撩颈链",
+"en": "Hair toss, nape touch chain (flirty)",
+"body": "hair",
+"tag": "flirty",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3035",
+"film": "v23 \"Sakura Fan-cam\" (LE SSERAFIM Miyawaki Sakura, interactive singing, 17.1s, vertical)"
+},
+{
+"id": "K113",
+"cn": "背身兔耳回眸链",
+"en": "Back-turned bunny-ears look-back chain (cute)",
+"body": "head",
+"tag": "cute",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3041",
+"film": "v23 \"Sakura Fan-cam\" (LE SSERAFIM Miyawaki Sakura, interactive singing, 17.1s, vertical)"
+},
+{
+"id": "K114",
+"cn": "垫步提膝侧移-抛臂-跪地下沉跪姿交替挥击链",
+"en": "Chassé knee-lift side move - fling arms - kneel-down sink, kneeling alternating strike chain (film's only full kneeling section)",
+"body": "hands / gesture, legs / feet, floor / kneeling",
+"tag": "film's only full kneeling section",
+"dur": "9 beats",
+"src": "dance-motion-chain-h3.md:3053",
+"film": "v24 \"Can I Like You?\" (Huang Shiyu YGG birthday SP, sweet energetic, 260.3s, vertical)"
+},
+{
+"id": "K115",
+"cn": "蹲身合掌问宇宙-起身走位-爪手脸框蹲链",
+"en": "Squat clasped-hands \"ask the universe\" - rise walk - claw-hand face-frame squat chain (two squat meme segments chained)",
+"body": "hands / gesture, legs / feet",
+"tag": "two squat meme segments chained",
+"dur": "8 beats",
+"src": "dance-motion-chain-h3.md:3059",
+"film": "v24 \"Can I Like You?\" (Huang Shiyu YGG birthday SP, sweet energetic, 260.3s, vertical)"
+},
+{
+"id": "K116",
+"cn": "副歌过顶交替抡臂宽距弹跳链",
+"en": "Chorus overhead alternating arm swing, wide-stance bounce chain",
+"body": "hands / gesture",
+"tag": "main chorus piece, 3 occurrences",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:3065",
+"film": "v24 \"Can I Like You?\" (Huang Shiyu YGG birthday SP, sweet energetic, 260.3s, vertical)"
+},
+{
+"id": "K117",
+"cn": "收拳脸侧-蹬地转体甩发-回落跳步链",
+"en": "Fist at face side - push-off turn hair toss - fall-back jump step chain",
+"body": "hair, hands / gesture, legs / feet",
+"tag": "fast-spin signature, 3 occurrences",
+"dur": "5 beats",
+"src": "dance-motion-chain-h3.md:3071",
+"film": "v24 \"Can I Like You?\" (Huang Shiyu YGG birthday SP, sweet energetic, 260.3s, vertical)"
+},
+{
+"id": "K118",
+"cn": "藏心画横线-半心画弧哑剧手势链",
+"en": "Hidden-heart draw horizontal line - half-heart arc mime gesture chain",
+"body": "hands / gesture",
+"tag": "lyric mime piece, two segments",
+"dur": "7 beats",
+"src": "dance-motion-chain-h3.md:3077",
+"film": "v24 \"Can I Like You?\" (Huang Shiyu YGG birthday SP, sweet energetic, 260.3s, vertical)"
+},
+{
+"id": "K119",
+"cn": "开场胯摆-双臂上抛V-腕上交叉下扫链",
+"en": "Opening hip sway - both-arms up-throw V - wrist-overhead crossed down-sweep chain (same-song opening piece)",
+"body": "hands / gesture, hips / torso",
+"tag": "same-song opening piece",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:3095",
+"film": "v26 \"Rainbow Smile · Changchun\" (Cyndi Wang concert full song, pink-gloss sweet-cool, 147.1s, vertical)"
+},
+{
+"id": "K120",
+"cn": "交替锤拳泵-反向胯拧链",
+"en": "Alternating hammer-fist pump - opposite hip twist chain",
+"body": "hands / gesture, hips / torso",
+"tag": "same-song main groove, v25/v26 merged",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3101",
+"film": "v26 \"Rainbow Smile · Changchun\" (Cyndi Wang concert full song, pink-gloss sweet-cool, 147.1s, vertical)"
+},
+{
+"id": "K121",
+"cn": "双拳托下巴-膝内扣弹跳链",
+"en": "Two fists under chin - knees-in bounce chain",
+"body": "head, hands / gesture, legs / feet",
+"tag": "same-song cute piece, two sources",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3107",
+"film": "v26 \"Rainbow Smile · Changchun\" (Cyndi Wang concert full song, pink-gloss sweet-cool, 147.1s, vertical)"
+},
+{
+"id": "K122",
+"cn": "单臂高举弧线-侧平指互动链",
+"en": "One arm raised high arc - side-level point interaction chain (same-song audience interaction piece)",
+"body": "hands / gesture",
+"tag": "same-song audience interaction",
+"dur": "5 beats",
+"src": "dance-motion-chain-h3.md:3113",
+"film": "v26 \"Rainbow Smile · Changchun\" (Cyndi Wang concert full song, pink-gloss sweet-cool, 147.1s, vertical)"
+},
+{
+"id": "K123",
+"cn": "指上举臂行进泵链",
+"en": "Point-up raised-arm traveling pump chain (v26 verse variant)",
+"body": "hands / gesture",
+"tag": "v26 verse variant",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3125",
+"film": "v27 \"The First Person I Loved\" (Cyndi Wang Ningbo DAY1, lyrical slow sway, 231.6s, horizontal)"
+},
+{
+"id": "K124",
+"cn": "单臂高举绕腕挥手行进-甩头撩发链",
+"en": "One arm raised high wrist-circling wave while traveling - head-toss hair lift chain (v26 main waving-interaction piece)",
+"body": "hair, head, hands / gesture",
+"tag": "v26 main waving-interaction piece",
+"dur": "7 beats",
+"src": "dance-motion-chain-h3.md:3131",
+"film": "v27 \"The First Person I Loved\" (Cyndi Wang Ningbo DAY1, lyrical slow sway, 231.6s, horizontal)"
+},
+{
+"id": "K125",
+"cn": "左臂平举缓转背身行进-斜上指角链",
+"en": "Left arm level, slow turn to back, traveling - diagonal-up point corner chain (v26 transition piece + camera whip-blur note)",
+"body": "hands / gesture, hips / torso, spin / turn",
+"tag": "v26 transition piece + whip-blur note",
+"dur": "5 beats",
+"src": "dance-motion-chain-h3.md:3137",
+"film": "v27 \"The First Person I Loved\" (Cyndi Wang Ningbo DAY1, lyrical slow sway, 231.6s, horizontal)"
+},
+{
+"id": "K126",
+"cn": "白麦火炬高举-穿队形背行链",
+"en": "White-mic \"torch\" held high - weave through formation walking backward chain (v26 group-weave piece)",
+"body": "prop, legs / feet",
+"tag": "v26 group-weave piece",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:3143",
+"film": "v27 \"The First Person I Loved\" (Cyndi Wang Ningbo DAY1, lyrical slow sway, 231.6s, horizontal)"
+},
+{
+"id": "K127",
+"cn": "白裙背身缓行-裙摆随步链",
+"en": "White dress back-turned slow walk - skirt sways with steps chain (v27 slow-sway traveling piece)",
+"body": "clothing / fabric, legs / feet, hips / torso",
+"tag": "v27 slow-sway traveling piece",
+"dur": "5 beats",
+"src": "dance-motion-chain-h3.md:3149",
+"film": "v27 \"The First Person I Loved\" (Cyndi Wang Ningbo DAY1, lyrical slow sway, 231.6s, horizontal)"
+},
+{
+"id": "K128",
+"cn": "转身举臂致意远端观众链",
+"en": "Turn, raise arms to acknowledge distant audience chain",
+"body": "hands / gesture, spin / turn",
+"tag": "v27 acknowledgment piece, 2 occurrences",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:3155",
+"film": "v27 \"The First Person I Loved\" (Cyndi Wang Ningbo DAY1, lyrical slow sway, 231.6s, horizontal)"
+},
+{
+"id": "K129",
+"cn": "指尖指观众-画圈停留链",
+"en": "Fingertip points at audience - draw circle and hold chain (v27 closing interaction piece)",
+"body": "hands / gesture",
+"tag": "v27 closing interaction piece",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3161",
+"film": "v27 \"The First Person I Loved\" (Cyndi Wang Ningbo DAY1, lyrical slow sway, 231.6s, horizontal)"
+},
+{
+"id": "K130",
+"cn": "颈侧整发-掌心拨发回正开唱链",
+"en": "Neck-side hair fix - palm sweeps hair back, face front, start singing chain",
+"body": "hair, hands / gesture",
+"tag": "everyday-life, non-choreographed",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3167",
+"film": "v27 \"The First Person I Loved\" (Cyndi Wang Ningbo DAY1, lyrical slow sway, 231.6s, horizontal)"
+},
+{
+"id": "K131",
+"cn": "递麦双接互动链",
+"en": "Hand-over-mic double-catch interaction chain",
+"body": "hands / gesture, prop",
+"tag": "fan-cam fan-service/K-pop fan meeting",
+"dur": "5 beats",
+"src": "dance-motion-chain-h3.md:3179",
+"film": "v28 \"Bad Girl Fan-service\" (Yan Qin K-pop idol fan-meeting fan-cam, 99.1s, vertical)"
+},
+{
+"id": "K132",
+"cn": "掩面捧脸歪头链",
+"en": "Cover-face, cup-face, head-tilt chain",
+"body": "head, prop",
+"tag": "fan-cam fan-service · big-pose locked",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3185",
+"film": "v28 \"Bad Girl Fan-service\" (Yan Qin K-pop idol fan-meeting fan-cam, 99.1s, vertical)"
+},
+{
+"id": "K133",
+"cn": "双指比心微活性链",
+"en": "Two-finger heart micro-activity chain",
+"body": "hands / gesture, prop",
+"tag": "fan-cam fan-service · big-pose locked",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3191",
+"film": "v28 \"Bad Girl Fan-service\" (Yan Qin K-pop idol fan-meeting fan-cam, 99.1s, vertical)"
+},
+{
+"id": "K134",
+"cn": "牵手旋回裙摆链",
+"en": "Hand-in-hand spin-back, skirt flare chain",
+"body": "hands / gesture, clothing / fabric, prop",
+"tag": "fan-cam fan-service · duo interaction",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3197",
+"film": "v28 \"Bad Girl Fan-service\" (Yan Qin K-pop idol fan-meeting fan-cam, 99.1s, vertical)"
+},
+{
+"id": "K135",
+"cn": "配件递进甩发回望链",
+"en": "Accessory progression, hair toss look-back chain",
+"body": "hair, head, clothing / fabric",
+"tag": "outfit change · jump cut (two isomorphic segments merged)",
+"dur": "5 beats",
+"src": "dance-motion-chain-h3.md:3208",
+"film": "v29 \"Autumn-Winter Outfit Change\" (outfit-change jump cut, 22.3s, vertical)"
+},
+{
+"id": "K136",
+"cn": "连衣裙提靴系带链",
+"en": "Dress, lift boot lace-tying chain",
+"body": "clothing / fabric, legs / feet, camera / transition",
+"tag": "outfit change · jump cut",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3214",
+"film": "v29 \"Autumn-Winter Outfit Change\" (outfit-change jump cut, 22.3s, vertical)"
+},
+{
+"id": "K137",
+"cn": "正面提裙凝视链",
+"en": "Front-facing lift-skirt gaze chain",
+"body": "face / expression, clothing / fabric",
+"tag": "wedding-dress portrait · micro-activity",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3225",
+"film": "v30 \"Pearl Wedding Dress\" (wedding-dress portrait one take, 14.2s, vertical)"
+},
+{
+"id": "K138",
+"cn": "裸背回眸铺尾链",
+"en": "Bare-back look-back trailing train chain",
+"body": "head, clothing / fabric",
+"tag": "wedding-dress portrait · micro-activity (two segments merged)",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3231",
+"film": "v30 \"Pearl Wedding Dress\" (wedding-dress portrait one take, 14.2s, vertical)"
+},
+{
+"id": "K139",
+"cn": "唱段微活性·天青色句",
+"en": "Singing-passage micro-activity · \"sky-blue\" line",
+"body": "full body",
+"tag": "cover selfie · big-pose locked",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3242",
+"film": "v31 \"Blue and White Porcelain Cover\" (cover selfie one take, 22.6s, vertical)"
+},
+{
+"id": "K140",
+"cn": "唱段收尾·渐暗沉光链",
+"en": "Singing-passage ending · dimming light chain",
+"body": "full body",
+"tag": "cover selfie · big-pose locked",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3248",
+"film": "v31 \"Blue and White Porcelain Cover\" (cover selfie one take, 22.6s, vertical)"
+},
+{
+"id": "K141",
+"cn": "耳语拢发垂袖链",
+"en": "Whisper, hair gather, sleeve drop chain",
+"body": "face / expression, hair, hands / gesture",
+"tag": "classical opera-tone stage · gesture dance",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3259",
+"film": "v32 \"Shangyuan · Opera-tone Stage\" (classical opera-tone concert fancam, 36.3s, vertical)"
+},
+{
+"id": "K142",
+"cn": "按胸扬掌起身链",
+"en": "Hand on chest, palm raised, rise chain",
+"body": "hands / gesture",
+"tag": "classical opera-tone stage · gesture dance",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3265",
+"film": "v32 \"Shangyuan · Opera-tone Stage\" (classical opera-tone concert fancam, 36.3s, vertical)"
+},
+{
+"id": "K143",
+"cn": "双手捧麦羞笑收势链",
+"en": "Both hands cup mic, shy smile closing chain",
+"body": "face / expression, hands / gesture, prop",
+"tag": "classical opera-tone stage · gesture dance",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3271",
+"film": "v32 \"Shangyuan · Opera-tone Stage\" (classical opera-tone concert fancam, 36.3s, vertical)"
+},
+{
+"id": "K144",
+"cn": "夜幕踩雷训令链",
+"en": "Night minefield step order chain",
+"body": "legs / feet",
+"tag": "Peking-opera martial · model-opera film",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3282",
+"film": "v33 \"Raid on the White Tiger Regiment · Stepping on Mines\" (1972 Peking-opera film martial clip, 109.1s)"
+},
+{
+"id": "K145",
+"cn": "斗篷旋身穿掌指挥链",
+"en": "Cape spin, piercing palm command chain",
+"body": "hands / gesture, spin / turn",
+"tag": "Peking-opera martial · model-opera film",
+"dur": "5 beats",
+"src": "dance-motion-chain-h3.md:3288",
+"film": "v33 \"Raid on the White Tiger Regiment · Stepping on Mines\" (1972 Peking-opera film martial clip, 109.1s)"
+},
+{
+"id": "K146",
+"cn": "排雷腾跃斗篷亮相链",
+"en": "Mine-clearing leap, cape showcase chain",
+"body": "full body",
+"tag": "Peking-opera martial · model-opera film",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:3294",
+"film": "v33 \"Raid on the White Tiger Regiment · Stepping on Mines\" (1972 Peking-opera film martial clip, 109.1s)"
+},
+{
+"id": "K147",
+"cn": "夜坑翻滚群像链",
+"en": "Night pit rolling group chain",
+"body": "full body",
+"tag": "Peking-opera martial · group tumbles",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3300",
+"film": "v33 \"Raid on the White Tiger Regiment · Stepping on Mines\" (1972 Peking-opera film martial clip, 109.1s)"
+},
+{
+"id": "K148",
+"cn": "白衣夜袭枪刺过顶摔链",
+"en": "White-clad night raid, bayonet overhead throw chain",
+"body": "full body",
+"tag": "Peking-opera martial · fight",
+"dur": "5 beats",
+"src": "dance-motion-chain-h3.md:3306",
+"film": "v33 \"Raid on the White Tiger Regiment · Stepping on Mines\" (1972 Peking-opera film martial clip, 109.1s)"
+},
+{
+"id": "K149",
+"cn": "走秀扬手顶胯-下擦手侧抬腿链",
+"en": "Runway hand raise hip pop - down brush hand, side leg lift chain",
+"body": "hands / gesture, legs / feet, hips / torso",
+"tag": "solo vertical strip · office style",
+"dur": "7 beats",
+"src": "dance-motion-chain-h3.md:3318",
+"film": "v34 \"Genie\" (Jiang Shan focus multi-camera edit, K-pop cover, 172.1s, vertical)"
+},
+{
+"id": "K150",
+"cn": "推掌抹胸-双拳拳泵-X 交叉-叉腰高抬膝行进链",
+"en": "Push palm brush chest - double fist pump - X cross - hands-on-hips high knee march chain",
+"body": "hands / gesture, legs / feet, hips / torso",
+"tag": "solo centered · cute power",
+"dur": "8 beats",
+"src": "dance-motion-chain-h3.md:3324",
+"film": "v34 \"Genie\" (Jiang Shan focus multi-camera edit, K-pop cover, 172.1s, vertical)"
+},
+{
+"id": "K151",
+"cn": "拳泵行进-队形背走-低位交叉合手链",
+"en": "Fist-pump march - formation walk backward - low crossed joined hands chain",
+"body": "hands / gesture, legs / feet",
+"tag": "formation change · crisp",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:3330",
+"film": "v34 \"Genie\" (Jiang Shan focus multi-camera edit, K-pop cover, 172.1s, vertical)"
+},
+{
+"id": "K152",
+"cn": "背叉腰后踢走-回身顶胯-三人拳泵收势链",
+"en": "Back hands-on-hips back-kick walk - turn back hip pop - three-person fist-pump close chain",
+"body": "hands / gesture, legs / feet, hips / torso",
+"tag": "back-view line · closing",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:3336",
+"film": "v34 \"Genie\" (Jiang Shan focus multi-camera edit, K-pop cover, 172.1s, vertical)"
+},
+{
+"id": "K153",
+"cn": "X 交叉臂开手滑臂-钟摆摇摆-比心链",
+"en": "X crossed arms open-hand slide - pendulum sway - heart chain",
+"body": "hands / gesture, hips / torso",
+"tag": "duo front-back · X-cross signature",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:3348",
+"film": "v35 \"I Love You\" (EXID roadshow fancam, 195.2s, vertical)"
+},
+{
+"id": "K154",
+"cn": "行进摆臂-飞吻交叉抬腿-扑翼摆-发际定格链",
+"en": "Traveling arm swing - blow kiss crossed leg lift - wing flap - hairline freeze chain",
+"body": "face / expression, hair, hands / gesture",
+"tag": "group center · playful",
+"dur": "7 beats",
+"src": "dance-motion-chain-h3.md:3354",
+"film": "v35 \"I Love You\" (EXID roadshow fancam, 195.2s, vertical)"
+},
+{
+"id": "K155",
+"cn": "爪形挥手-弹指-头顶比心-T 位扑臂-宽距比心链",
+"en": "Claw-shape wave - finger snap - overhead heart - T-position pounce arms - wide-stance heart chain",
+"body": "hands / gesture",
+"tag": "solo vertical strip · gesture flow",
+"dur": "7 beats",
+"src": "dance-motion-chain-h3.md:3360",
+"film": "v35 \"I Love You\" (EXID roadshow fancam, 195.2s, vertical)"
+},
+{
+"id": "K156",
+"cn": "前倾摸背-深前折-甩发深蹲摸踝定格-起身扫腿链",
+"en": "Lean forward touch back - deep forward fold - hair toss squat touch ankle freeze - rise leg sweep chain",
+"body": "hair, legs / feet",
+"tag": "backbend squat · leg-line signature",
+"dur": "7 beats",
+"src": "dance-motion-chain-h3.md:3366",
+"film": "v35 \"I Love You\" (EXID roadshow fancam, 195.2s, vertical)"
+},
+{
+"id": "K157",
+"cn": "团扇过顶下压凝视链",
+"en": "Round fan overhead press-down gaze chain",
+"body": "face / expression, prop",
+"tag": "Chinese-style portrait · micro-activity",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3382",
+"film": "v37 \"Lishan Gesture Dance\" (bedroom gesture dance, 10.8s, vertical)"
+},
+{
+"id": "K158",
+"cn": "双人折扇开合挑逗链",
+"en": "Duo folding-fan open/close tease chain (Chinese-style duo interaction)",
+"body": "prop",
+"tag": "Chinese-style duo interaction",
+"dur": "5 beats",
+"src": "dance-motion-chain-h3.md:3388",
+"film": "v37 \"Lishan Gesture Dance\" (bedroom gesture dance, 10.8s, vertical)"
+},
+{
+"id": "K159",
+"cn": "收扇指弄低头链",
+"en": "Close fan, finger play, head down chain",
+"body": "head, hands / gesture, prop",
+"tag": "Chinese-style portrait · micro-activity",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3394",
+"film": "v37 \"Lishan Gesture Dance\" (bedroom gesture dance, 10.8s, vertical)"
+},
+{
+"id": "K160",
+"cn": "颊侧指枪 V 字交替链",
+"en": "Cheek-side finger-gun / V-sign alternating chain",
+"body": "hands / gesture",
+"tag": "gesture dance · beat chain",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3400",
+"film": "v37 \"Lishan Gesture Dance\" (bedroom gesture dance, 10.8s, vertical)"
+},
+{
+"id": "K161",
+"cn": "胸前交叉摆臂荡裙链",
+"en": "Chest-crossed arm swing skirt sway chain",
+"body": "hands / gesture, clothing / fabric, hips / torso",
+"tag": "gesture dance · big move",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3406",
+"film": "v37 \"Lishan Gesture Dance\" (bedroom gesture dance, 10.8s, vertical)"
+},
+{
+"id": "K162",
+"cn": "递掌双推弹跳链",
+"en": "Hand-over double push bounce chain",
+"body": "hands / gesture, legs / feet",
+"tag": "AI otaku dance · bounce step",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3417",
+"film": "v38 \"A Girl's True Heart\" (otaku dance, suspected AI, 15.0s, vertical 4K60)"
+},
+{
+"id": "K163",
+"cn": "高举 V 臂摇摆链",
+"en": "Raised V-arms sway chain",
+"body": "hands / gesture, hips / torso",
+"tag": "AI otaku dance · micro-activity",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3423",
+"film": "v38 \"A Girl's True Heart\" (otaku dance, suspected AI, 15.0s, vertical 4K60)"
+},
+{
+"id": "K164",
+"cn": "逆光回眸抬颏眼神链",
+"en": "Backlit look-back, chin-lift gaze chain",
+"body": "face / expression, head",
+"tag": "AI atmosphere portrait · micro-activity",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3434",
+"film": "v39 \"Spring Poem\" (AI atmosphere portrait montage, 44.7s, vertical 4K60)"
+},
+{
+"id": "K165",
+"cn": "原地转身甩衫回眸链",
+"en": "In-place turn, shirt swing, look-back chain",
+"body": "head, clothing / fabric, spin / turn",
+"tag": "AI atmosphere · costume physics",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3440",
+"film": "v39 \"Spring Poem\" (AI atmosphere portrait montage, 44.7s, vertical 4K60)"
+},
+{
+"id": "K166",
+"cn": "花束递镜微笑链",
+"en": "Bouquet offered to lens, smile chain",
+"body": "face / expression, prop, camera / transition",
+"tag": "AI atmosphere · POV",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3446",
+"film": "v39 \"Spring Poem\" (AI atmosphere portrait montage, 44.7s, vertical 4K60)"
+},
+{
+"id": "K167",
+"cn": "月台背身戴耳机链",
+"en": "Platform back-turned put-on-headphones chain",
+"body": "head, prop",
+"tag": "JK portrait · storyboard",
+"dur": "5 beats",
+"src": "dance-motion-chain-h3.md:3457",
+"film": "v40 \"Spring Train\" (JK portrait storyboard, 24.8s, vertical)"
+},
+{
+"id": "K168",
+"cn": "车厢垂眸抬眼链",
+"en": "Train carriage eyes-down then eyes-up chain",
+"body": "face / expression",
+"tag": "JK portrait · micro-activity",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3463",
+"film": "v40 \"Spring Train\" (JK portrait storyboard, 24.8s, vertical)"
+},
+{
+"id": "K169",
+"cn": "透纱前行捏纱停驻链",
+"en": "Sheer veil walk forward, pinch veil, pause chain",
+"body": "clothing / fabric, legs / feet",
+"tag": "wedding-dress portrait · costume physics",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3474",
+"film": "v41 \"Heli Luxe Tulle Dress\" (wedding-dress brand showcase, 13.9s, vertical 4K)"
+},
+{
+"id": "K170",
+"cn": "沿纹压褶滑手自抱链",
+"en": "Press pleats along pattern, sliding hand, self-hug chain",
+"body": "hands / gesture, clothing / fabric",
+"tag": "wedding-dress portrait · micro-activity",
+"dur": "5 beats",
+"src": "dance-motion-chain-h3.md:3480",
+"film": "v41 \"Heli Luxe Tulle Dress\" (wedding-dress brand showcase, 13.9s, vertical 4K)"
+},
+{
+"id": "K171",
+"cn": "入场摆裙滑步链",
+"en": "Entry skirt-swing glide step chain",
+"body": "clothing / fabric, legs / feet",
+"tag": "cos otaku dance · petticoat physics",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3491",
+"film": "v42 \"Tokyo Night Dance\" (cos otaku dance, 22.9s, vertical 4K60)"
+},
+{
+"id": "K172",
+"cn": "出拳顶髋踢腿链",
+"en": "Punch, hip push, leg kick chain",
+"body": "legs / feet, hips / torso",
+"tag": "cos otaku dance · beat chain",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3497",
+"film": "v42 \"Tokyo Night Dance\" (cos otaku dance, 22.9s, vertical 4K60)"
+},
+{
+"id": "K173",
+"cn": "持琴回旋甩发入场链",
+"en": "Violin in hand, spin hair-toss entry chain",
+"body": "hair, hands / gesture, prop",
+"tag": "violin · opening · long hair",
+"dur": "2 beats",
+"src": "dance-motion-chain-h3.md:3508",
+"film": "v43 \"Rather Be Violin\" (instrumental performance, 21.0s, vertical 4K)"
+},
+{
+"id": "K174",
+"cn": "举琴上肩架弦链",
+"en": "Raise violin to shoulder, set on string chain",
+"body": "prop, camera / transition",
+"tag": "violin · transition",
+"dur": "2 beats",
+"src": "dance-motion-chain-h3.md:3514",
+"film": "v43 \"Rather Be Violin\" (instrumental performance, 21.0s, vertical 4K)"
+},
+{
+"id": "K175",
+"cn": "全弓快弓摆体演奏链",
+"en": "Full-bow fast-bow body-sway playing chain",
+"body": "hips / torso, camera / transition",
+"tag": "strings · technical peak",
+"dur": "2-beat loop",
+"src": "dance-motion-chain-h3.md:3520",
+"film": "v43 \"Rather Be Violin\" (instrumental performance, 21.0s, vertical 4K)"
+},
+{
+"id": "K176",
+"cn": "坐姿回眸甩发链",
+"en": "Seated look-back hair toss chain",
+"body": "hair, head, floor / kneeling",
+"tag": "cheerleader · signature · long hair",
+"dur": "2 beats",
+"src": "dance-motion-chain-h3.md:3532",
+"film": "v44 \"Lee Ju-eun Halftime Dance\" (Fubon Guardians cheerleaders live, 86.6s, vertical)"
+},
+{
+"id": "K177",
+"cn": "抚腿起身大摆臂链",
+"en": "Stroke leg, rise, big arm swing chain",
+"body": "hands / gesture, legs / feet",
+"tag": "cheerleader · Heart Attack section",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3538",
+"film": "v44 \"Lee Ju-eun Halftime Dance\" (Fubon Guardians cheerleaders live, 86.6s, vertical)"
+},
+{
+"id": "K178",
+"cn": "躬身甩发环绕背靠背链",
+"en": "Bend over hair toss, circle back-to-back chain",
+"body": "hair",
+"tag": "cheerleader · duo · technical peak",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3544",
+"film": "v44 \"Lee Ju-eun Halftime Dance\" (Fubon Guardians cheerleaders live, 86.6s, vertical)"
+},
+{
+"id": "K179",
+"cn": "绕腕托帽移颈链",
+"en": "Wrist circle, hold hat, neck shift chain",
+"body": "prop",
+"tag": "Xinjiang dance · cover",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3555",
+"film": "v45 \"Beat the Hand Drum, Sing a Song\" (Xinjiang dance cover, 21.0s, vertical 4K)"
+},
+{
+"id": "K180",
+"cn": "连环转身链",
+"en": "Continuous turn chain",
+"body": "clothing / fabric, spin / turn",
+"tag": "Xinjiang dance · spin · scarf physics",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3561",
+"film": "v45 \"Beat the Hand Drum, Sing a Song\" (Xinjiang dance cover, 21.0s, vertical 4K)"
+},
+{
+"id": "K181",
+"cn": "抚泪哭诉链",
+"en": "Wipe-tears lament chain",
+"body": "face / expression",
+"tag": "palace-intrigue acting · crying makeup",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3572",
+"film": "v46 \"Yinyue Picture Book\" (palace-intrigue acting talking-to-camera, 22.8s, vertical)"
+},
+{
+"id": "K182",
+"cn": "拾狐抱胸贴脸链",
+"en": "Pick up fox plush, hug to chest and face chain",
+"body": "full body",
+"tag": "palace-intrigue acting · plush physics",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3578",
+"film": "v46 \"Yinyue Picture Book\" (palace-intrigue acting talking-to-camera, 22.8s, vertical)"
+},
+{
+"id": "K183",
+"cn": "猫爪抬膝踏步链",
+"en": "Cat-paw knee-lift step chain",
+"body": "hands / gesture, prop, legs / feet",
+"tag": "otaku dance · comic-con · Lolita",
+"dur": "2 beats",
+"src": "dance-motion-chain-h3.md:3589",
+"film": "v47 \"This Dance Is So Powerful\" (otaku dance, 15.1s, vertical 4K)"
+},
+{
+"id": "K184",
+"cn": "宽站摆胯收拳定格链",
+"en": "Wide stance hip sway, fists in freeze chain",
+"body": "hands / gesture, hips / torso",
+"tag": "otaku dance · technical peak",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3595",
+"film": "v47 \"This Dance Is So Powerful\" (otaku dance, 15.1s, vertical 4K)"
+},
+{
+"id": "K185",
+"cn": "转身递板链",
+"en": "Turn and present board chain",
+"body": "face / expression, prop, spin / turn",
+"tag": "talking-to-camera · prop showcase",
+"dur": "2 beats",
+"src": "dance-motion-chain-h3.md:3606",
+"film": "v48 \"Han Li, Take a Look for Master\" (talking-to-camera + fast-cut mix, 22.5s, vertical 4K)"
+},
+{
+"id": "K186",
+"cn": "快剪卡点翻图链",
+"en": "Fast-cut beat-synced image flip chain",
+"body": "camera / transition",
+"tag": "fast cut · AI image mix",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3612",
+"film": "v48 \"Han Li, Take a Look for Master\" (talking-to-camera + fast-cut mix, 22.5s, vertical 4K)"
+},
+{
+"id": "K187",
+"cn": "抬膝踏步行进链",
+"en": "Knee-lift marching travel chain (dance-formation)",
+"body": "legs / feet",
+"tag": "dance-formation",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3624",
+"film": "v49 \"Chengdu KDC Roadshow\" (multi-person synchronized dance fan-cam, 15.0s, vertical 4K)"
+},
+{
+"id": "K188",
+"cn": "后踢跑位接提膝收拳链",
+"en": "Back-kick run → knee lift fist-in chain (dance-formation)",
+"body": "hands / gesture, legs / feet",
+"tag": "dance-formation",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3630",
+"film": "v49 \"Chengdu KDC Roadshow\" (multi-person synchronized dance fan-cam, 15.0s, vertical 4K)"
+},
+{
+"id": "K189",
+"cn": "抵腰扭胯原地后踢收尾链",
+"en": "Hands on waist hip twist, in-place back-kick closing chain (dance-formation)",
+"body": "hands / gesture, legs / feet, hips / torso",
+"tag": "dance-formation",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3636",
+"film": "v49 \"Chengdu KDC Roadshow\" (multi-person synchronized dance fan-cam, 15.0s, vertical 4K)"
+},
+{
+"id": "K190",
+"cn": "恶魔爪手开场链",
+"en": "Devil claw-hands opening chain (dance-cosplay)",
+"body": "hands / gesture",
+"tag": "dance-cosplay",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3647",
+"film": "v50 \"So Cute, Probably Won't Bite?\" (little-devil cos solo, 14.5s, vertical)"
+},
+{
+"id": "K191",
+"cn": "V 臂展翅抱头摆胯链",
+"en": "V-arms spread wings, hands behind head, hip sway chain (dance-cosplay)",
+"body": "head, hands / gesture, hips / torso",
+"tag": "dance-cosplay",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3653",
+"film": "v50 \"So Cute, Probably Won't Bite?\" (little-devil cos solo, 14.5s, vertical)"
+},
+{
+"id": "K192",
+"cn": "猫爪弹跳拱臂收尾链",
+"en": "Cat-paw bounce arched-arms closing chain (dance-cosplay)",
+"body": "hands / gesture",
+"tag": "dance-cosplay",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3659",
+"film": "v50 \"So Cute, Probably Won't Bite?\" (little-devil cos solo, 14.5s, vertical)"
+},
+{
+"id": "K193",
+"cn": "背身抖胯转体甩发链",
+"en": "Back-turned hip shake, turn hair toss chain (dance)",
+"body": "hair, hips / torso, spin / turn",
+"tag": "dance",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3670",
+"film": "v51 \"Garbled A · OL Dance\" (office-lady uniform solo, 15.2s, vertical, highly likely AIGC)"
+},
+{
+"id": "K194",
+"cn": "交替掌浪推拒手势链",
+"en": "Alternating palm-wave pushing-away gesture chain (dance-gesture)",
+"body": "hands / gesture",
+"tag": "dance-gesture",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3676",
+"film": "v51 \"Garbled A · OL Dance\" (office-lady uniform solo, 15.2s, vertical, highly likely AIGC)"
+},
+{
+"id": "K195",
+"cn": "沙发抚胸歪头倾身链",
+"en": "Sofa hand-on-chest, head tilt, lean-in chain (gesture)",
+"body": "head, hands / gesture",
+"tag": "gesture",
+"dur": "2 beats",
+"src": "dance-motion-chain-h3.md:3687",
+"film": "v52 \"Garbled B · Sofa\" (seated portrait gesture short, 4.5s, vertical, highly likely AIGC)"
+},
+{
+"id": "K196",
+"cn": "双掌摊开摇手拒接链",
+"en": "Both palms open, shake-hand \"no thanks\" chain (gesture)",
+"body": "hands / gesture",
+"tag": "gesture",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3693",
+"film": "v52 \"Garbled B · Sofa\" (seated portrait gesture short, 4.5s, vertical, highly likely AIGC)"
+},
+{
+"id": "K197",
+"cn": "后仰踢腿遮帧跳切变装链",
+"en": "Lean-back leg kick frame-cover jump-cut outfit change chain",
+"body": "clothing / fabric, legs / feet, camera / transition",
+"tag": "outfit-change transition · POV top-down",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3704",
+"film": "v53 \"Lying Kick Outfit Change\" (atmospheric outfit change, 6.3s, vertical)"
+},
+{
+"id": "K198",
+"cn": "膝拱红鞋底朝镜微活性链",
+"en": "Knees arched, red soles to mirror, micro-activity chain",
+"body": "legs / feet",
+"tag": "freeze pose · micro-activity",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3710",
+"film": "v53 \"Lying Kick Outfit Change\" (atmospheric outfit change, 6.3s, vertical)"
+},
+{
+"id": "K199",
+"cn": "提膝跳切双装接力链",
+"en": "Knee-lift jump-cut two-outfit relay chain",
+"body": "clothing / fabric, legs / feet, camera / transition",
+"tag": "outfit-change transition · beat jump cut · dance",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3721",
+"film": "v54 \"Multiple-Choice Cool Sister\" (beat-synced outfit-change dance, 6.1s, vertical)"
+},
+{
+"id": "K200",
+"cn": "单腿跳旋前踢收腿切袜链",
+"en": "One-leg hop spin front kick, retract leg, stocking cut chain",
+"body": "clothing / fabric, legs / feet, spin / turn",
+"tag": "dance move · outfit-change transition",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3727",
+"film": "v54 \"Multiple-Choice Cool Sister\" (beat-synced outfit-change dance, 6.1s, vertical)"
+},
+{
+"id": "K201",
+"cn": "抱臂推镜框微活性链",
+"en": "Crossed arms push glasses micro-activity chain",
+"body": "hands / gesture, prop",
+"tag": "freeze pose · micro-activity",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3733",
+"film": "v54 \"Multiple-Choice Cool Sister\" (beat-synced outfit-change dance, 6.1s, vertical)"
+},
+{
+"id": "K202",
+"cn": "交叉步走秀进镜链",
+"en": "Cross-step runway walk into frame chain",
+"body": "legs / feet",
+"tag": "walk chain · costume physics",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3744",
+"film": "v55 \"Cool Sister Squat\" (high-heel squat shot, 8.9s, vertical)"
+},
+{
+"id": "K203",
+"cn": "侧身后坐深蹲凝镜链",
+"en": "Side-on sit-back deep squat gaze-to-lens chain",
+"body": "face / expression, legs / feet, floor / kneeling",
+"tag": "technical move · weight control",
+"dur": "5 beats",
+"src": "dance-motion-chain-h3.md:3750",
+"film": "v55 \"Cool Sister Squat\" (high-heel squat shot, 8.9s, vertical)"
+},
+{
+"id": "K204",
+"cn": "起立甩发切低蹲定格链",
+"en": "Stand up hair toss → cut to low squat freeze chain",
+"body": "hair, clothing / fabric, legs / feet",
+"tag": "outfit-change transition · pose jump cut · freeze pose",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3756",
+"film": "v55 \"Cool Sister Squat\" (high-heel squat shot, 8.9s, vertical)"
+},
+{
+"id": "K205",
+"cn": "黑丝长腿跨立入场合成链",
+"en": "Black-stocking long-leg straddle entry composite chain",
+"body": "clothing / fabric, legs / feet, floor / kneeling",
+"tag": "outfit-change transition · AI composite · floor POV",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3767",
+"film": "v56 \"Hunter and Prey\" (suit kneeling · black stockings, 5.3s, vertical, highly likely AI composite)"
+},
+{
+"id": "K206",
+"cn": "光斑跪仰猎物凝视链",
+"en": "Light-spot kneeling look-up \"prey\" gaze chain",
+"body": "face / expression, floor / kneeling, camera / transition",
+"tag": "freeze composition · micro-activity",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3773",
+"film": "v56 \"Hunter and Prey\" (suit kneeling · black stockings, 5.3s, vertical, highly likely AI composite)"
+},
+{
+"id": "K207",
+"cn": "旋身渐变形四连变装链",
+"en": "Spin gradual-morph four-stage outfit change chain",
+"body": "clothing / fabric, spin / turn, camera / transition",
+"tag": "outfit-change transition · AI morph",
+"dur": "7 beats",
+"src": "dance-motion-chain-h3.md:3784",
+"film": "v57 \"Hook You In\" (seductive uniform outfit-change dance, 10.0s, vertical, AI gradual morph)"
+},
+{
+"id": "K208",
+"cn": "制服御姐摇摆舞链",
+"en": "Uniform \"cool-sister\" sway dance chain",
+"body": "clothing / fabric, hips / torso",
+"tag": "dance move · costume physics",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3790",
+"film": "v57 \"Hook You In\" (seductive uniform outfit-change dance, 10.0s, vertical, AI gradual morph)"
+},
+{
+"id": "K209",
+"cn": "扶梯垂立下行转站台甩发走链",
+"en": "Escalator standing descent → platform hair-toss walk chain",
+"body": "hair, legs / feet",
+"tag": "walk chain · everyday feel",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3801",
+"film": "v58 \"Subway OOTD\" (relaxed everyday outfit, 8.5s, vertical)"
+},
+{
+"id": "K210",
+"cn": "蹲姿系鞋带与托脸深蹲微活性链",
+"en": "Squat tying shoelaces and chin-on-hand squat micro-activity chain",
+"body": "head, hands / gesture, prop",
+"tag": "freeze pose · micro-activity",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3807",
+"film": "v58 \"Subway OOTD\" (relaxed everyday outfit, 8.5s, vertical)"
+},
+{
+"id": "K211",
+"cn": "坐台伸腿卷袜口链",
+"en": "Sit on step, extend leg, roll sock cuff chain",
+"body": "hands / gesture, clothing / fabric, legs / feet",
+"tag": "costume physics · hand detail",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3818",
+"film": "v59 \"Mint Green\" (cool-sister outdoor pose, 7.8s, vertical)"
+},
+{
+"id": "K212",
+"cn": "深蹲托肘凝镜微活性链",
+"en": "Deep squat elbow-support gaze-to-lens micro-activity chain",
+"body": "face / expression, hands / gesture, legs / feet",
+"tag": "freeze pose · micro-activity",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3824",
+"film": "v59 \"Mint Green\" (cool-sister outdoor pose, 7.8s, vertical)"
+},
+{
+"id": "K213",
+"cn": "睡衣节拍猫耳手势链",
+"en": "Pajama beat cat-ear gesture chain",
+"body": "hands / gesture",
+"tag": "rhythm dance · pixel sticker",
+"dur": "5 beats",
+"src": "dance-motion-chain-h3.md:3835",
+"film": "v60 \"Tail Loading\" (Rhythm Heaven outfit change, 7.4s, vertical)"
+},
+{
+"id": "K214",
+"cn": "变装三级跳链",
+"en": "Outfit-change triple-jump chain",
+"body": "clothing / fabric, legs / feet, camera / transition",
+"tag": "outfit change · jump-cut triple",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:3841",
+"film": "v60 \"Tail Loading\" (Rhythm Heaven outfit change, 7.4s, vertical)"
+},
+{
+"id": "K215",
+"cn": "直行逼近步频跳剪链",
+"en": "Straight-ahead approach, stride-frequency jump-cut chain",
+"body": "legs / feet, camera / transition",
+"tag": "OOTD · stride-frequency jump cut",
+"dur": "5 beats",
+"src": "dance-motion-chain-h3.md:3852",
+"film": "v61 \"Leg Queen Pleated Skirt\" (commute school OOTD, 10.4s, vertical)"
+},
+{
+"id": "K216",
+"cn": "停步摆包定格解锁链",
+"en": "Stop, swing bag, freeze unlock chain",
+"body": "prop",
+"tag": "bag prop · swing arc",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:3858",
+"film": "v61 \"Leg Queen Pleated Skirt\" (commute school OOTD, 10.4s, vertical)"
+},
+{
+"id": "K217",
+"cn": "慢摇胯画横 8 链",
+"en": "Slow-sway hips draw horizontal figure-8 chain",
+"body": "hips / torso",
+"tag": "slow sway · micro-activity",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:3869",
+"film": "v62 \"White Dress Slow Sway\" (golden-roof rooftop slow sway, 15.5s, vertical)"
+},
+{
+"id": "K218",
+"cn": "指唇抚颊撩发闭环链",
+"en": "Finger-to-lips, stroke cheek, hair lift loop chain",
+"body": "hair, hands / gesture, camera / transition",
+"tag": "micro-activity · gesture chain",
+"dur": "5 beats",
+"src": "dance-motion-chain-h3.md:3875",
+"film": "v62 \"White Dress Slow Sway\" (golden-roof rooftop slow sway, 15.5s, vertical)"
+},
+{
+"id": "K219",
+"cn": "肩滚背转回眸链",
+"en": "Shoulder roll, back turn, look-back chain",
+"body": "head, spin / turn",
+"tag": "shoulder roll · back-turn look-back",
+"dur": "5 beats",
+"src": "dance-motion-chain-h3.md:3881",
+"film": "v62 \"White Dress Slow Sway\" (golden-roof rooftop slow sway, 15.5s, vertical)"
+},
+{
+"id": "K220",
+"cn": "POV 取景斜角让位链",
+"en": "POV framing, diagonal-angle make-way chain",
+"body": "camera / transition",
+"tag": "POV · framing composition",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3892",
+"film": "v63 \"Mint Green Diagonal\" (POV diagonal composition, 5.7s, vertical)"
+},
+{
+"id": "K221",
+"cn": "三连拍位闪切循环链",
+"en": "Triple beat-position flash-cut loop chain",
+"body": "camera / transition",
+"tag": "beat-position flash cut · triple",
+"dur": "5 beats",
+"src": "dance-motion-chain-h3.md:3898",
+"film": "v63 \"Mint Green Diagonal\" (POV diagonal composition, 5.7s, vertical)"
+},
+{
+"id": "K222",
+"cn": "坐地滑腿甩模糊变装链",
+"en": "Sit on floor slide legs, whip-blur outfit change chain",
+"body": "clothing / fabric, legs / feet, hips / torso",
+"tag": "seated · whip-blur outfit change",
+"dur": "5 beats",
+"src": "dance-motion-chain-h3.md:3909",
+"film": "v64 \"Drenched in Sweat\" (seated-on-floor outfit change, 7.6s, horizontal 60fps)"
+},
+{
+"id": "K223",
+"cn": "贴墙足尖磕墙微动链",
+"en": "Against wall, toe tap wall micro-motion chain",
+"body": "legs / feet",
+"tag": "against wall · micro-activity",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3915",
+"film": "v64 \"Drenched in Sweat\" (seated-on-floor outfit change, 7.6s, horizontal 60fps)"
+},
+{
+"id": "K224",
+"cn": "背身拢手回眸链",
+"en": "Back-turned gathered hands, look-back chain",
+"body": "head, hands / gesture, hips / torso",
+"tag": "back-turned · hip beat",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:3926",
+"film": "v65 \"Ideal Type\" (corridor occlusion outfit change, 8.9s, vertical)"
+},
+{
+"id": "K225",
+"cn": "撸衫蒙面旋转变装链",
+"en": "Pull shirt over face, spin outfit change chain",
+"body": "clothing / fabric, spin / turn",
+"tag": "occlusion outfit change · spin",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3932",
+"film": "v65 \"Ideal Type\" (corridor occlusion outfit change, 8.9s, vertical)"
+},
+{
+"id": "K226",
+"cn": "走廊慢摇甩发峰值链",
+"en": "Corridor slow-sway hair-toss peak chain",
+"body": "hair, hips / torso",
+"tag": "slow sway · hair-toss peak",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:3938",
+"film": "v65 \"Ideal Type\" (corridor occlusion outfit change, 8.9s, vertical)"
+},
+{
+"id": "K227",
+"cn": "跷腿甩鞋遮挡换装链",
+"en": "Crossed legs kick-off shoe occlusion outfit change chain",
+"body": "clothing / fabric, prop, legs / feet",
+"tag": "crossed legs · shoe-kick outfit change",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3949",
+"film": "v66 \"Guess You Like It\" (Tang Anqi · chair beat-synced outfit change, 5.1s, vertical)"
+},
+{
+"id": "K228",
+"cn": "卡点四连换装锚点链",
+"en": "Beat-synced four-stage outfit-change anchor chain (beat-synced four-stage outfit change)",
+"body": "clothing / fabric",
+"tag": "beat-synced four-stage outfit change",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:3955",
+"film": "v66 \"Guess You Like It\" (Tang Anqi · chair beat-synced outfit change, 5.1s, vertical)"
+},
+{
+"id": "K229",
+"cn": "踩点入画踝特写链",
+"en": "On-beat entry ankle close-up chain",
+"body": "prop, legs / feet, camera / transition",
+"tag": "low-camera close-up · rhythmic step",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3966",
+"film": "v67 \"Be Good OOTD\" (Tang Anqi · cool-sister OOTD multi-scene fast cut, 6.0s, vertical)"
+},
+{
+"id": "K230",
+"cn": "黑墙蹲踞抱膝凝视链",
+"en": "Black wall crouch hug-knees gaze chain",
+"body": "face / expression, legs / feet, camera / transition",
+"tag": "freeze composition · micro-activity",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3972",
+"film": "v67 \"Be Good OOTD\" (Tang Anqi · cool-sister OOTD multi-scene fast cut, 6.0s, vertical)"
+},
+{
+"id": "K231",
+"cn": "沙发后仰抚腿·拨发召手链",
+"en": "Sofa lean-back stroke leg · hair flick beckoning hand chain",
+"body": "hair, hands / gesture, legs / feet",
+"tag": "scene-change composite · POV beckon",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3978",
+"film": "v67 \"Be Good OOTD\" (Tang Anqi · cool-sister OOTD multi-scene fast cut, 6.0s, vertical)"
+},
+{
+"id": "K232",
+"cn": "车座拢膝托腮链",
+"en": "Car seat knees-together chin-support chain",
+"body": "head, legs / feet",
+"tag": "car interior frame-in-frame · micro-activity",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3989",
+"film": "v68 \"Mint Green Car Shot\" (Tang Anqi · car interior night mood, 6.7s, vertical)"
+},
+{
+"id": "K233",
+"cn": "低机位抚胫·后仰握枕链",
+"en": "Low camera stroke shin · lean-back hold pillow chain",
+"body": "camera / transition",
+"tag": "low camera + lean-back · POV",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:3995",
+"film": "v68 \"Mint Green Car Shot\" (Tang Anqi · car interior night mood, 6.7s, vertical)"
+},
+{
+"id": "K234",
+"cn": "站姿拧胯绕膝链",
+"en": "Standing hip twist knee circle chain",
+"body": "legs / feet, hips / torso",
+"tag": "full-body standing · beat sync",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4006",
+"film": "v69 \"Mint Green Not Heartburning\" (showcase fast cut, 6.5s, vertical)"
+},
+{
+"id": "K235",
+"cn": "红底抬腿·甩移近景链",
+"en": "Red-sole leg lift · whip-move close-up chain",
+"body": "legs / feet, hips / torso, camera / transition",
+"tag": "fast cut + whip camera · physics peak",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4012",
+"film": "v69 \"Mint Green Not Heartburning\" (showcase fast cut, 6.5s, vertical)"
+},
+{
+"id": "K236",
+"cn": "地板盘坐举发链",
+"en": "Floor cross-legged lift hair chain",
+"body": "hair, floor / kneeling",
+"tag": "innocent style · micro-activity",
+"dur": "2 beats",
+"src": "dance-motion-chain-h3.md:4023",
+"film": "v70 \"Miss Me in 5 Seconds\" (contrast outfit change, 5.3s, vertical)"
+},
+{
+"id": "K237",
+"cn": "台沿散发斜倚链",
+"en": "Platform edge loose-hair recline chain",
+"body": "hair, clothing / fabric",
+"tag": "after outfit change · lazy recline",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4029",
+"film": "v70 \"Miss Me in 5 Seconds\" (contrast outfit change, 5.3s, vertical)"
+},
+{
+"id": "K238",
+"cn": "黑场复活·并膝撩鬓链",
+"en": "Black-frame revival · knees together tuck hair behind ear chain",
+"body": "hair, legs / feet, camera / transition",
+"tag": "black-frame transition · freeze",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4035",
+"film": "v70 \"Miss Me in 5 Seconds\" (contrast outfit change, 5.3s, vertical)"
+},
+{
+"id": "K239",
+"cn": "掌心贴胸慢滑链",
+"en": "Palm on chest slow slide chain",
+"body": "hands / gesture, camera / transition",
+"tag": "livestream close-up · POV interaction",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4046",
+"film": "v71 \"Flirting Through the Screen · Sailor Hat\" (livestream close-up POV interaction, 30.1s, vertical)"
+},
+{
+"id": "K240",
+"cn": "耳机线逗唇链",
+"en": "Earphone cord tease lips chain",
+"body": "prop, camera / transition",
+"tag": "prop interaction · POV",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4052",
+"film": "v71 \"Flirting Through the Screen · Sailor Hat\" (livestream close-up POV interaction, 30.1s, vertical)"
+},
+{
+"id": "K241",
+"cn": "转身撩发踢腿链",
+"en": "Turn, hair lift, leg kick chain",
+"body": "hair, legs / feet, spin / turn",
+"tag": "livestream wide · inertia peak",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4063",
+"film": "v72 \"Flirting Through the Screen · You're Here\" (livestream wide POV interaction, 18.4s, vertical)"
+},
+{
+"id": "K242",
+"cn": "拾杯托颊·粉盒沉降递送链",
+"en": "Pick up cup to cheek · powder compact lowering present chain",
+"body": "prop, camera / transition",
+"tag": "prop chain · POV",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4069",
+"film": "v72 \"Flirting Through the Screen · You're Here\" (livestream wide POV interaction, 18.4s, vertical)"
+},
+{
+"id": "K243",
+"cn": "背面跪坐拢发链",
+"en": "Back-view kneeling-sit gather hair chain",
+"body": "hair, floor / kneeling",
+"tag": "full back view · entry path",
+"dur": "2 beats",
+"src": "dance-motion-chain-h3.md:4080",
+"film": "v73 \"Beautiful Back Kill\" (study real-scene back showcase, 6.4s, vertical)"
+},
+{
+"id": "K244",
+"cn": "美背撩发倾泻链",
+"en": "Beautiful-back hair lift cascade chain",
+"body": "hair",
+"tag": "technical peak · slow inertia texture",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4086",
+"film": "v73 \"Beautiful Back Kill\" (study real-scene back showcase, 6.4s, vertical)"
+},
+{
+"id": "K245",
+"cn": "书架坐姿双镜位链",
+"en": "Bookshelf seated dual camera-position chain",
+"body": "floor / kneeling, camera / transition",
+"tag": "seated · back-line meaning · micro-activity",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:4097",
+"film": "v74 \"Bookshelf Bare Back\" (vintage study portrait, 9.0s, vertical, AI portrait slideshow)"
+},
+{
+"id": "K246",
+"cn": "椭圆镜披肩滑臂回头链",
+"en": "Oval mirror, shawl slide off arms, look back chain",
+"body": "head, hands / gesture, clothing / fabric",
+"tag": "costume physics · mirror geometry · look-back",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4103",
+"film": "v74 \"Bookshelf Bare Back\" (vintage study portrait, 9.0s, vertical, AI portrait slideshow)"
+},
+{
+"id": "K247",
+"cn": "电梯角慢转头扫镜链",
+"en": "Elevator corner slow head turn sweep to lens chain",
+"body": "face / expression, head, spin / turn",
+"tag": "micro-activity · gaze rhythm",
+"dur": "2 beats",
+"src": "dance-motion-chain-h3.md:4114",
+"film": "v75 \"Champagne Tulle\" (gown portrait, 17.4s, vertical)"
+},
+{
+"id": "K248",
+"cn": "捻发下滑别发链",
+"en": "Pinch hair, slide down, tuck behind ear chain",
+"body": "hair, hands / gesture",
+"tag": "hand detail · hair physics",
+"dur": "2 beats",
+"src": "dance-motion-chain-h3.md:4120",
+"film": "v75 \"Champagne Tulle\" (gown portrait, 17.4s, vertical)"
+},
+{
+"id": "K249",
+"cn": "捏纱垂眸举机链",
+"en": "Pinch tulle, eyes down, raise phone chain",
+"body": "face / expression, clothing / fabric, prop",
+"tag": "costume physics · prop interaction",
+"dur": "2 beats",
+"src": "dance-motion-chain-h3.md:4126",
+"film": "v75 \"Champagne Tulle\" (gown portrait, 17.4s, vertical)"
+},
+{
+"id": "K250",
+"cn": "夜桥顺发下滑双回链",
+"en": "Night bridge smooth hair slide-down, double return chain",
+"body": "hair, hands / gesture",
+"tag": "hand detail · hair physics",
+"dur": "2 beats",
+"src": "dance-motion-chain-h3.md:4137",
+"film": "v76 \"Night Bridge Black Satin\" (night street shoot, 9.7s, vertical)"
+},
+{
+"id": "K251",
+"cn": "背影抓发抛落链",
+"en": "From-behind grab hair, toss down chain",
+"body": "hair, camera / transition",
+"tag": "back-line meaning · hair physics · back-view camera",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4143",
+"film": "v76 \"Night Bridge Black Satin\" (night street shoot, 9.7s, vertical)"
+},
+{
+"id": "K252",
+"cn": "皮草搭臂提裙回眸链",
+"en": "Fur over arm, lift skirt, look back chain",
+"body": "head, hands / gesture, clothing / fabric",
+"tag": "costume physics · seated · look-back",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4149",
+"film": "v76 \"Night Bridge Black Satin\" (night street shoot, 9.7s, vertical)"
+},
+{
+"id": "K253",
+"cn": "拳掌抛送花瓣生链",
+"en": "Fist-to-palm toss petals \"bloom\" chain",
+"body": "hands / gesture, prop",
+"tag": "gesture · VFX trigger · prop interaction",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4160",
+"film": "v77 \"Birthday Pink Tulle\" (girl portrait birthday room, 8.0s, vertical, high-confidence AI)"
+},
+{
+"id": "K254",
+"cn": "镜前比心托腮链",
+"en": "In-front-of-mirror heart, chin-support chain",
+"body": "head, hands / gesture",
+"tag": "selfie gesture · orbiting VFX",
+"dur": "2 beats",
+"src": "dance-motion-chain-h3.md:4166",
+"film": "v77 \"Birthday Pink Tulle\" (girl portrait birthday room, 8.0s, vertical, high-confidence AI)"
+},
+{
+"id": "K255",
+"cn": "白套抬腿变装跳剪链",
+"en": "White outfit leg lift outfit-change jump-cut chain",
+"body": "clothing / fabric, prop, legs / feet",
+"tag": "outfit-change jump cut · prop transfer · beat sync",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4177",
+"film": "v78 \"Leopard Print Outfit Change\" (indoor outfit change, 7.8s, vertical)"
+},
+{
+"id": "K256",
+"cn": "豹纹直线猫步抓发链",
+"en": "Leopard-print straight catwalk grab hair chain",
+"body": "hair, legs / feet",
+"tag": "runway · grab hair · straight-line borrowing",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4183",
+"film": "v78 \"Leopard Print Outfit Change\" (indoor outfit change, 7.8s, vertical)"
+},
+{
+"id": "K257",
+"cn": "并膝下蹲坍坐悬指链",
+"en": "Knees-together squat sink-to-sit dangling finger chain",
+"body": "face / expression, hands / gesture, legs / feet",
+"tag": "squat discipline · floor camera · gaze contrast",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:4194",
+"film": "v79 \"Pick Up Toy at Floor Level\" (home kitchen floor camera, 7.2s, vertical)"
+},
+{
+"id": "K258",
+"cn": "贴地伸腿红底弹踢链",
+"en": "Floor-level leg stretch, red-sole flick kick chain",
+"body": "legs / feet, floor / kneeling, camera / transition",
+"tag": "leg detail · sole meaning · floor camera",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4200",
+"film": "v79 \"Pick Up Toy at Floor Level\" (home kitchen floor camera, 7.2s, vertical)"
+},
+{
+"id": "K259",
+"cn": "车库交叉步停格链",
+"en": "Garage cross-step freeze chain",
+"body": "legs / feet",
+"tag": "runway · in-frame focus · freeze standing",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4211",
+"film": "v80 \"Garage Pleats\" (underground garage OOTD, 11.7s, vertical)"
+},
+{
+"id": "K260",
+"cn": "踮脚转踝换向交叉链",
+"en": "Tiptoe ankle turn, direction-change cross chain",
+"body": "legs / feet, spin / turn, camera / transition",
+"tag": "leg detail · hosiery physics · legs-only camera",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4217",
+"film": "v80 \"Garage Pleats\" (underground garage OOTD, 11.7s, vertical)"
+},
+{
+"id": "K261",
+"cn": "静位跳切袜变装链",
+"en": "Static-position jump-cut stocking outfit change chain",
+"body": "hands / gesture, clothing / fabric, legs / feet",
+"tag": "outfit-change jump cut · same camera · hand-cover cut · beat sync",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4228",
+"film": "v81 \"Naughty Cool Sister Outfit Change\" (cool-sister pose outfit change, 8.2s, vertical)"
+},
+{
+"id": "K262",
+"cn": "二段换袜摘镜收势链",
+"en": "Two-stage stocking swap, remove glasses closing chain",
+"body": "hands / gesture, clothing / fabric, prop",
+"tag": "outfit-change jump cut · prop in hand · continuous closing",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4234",
+"film": "v81 \"Naughty Cool Sister Outfit Change\" (cool-sister pose outfit change, 8.2s, vertical)"
+},
+{
+"id": "K263",
+"cn": "四宫格错拍跳切变装链",
+"en": "Four-grid offset-beat jump-cut outfit change chain",
+"body": "clothing / fabric, legs / feet, camera / transition",
+"tag": "split-screen outfit change · track jump cut · offset beat",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:4245",
+"film": "v82 \"Golf Four-Grid\" (split-screen outfit-change dance, 9.3s, vertical, suspected AIGC)"
+},
+{
+"id": "K264",
+"cn": "挥杆扫臂转身背影杀链",
+"en": "Golf swing arm sweep turn back-view-kill chain",
+"body": "hands / gesture, spin / turn, camera / transition",
+"tag": "dance · back view · split-screen sync · inertia carry",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4251",
+"film": "v82 \"Golf Four-Grid\" (split-screen outfit-change dance, 9.3s, vertical, suspected AIGC)"
+},
+{
+"id": "K265",
+"cn": "交叉挥砍杀杀杀舞蹈链",
+"en": "Cross chop \"kill kill kill\" dance chain",
+"body": "legs / feet",
+"tag": "dance · force alignment · costume physics",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4262",
+"film": "v83 \"Kill Kill Kill\" (comment-reply outfit-change dance, 20.3s, vertical)"
+},
+{
+"id": "K266",
+"cn": "撞镜模糊缝合变装链",
+"en": "Hit-the-lens blur-seam outfit change chain",
+"body": "clothing / fabric",
+"tag": "outfit change · lens-hit seam · focus return",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4268",
+"film": "v83 \"Kill Kill Kill\" (comment-reply outfit-change dance, 20.3s, vertical)"
+},
+{
+"id": "K267",
+"cn": "拇指下滑抚腿摆姿链",
+"en": "Thumb slide down stroke leg pose chain",
+"body": "face / expression, legs / feet",
+"tag": "pose · gaze guide · leg line",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4274",
+"film": "v83 \"Kill Kill Kill\" (comment-reply outfit-change dance, 20.3s, vertical)"
+},
+{
+"id": "K268",
+"cn": "脚趾按压拉线开篇链",
+"en": "Toe press pull-string opening chain",
+"body": "prop, legs / feet",
+"tag": "foot close-up · prop operation · gather-power pause",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4285",
+"film": "v84 \"Never Judge Legs\" (foot creative transition + knees-together pose, 6.5s, vertical, mixed)"
+},
+{
+"id": "K269",
+"cn": "线牵引甩镜缝合转场链",
+"en": "String-pull whip-camera seam transition chain",
+"body": "prop, hips / torso, camera / transition",
+"tag": "transition · prop pull · whip-camera blur",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4291",
+"film": "v84 \"Never Judge Legs\" (foot creative transition + knees-together pose, 6.5s, vertical, mixed)"
+},
+{
+"id": "K270",
+"cn": "并膝交腿手套抵唇摆姿链",
+"en": "Knees-together crossed legs, gloved hand to lips pose chain",
+"body": "hands / gesture, legs / feet, hips / torso",
+"tag": "pose · knees-together discipline · micro sway",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4297",
+"film": "v84 \"Never Judge Legs\" (foot creative transition + knees-together pose, 6.5s, vertical, mixed)"
+},
+{
+"id": "K271",
+"cn": "拖箱 POV 步态链",
+"en": "Pull-suitcase POV gait chain",
+"body": "prop, legs / feet, camera / transition",
+"tag": "POV walking · prop physics · spatial advance",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4308",
+"film": "v85 \"Hangzhou Summer Legs\" (POV pull-suitcase + shadow show, 14.5s, vertical, ~22fps)"
+},
+{
+"id": "K272",
+"cn": "抬镜影子秀转场链",
+"en": "Raise camera shadow-show transition chain",
+"body": "camera / transition",
+"tag": "transition · cutless tilt-up · silhouette composition",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4314",
+"film": "v85 \"Hangzhou Summer Legs\" (POV pull-suitcase + shadow show, 14.5s, vertical, ~22fps)"
+},
+{
+"id": "K273",
+"cn": "起身踢腿掩剪变装跳剪链",
+"en": "Rise kick cover-cut outfit-change jump-cut chain",
+"body": "clothing / fabric, prop, legs / feet",
+"tag": "outfit-change jump cut · prop transfer · kick cover cut",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:4325",
+"film": "v86 \"Leg Queen\" (blue chair outfit change leg showcase, 9.6s, vertical, suspected AIGC)"
+},
+{
+"id": "K274",
+"cn": "举腿 V 位-交腿落姿链",
+"en": "Raise legs V position - crossed-legs landing pose chain",
+"body": "legs / feet, camera / transition",
+"tag": "leg line · AI morph-transition check",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:4331",
+"film": "v86 \"Leg Queen\" (blue chair outfit change leg showcase, 9.6s, vertical, suspected AIGC)"
+},
+{
+"id": "K275",
+"cn": "白 T 搓脱单镜变装链",
+"en": "White T-shirt rub-off single-shot outfit change chain",
+"body": "clothing / fabric",
+"tag": "single-shot outfit change · fabric physics · pre-worn reveal",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:4342",
+"film": "v87 \"Pure-Desire Hand-Rub Outfit Change\" (single-shot rub-off outfit change, 6.4s, vertical)"
+},
+{
+"id": "K276",
+"cn": "甩布收势胯摆链",
+"en": "Fling cloth closing hip sway chain",
+"body": "clothing / fabric, hips / torso",
+"tag": "closing · costume physics · beat freeze",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4348",
+"film": "v87 \"Pure-Desire Hand-Rub Outfit Change\" (single-shot rub-off outfit change, 6.4s, vertical)"
+},
+{
+"id": "K277",
+"cn": "吧台坐姿交叉腿甩发链",
+"en": "Bar-counter seated crossed legs hair toss chain",
+"body": "hair, hands / gesture, legs / feet",
+"tag": "cool-sister pose · styled opening · hair-wave inertia",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4359",
+"film": "v88 \"Black Stockings Pure Desire\" (cool-sister pose, 7.97s, vertical)"
+},
+{
+"id": "K278",
+"cn": "跳切换姿五连机制链",
+"en": "Jump-cut pose change five-stage mechanism chain",
+"body": "clothing / fabric, prop, legs / feet",
+"tag": "cool-sister pose · same-outfit jump cut · glasses rotation",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:4365",
+"film": "v88 \"Black Stockings Pure Desire\" (cool-sister pose, 7.97s, vertical)"
+},
+{
+"id": "K279",
+"cn": "深蹲拢发放落链",
+"en": "Deep squat gather hair release chain",
+"body": "hair, legs / feet",
+"tag": "cool-sister pose · hairstyle open · pitch-angle switch",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:4371",
+"film": "v88 \"Black Stockings Pure Desire\" (cool-sister pose, 7.97s, vertical)"
+},
+{
+"id": "K280",
+"cn": "拢发遮手跳切变装链",
+"en": "Gather hair cover-hands jump-cut outfit change chain",
+"body": "hair, hands / gesture, clothing / fabric",
+"tag": "hand-cover outfit change · light/dark cover · fabric-property shift",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:4382",
+"film": "v89 \"My Hair\" (cool-sister hand-cover outfit change, 5.2s, vertical)"
+},
+{
+"id": "K281",
+"cn": "手扶头烟雾定妆+模糊脉冲链",
+"en": "Hand on head smoke styled look + blur pulse chain",
+"body": "head, hands / gesture",
+"tag": "cool-sister pose · smoke overlay · beat defocus",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4388",
+"film": "v89 \"My Hair\" (cool-sister hand-cover outfit change, 5.2s, vertical)"
+},
+{
+"id": "K282",
+"cn": "低机位入场走腿链",
+"en": "Low-camera entry walking-legs chain",
+"body": "legs / feet, camera / transition",
+"tag": "leg-focused entry · ultra-low upward · red-sole flash",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:4399",
+"film": "v90 \"What's Under the Table\" (contrast meme composite, 4.87s, vertical)"
+},
+{
+"id": "K283",
+"cn": "巨腿框景揭秘接面试官坐姿链",
+"en": "Giant-leg frame reveal → interviewer seated pose chain",
+"body": "legs / feet, floor / kneeling",
+"tag": "frame composite · focus pull · contrast reveal",
+"dur": "5 beats",
+"src": "dance-motion-chain-h3.md:4405",
+"film": "v90 \"What's Under the Table\" (contrast meme composite, 4.87s, vertical)"
+},
+{
+"id": "K284",
+"cn": "背影顶胯转身甩发链",
+"en": "From-behind hip pop turn hair toss chain",
+"body": "hair, hips / torso, spin / turn",
+"tag": "qipao sway · back-view opening · 180° turn",
+"dur": "5 beats",
+"src": "dance-motion-chain-h3.md:4416",
+"film": "v91 \"Houyi Sway\" (qipao sway, 10.63s, vertical)"
+},
+{
+"id": "K285",
+"cn": "遮眼摇胯后裔摇标准件",
+"en": "Cover-eyes hip sway \"Houyi sway\" standard piece",
+"body": "face / expression, hips / torso",
+"tag": "Houyi sway · anchored upper body · pelvis half-beat groove",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4422",
+"film": "v91 \"Houyi Sway\" (qipao sway, 10.63s, vertical)"
+},
+{
+"id": "K286",
+"cn": "点胸拳平指摆臂收尾链",
+"en": "Point-chest fist, flat point, arm swing closing chain",
+"body": "hands / gesture, hips / torso",
+"tag": "Houyi sway · arm combo · freeze closing",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:4428",
+"film": "v91 \"Houyi Sway\" (qipao sway, 10.63s, vertical)"
+},
+{
+"id": "K287",
+"cn": "甩镜模糊快剪摆拍机制链",
+"en": "Whip-camera blur fast-cut pose mechanism chain",
+"body": "hips / torso, camera / transition",
+"tag": "environment posing · double-cover transition · seven stations",
+"dur": "7 beats",
+"src": "dance-motion-chain-h3.md:4439",
+"film": "v92 \"Strong Ones Get the Shot\" (restroom pose fast cut, 10.37s, vertical)"
+},
+{
+"id": "K288",
+"cn": "背镜拉衣跷腿摆链",
+"en": "Back to mirror pull clothes, crossed-leg pose chain",
+"body": "clothing / fabric, legs / feet",
+"tag": "mirror double image · collar-pull detail · weight anchor",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:4445",
+"film": "v92 \"Strong Ones Get the Shot\" (restroom pose fast cut, 10.37s, vertical)"
+},
+{
+"id": "K289",
+"cn": "背身入场原地回旋链",
+"en": "Back-turned entry in-place spin chain",
+"body": "clothing / fabric, spin / turn",
+"tag": "energetic style · centrifugal skirt · plain-scene spin",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:4456",
+"film": "v93 \"Waka-Waka Is Back to Kill\" (energetic cheerleader, 9.97s, vertical)"
+},
+{
+"id": "K290",
+"cn": "拍手斜举哇咔摇摆链",
+"en": "Clap diagonal raise \"waka\" sway chain",
+"body": "hands / gesture, hips / torso",
+"tag": "energetic hot dance · clap = beat · one take",
+"dur": "7 beats",
+"src": "dance-motion-chain-h3.md:4462",
+"film": "v93 \"Waka-Waka Is Back to Kill\" (energetic cheerleader, 9.97s, vertical)"
+},
+{
+"id": "K291",
+"cn": "裸足持鞋逗鞋链",
+"en": "Barefoot holding shoe tease-shoe chain",
+"body": "prop, legs / feet",
+"tag": "prop interaction · barefoot opening · shoe is the star",
+"dur": "5 beats",
+"src": "dance-motion-chain-h3.md:4473",
+"film": "v94 \"Red High Heels\" (beat-synced outfit change, 6.23s, vertical)"
+},
+{
+"id": "K292",
+"cn": "抬腿甩鞋遮切变装+袜类交替卡点链",
+"en": "Leg lift shoe toss cover-cut outfit change + stocking alternation beat chain",
+"body": "clothing / fabric, prop, legs / feet",
+"tag": "action-cover outfit change · hosiery beat · same outfit different stockings",
+"dur": "8 beats",
+"src": "dance-motion-chain-h3.md:4479",
+"film": "v94 \"Red High Heels\" (beat-synced outfit change, 6.23s, vertical)"
+},
+{
+"id": "K293",
+"cn": "肩球换手展示摇",
+"en": "Ball on shoulder hand-switch display sway",
+"body": "hands / gesture, prop, hips / torso",
+"tag": "cheerleader · prop anchor · pelvis side shift",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:4490",
+"film": "v95 \"Choose Your Home Team\" (World Cup cheerleader AI outfit change, 9.4s, vertical)"
+},
+{
+"id": "K294",
+"cn": "抛球落手摆胯",
+"en": "Toss ball catch swing hip",
+"body": "prop, legs / feet, hips / torso",
+"tag": "cheerleader · toss-catch pause · knee cushion",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4496",
+"film": "v95 \"Choose Your Home Team\" (World Cup cheerleader AI outfit change, 9.4s, vertical)"
+},
+{
+"id": "K295",
+"cn": "旋糊/瞬换/白光三式变装机制链",
+"en": "Spin-blur / instant swap / white-flash three-form outfit-change mechanism chain",
+"body": "clothing / fabric, spin / turn, camera / transition",
+"tag": "AI outfit-change mechanism · same-camera swap",
+"dur": "5 beats",
+"src": "dance-motion-chain-h3.md:4502",
+"film": "v95 \"Choose Your Home Team\" (World Cup cheerleader AI outfit change, 9.4s, vertical)"
+},
+{
+"id": "K296",
+"cn": "卧起撩发锁骨点摆拍链",
+"en": "Lie-to-sit hair lift, collarbone point pose chain",
+"body": "hair, hands / gesture, clothing / fabric",
+"tag": "rooftop pose · core side bend · hair inertia",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4513",
+"film": "v96 \"Hot Girl Jersey\" (rooftop jersey pose, 10.0s, vertical, mid-high AI)"
+},
+{
+"id": "K297",
+"cn": "背影甩发转身埋发链",
+"en": "From-behind hair toss turn bury-in-hair chain",
+"body": "hair, hands / gesture, hips / torso",
+"tag": "rooftop pose · W-frame elbow rest · half-beat pelvis",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4519",
+"film": "v96 \"Hot Girl Jersey\" (rooftop jersey pose, 10.0s, vertical, mid-high AI)"
+},
+{
+"id": "K298",
+"cn": "背身跪姿顶胯撩发链",
+"en": "Back-turned kneeling hip pop hair lift chain",
+"body": "hair, clothing / fabric, hips / torso",
+"tag": "blue-dress atmosphere · back-view S-curve · smeared morph",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:4530",
+"film": "v97 \"Blue Dress Atmosphere\" (blue lace outdoor atmosphere pose, 9.1s, vertical, high AI)"
+},
+{
+"id": "K299",
+"cn": "旋转躺石伸展链",
+"en": "Spin lie-on-rock stretch chain",
+"body": "hands / gesture, clothing / fabric, prop",
+"tag": "blue-dress atmosphere · rotating composition · finger-fan slow spread",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4536",
+"film": "v97 \"Blue Dress Atmosphere\" (blue lace outdoor atmosphere pose, 9.1s, vertical, high AI)"
+},
+{
+"id": "K300",
+"cn": "指地画圈飞吻摇胯链",
+"en": "Finger-to-ground circle, blow kiss, hip sway chain",
+"body": "face / expression, hands / gesture, legs / feet",
+"tag": "Jiatong sway · index-finger circle · feet anchored pelvis glide",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:4547",
+"film": "v98 \"Jiatong Sway\" (black outfit slow-sway finger dance, 9.3s, vertical, high AI)"
+},
+{
+"id": "K301",
+"cn": "腰际手波侧展掌链",
+"en": "Waist-level hand wave, side open-palm chain",
+"body": "hands / gesture, hips / torso",
+"tag": "Jiatong sway · tray palm · finger wave",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:4553",
+"film": "v98 \"Jiatong Sway\" (black outfit slow-sway finger dance, 9.3s, vertical, high AI)"
+},
+{
+"id": "K302",
+"cn": "开场挥手拳胸摇",
+"en": "Opening wave, fist-to-chest sway",
+"body": "hands / gesture, hips / torso, camera / transition",
+"tag": "Moduo-moduo · four-grid sync · high-position wave",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4564",
+"film": "v99 \"Moduo-moduo\" (four-grid sync outfit-change beat, 9.3s, vertical, confirmed AI)"
+},
+{
+"id": "K303",
+"cn": "四格级联换装卡点机制链",
+"en": "Four-grid cascade outfit-change beat mechanism chain",
+"body": "clothing / fabric, camera / transition",
+"tag": "AI outfit-change mechanism · four-grid collage · accent burst",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:4570",
+"film": "v99 \"Moduo-moduo\" (four-grid sync outfit-change beat, 9.3s, vertical, confirmed AI)"
+},
+{
+"id": "K304",
+"cn": "开手举臂入场链",
+"en": "Open hands raise arms entry chain",
+"body": "hands / gesture, legs / feet",
+"tag": "jumpstyle · open shoulders → W raised arms",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:4581",
+"film": "v100 \"jumpstyle\" (white shirt jump-step outfit change black stockings, 6.0s, vertical, high AI)"
+},
+{
+"id": "K305",
+"cn": "jumpstyle 双脚跳交叉踢步链",
+"en": "Jumpstyle two-foot hop cross kick-step chain",
+"body": "hands / gesture, legs / feet",
+"tag": "jumpstyle · airborne bounce · scissor arm swing",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:4587",
+"film": "v100 \"jumpstyle\" (white shirt jump-step outfit change black stockings, 6.0s, vertical, high AI)"
+},
+{
+"id": "K306",
+"cn": "卡点瞬换装高跟鞋摆胯收势链",
+"en": "Beat-synced instant outfit swap, high-heel hip sway closing chain",
+"body": "clothing / fabric, prop, legs / feet",
+"tag": "AI outfit-change mechanism · jump-cut swap · amplitude decay",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:4593",
+"film": "v100 \"jumpstyle\" (white shirt jump-step outfit change black stockings, 6.0s, vertical, high AI)"
+},
+{
+"id": "K307",
+"cn": "下颌收手捏指摆胯链",
+"en": "Chin-tuck gathered hands pinch fingers hip sway chain",
+"body": "head, hands / gesture, clothing / fabric",
+"tag": "gold-diamond dress slow sway · face-guard fist · fingertip pinch",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:4604",
+"film": "v101 \"Tight Dress\" (gold-diamond dress slow-sway gesture, 9.1s, vertical, high AI)"
+},
+{
+"id": "K308",
+"cn": "白糊形变接缝扭胯展臂收势链",
+"en": "White-blur morph seam, hip twist open-arms closing chain",
+"body": "hands / gesture, clothing / fabric, hips / torso",
+"tag": "AI outfit-change mechanism · diagonal bow-draw · open-hands freeze",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:4610",
+"film": "v101 \"Tight Dress\" (gold-diamond dress slow-sway gesture, 9.1s, vertical, high AI)"
+},
+{
+"id": "K309",
+"cn": "手机锁屏+红底鞋前景引导揭示链",
+"en": "Phone lock screen + red-sole shoe foreground guide reveal chain",
+"body": "prop, floor / kneeling",
+"tag": "prop guide · focus reveal",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:4621",
+"film": "v102 \"All-Black Cool Sister\" (slow groove seated pose, 8.0s, vertical)"
+},
+{
+"id": "K310",
+"cn": "地板倚沙发交腿延伸摆拍链",
+"en": "Floor lean-on-sofa crossed legs extended pose chain",
+"body": "legs / feet, floor / kneeling, camera / transition",
+"tag": "seated pose · toe loop",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:4627",
+"film": "v102 \"All-Black Cool Sister\" (slow groove seated pose, 8.0s, vertical)"
+},
+{
+"id": "K311",
+"cn": "甩镜遮切转场链",
+"en": "Whip-camera cover-cut transition chain",
+"body": "hips / torso, camera / transition",
+"tag": "transition mechanism · motion-blur cover cut",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4633",
+"film": "v102 \"All-Black Cool Sister\" (slow groove seated pose, 8.0s, vertical)"
+},
+{
+"id": "K312",
+"cn": "学妹装理带展臂链",
+"en": "Junior-schoolgirl outfit fix strap, open arms chain",
+"body": "hands / gesture, clothing / fabric",
+"tag": "entry pose · contrast build-up",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:4644",
+"film": "v103 \"Win You Over\" (junior-schoolgirl contrast double outfit change, 7.5s, vertical, confirmed AI gradual)"
+},
+{
+"id": "K313",
+"cn": "AI 渐变双段变装链",
+"en": "AI gradual-morph two-stage outfit change chain",
+"body": "clothing / fabric",
+"tag": "AI outfit-change mechanism · gradual + oscillation",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:4650",
+"film": "v103 \"Win You Over\" (junior-schoolgirl contrast double outfit change, 7.5s, vertical, confirmed AI gradual)"
+},
+{
+"id": "K314",
+"cn": "椅坐蕾丝袜甩鞭链",
+"en": "Chair-sit lace stockings whip-flick chain",
+"body": "clothing / fabric, prop, hips / torso",
+"tag": "seated cool-sister · red-sole shoe display",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:4656",
+"film": "v103 \"Win You Over\" (junior-schoolgirl contrast double outfit change, 7.5s, vertical, confirmed AI gradual)"
+},
+{
+"id": "K315",
+"cn": "出画换装双轮回入画链",
+"en": "Exit-frame outfit change, two rounds back into frame chain",
+"body": "clothing / fabric, legs / feet",
+"tag": "walk-path outfit-change mechanism · empty-shot handoff",
+"dur": "8 beats",
+"src": "dance-motion-chain-h3.md:4667",
+"film": "v104 \"Wings of Dream\" (exit-frame outfit change + tassel light hop, 18.6s, vertical)"
+},
+{
+"id": "K316",
+"cn": "流苏裙手势浅跳链",
+"en": "Tassel-skirt gesture light-hop chain",
+"body": "hands / gesture, clothing / fabric, legs / feet",
+"tag": "gesture light hop · tassel physics",
+"dur": "8 beats",
+"src": "dance-motion-chain-h3.md:4673",
+"film": "v104 \"Wings of Dream\" (exit-frame outfit change + tassel light hop, 18.6s, vertical)"
+},
+{
+"id": "K317",
+"cn": "交叉腕上举 V 收尾链",
+"en": "Crossed wrists raised V closing chain",
+"body": "spin / turn",
+"tag": "ending freeze · slow wrist spin",
+"dur": "3 beats",
+"src": "dance-motion-chain-h3.md:4679",
+"film": "v104 \"Wings of Dream\" (exit-frame outfit change + tassel light hop, 18.6s, vertical)"
+},
+{
+"id": "K318",
+"cn": "办公椅搓手亮底鞋链",
+"en": "Office chair rub hands show red soles chain",
+"body": "hands / gesture, clothing / fabric, prop",
+"tag": "pre-outfit-change · prop build-up",
+"dur": "5 beats",
+"src": "dance-motion-chain-h3.md:4690",
+"film": "v105 \"Many Styles\" (office chair four-stage jump-cut outfit change, 5.0s, vertical)"
+},
+{
+"id": "K319",
+"cn": "同姿四连跳切换装链",
+"en": "Same-pose four-stage jump-cut outfit change chain",
+"body": "hands / gesture, clothing / fabric, prop",
+"tag": "stocking/shoe alternation beat · crossed-arms anchor",
+"dur": "8 beats",
+"src": "dance-motion-chain-h3.md:4696",
+"film": "v105 \"Many Styles\" (office chair four-stage jump-cut outfit change, 5.0s, vertical)"
+},
+{
+"id": "K320",
+"cn": "背身行走转身回眸链",
+"en": "Back-turned walk, turn around, look back chain",
+"body": "hair, head, legs / feet",
+"tag": "opening walk · hair inertia",
+"dur": "4 beats",
+"src": "dance-motion-chain-h3.md:4707",
+"film": "v106 \"Hot Dance Plan\" (back-turned entry + piece-by-piece dressing + captain uniform light hop, 6.9s, vertical)"
+},
+{
+"id": "K321",
+"cn": "逐件上装三连跳切链",
+"en": "Piece-by-piece dressing triple jump-cut chain",
+"body": "clothing / fabric, legs / feet, camera / transition",
+"tag": "progressive outfit-change mechanism · single-item increment",
+"dur": "6 beats",
+"src": "dance-motion-chain-h3.md:4713",
+"film": "v106 \"Hot Dance Plan\" (back-turned entry + piece-by-piece dressing + captain uniform light hop, 6.9s, vertical)"
+},
+{
+"id": "K322",
+"cn": "交叉腿站姿手势波链",
+"en": "Crossed-leg standing gesture wave chain",
+"body": "hands / gesture, legs / feet",
+"tag": "standing light hop · wrist-finger sequence",
+"dur": "7 beats",
+"src": "dance-motion-chain-h3.md:4719",
+"film": "v106 \"Hot Dance Plan\" (back-turned entry + piece-by-piece dressing + captain uniform light hop, 6.9s, vertical)"
+},
+{
+"id": "K323",
+"cn": "双拳提胯卡点跳跃链",
+"en": "Double-fist lift-hip beat-synced jump chain",
+"body": "hands / gesture, clothing / fabric, legs / feet",
+"tag": "cute beat sync · outfit-change carrier",
+"dur": "2-beat loop",
+"src": "dance-motion-chain-h3.md:4730 (also reports/D001_鸣潮变装.md:74)",
+"film": "v107 \"Fear Me, Wuthering Waves' Scariest Outfit Change\" (live-action outfit change, 9.1s, vertical; full dossier reports/D001)"
+},
+{
+"id": "K324",
+"cn": "展臂踮脚变装蓄势链",
+"en": "Open-arms tiptoe outfit-change gather-power chain",
+"body": "hands / gesture, clothing / fabric, legs / feet",
+"tag": "outfit-change transition · occlusion lead-in",
+"dur": "1 beat",
+"src": "dance-motion-chain-h3.md:4736 (also reports/D001_鸣潮变装.md:80)",
+"film": "v107 \"Fear Me, Wuthering Waves' Scariest Outfit Change\" (live-action outfit change, 9.1s, vertical; full dossier reports/D001)"
+},
+{
+"id": "K325",
+"cn": "叉腰摆髋上扬定点",
+"en": "Hands on hips, hip swing, chin-up fixed point",
+"body": "head, hands / gesture, hips / torso",
+"tag": "#cheer #weight swing",
+"dur": "3 beats",
+"src": "reports/BATCH5_单文件版_D002-D015.md:146",
+"film": "D002 \"Lee Ju-eun Fancam\" (library placeholder v108)"
+},
+{
+"id": "K326",
+"cn": "双手翻裙檐外甩点步",
+"en": "Both hands flip skirt hem outward, touch step",
+"body": "hands / gesture, clothing / fabric, legs / feet",
+"tag": "#cheer #skirt physics",
+"dur": "2 beats + half-beat",
+"src": "reports/BATCH5_单文件版_D002-D015.md:152",
+"film": "D002 \"Lee Ju-eun Fancam\" (library placeholder v108)"
+},
+{
+"id": "K327",
+"cn": "侧点步低摆臂",
+"en": "Side touch step, low arm swing",
+"body": "hands / gesture, legs / feet",
+"tag": "#cheer #traveling step",
+"dur": "2 beats",
+"src": "reports/BATCH5_单文件版_D002-D015.md:158",
+"film": "D002 \"Lee Ju-eun Fancam\" (library placeholder v108)"
+},
+{
+"id": "K328",
+"cn": "全队过顶比心",
+"en": "Whole team overhead heart",
+"body": "hands / gesture",
+"tag": "#cheer #formation geometry #lens communication",
+"dur": "3 beats",
+"src": "reports/BATCH5_单文件版_D002-D015.md:164",
+"film": "D002 \"Lee Ju-eun Fancam\" (library placeholder v108)"
+},
+{
+"id": "K329",
+"cn": "交替冲拳侧跨",
+"en": "Alternating punches, side stride",
+"body": "legs / feet",
+"tag": "#cheer #force",
+"dur": "2 beats",
+"src": "reports/BATCH5_单文件版_D002-D015.md:170",
+"film": "D002 \"Lee Ju-eun Fancam\" (library placeholder v108)"
+},
+{
+"id": "K330",
+"cn": "过顶比心定格面镜",
+"en": "Overhead heart freeze facing lens",
+"body": "hands / gesture",
+"tag": "#cheer #freeze closing",
+"dur": "2 beats",
+"src": "reports/BATCH5_单文件版_D002-D015.md:176",
+"film": "D002 \"Lee Ju-eun Fancam\" (library placeholder v108)"
+},
+{
+"id": "K331",
+"cn": "胸前合手起势",
+"en": "Chest-level joined hands opening pose",
+"body": "hands / gesture",
+"tag": "#lyrical #slow dance",
+"dur": "2 beats",
+"src": "reports/BATCH5_单文件版_D002-D015.md:374",
+"film": "D003 \"Will There Be a Time When Love Never Changes in This World…\" (placeholder v109)"
+},
+{
+"id": "K332",
+"cn": "单臂侧展拉长线条",
+"en": "One arm side-extended, elongated line",
+"body": "hands / gesture",
+"tag": "#lyrical #line #freeze",
+"dur": "3 beats",
+"src": "reports/BATCH5_单文件版_D002-D015.md:380",
+"film": "D003 \"Will There Be a Time When Love Never Changes in This World…\" (placeholder v109)"
+},
+{
+"id": "K333",
+"cn": "收臂翻腕至肩",
+"en": "Draw arm in, wrist flip to shoulder",
+"body": "hands / gesture",
+"tag": "#lyrical #detail",
+"dur": "1½ beats",
+"src": "reports/BATCH5_单文件版_D002-D015.md:386",
+"film": "D003 \"Will There Be a Time When Love Never Changes in This World…\" (placeholder v109)"
+},
+{
+"id": "K334",
+"cn": "双手捧心节拍脉动",
+"en": "Both hands hold heart, beat pulse",
+"body": "hands / gesture",
+"tag": "#lyrical #core point",
+"dur": "2 beats",
+"src": "reports/BATCH5_单文件版_D002-D015.md:392",
+"film": "D003 \"Will There Be a Time When Love Never Changes in This World…\" (placeholder v109)"
+},
+{
+"id": "K335",
+"cn": "抬腕至颌侧倾头",
+"en": "Raise wrist to jaw, side head tilt",
+"body": "face / expression, head",
+"tag": "#lyrical #expression linkage",
+"dur": "2 beats",
+"src": "reports/BATCH5_单文件版_D002-D015.md:398",
+"film": "D003 \"Will There Be a Time When Love Never Changes in This World…\" (placeholder v109)"
+},
+{
+"id": "K336",
+"cn": "肩高水平摆臂横移",
+"en": "Shoulder-level horizontal arm swing, side shuffle",
+"body": "hands / gesture",
+"tag": "#lyrical #weight",
+"dur": "3 beats",
+"src": "reports/BATCH5_单文件版_D002-D015.md:404",
+"film": "D003 \"Will There Be a Time When Love Never Changes in This World…\" (placeholder v109)"
+},
+{
+"id": "K337",
+"cn": "侧展臂交叉踮立终姿",
+"en": "Side-extended arm cross, tiptoe final pose",
+"body": "hands / gesture, legs / feet",
+"tag": "#lyrical #freeze closing",
+"dur": "2 beats",
+"src": "reports/BATCH5_单文件版_D002-D015.md:410",
+"film": "D003 \"Will There Be a Time When Love Never Changes in This World…\" (placeholder v109)"
+},
+{
+"id": "K338",
+"cn": "齐胸腕花手指框架",
+"en": "Chest-level wrist flower, finger frame",
+"body": "hands / gesture, prop",
+"tag": "#idol #hand detail",
+"dur": "2 beats",
+"src": "reports/BATCH5_单文件版_D002-D015.md:611",
+"film": "D004 \"up!dawn!!\" (placeholder v110)"
+},
+{
+"id": "K339",
+"cn": "星形开腿跳",
+"en": "Star split jump",
+"body": "legs / feet",
+"tag": "#burst #airborne #signature",
+"dur": "2 jumps · 1 beat eachs",
+"src": "reports/BATCH5_单文件版_D002-D015.md:617",
+"film": "D004 \"up!dawn!!\" (placeholder v110)"
+},
+{
+"id": "K340",
+"cn": "八分音符拳腕踏点组合",
+"en": "Eighth-note fist-wrist step combo",
+"body": "hands / gesture, legs / feet",
+"tag": "#dense speed #beat sync",
+"dur": "8 cells",
+"src": "reports/BATCH5_单文件版_D002-D015.md:623",
+"film": "D004 \"up!dawn!!\" (placeholder v110)"
+},
+{
+"id": "K341",
+"cn": "单腿提膝小跳",
+"en": "One-leg knee-lift small hop",
+"body": "legs / feet",
+"tag": "#bounce #light",
+"dur": "1 beat",
+"src": "reports/BATCH5_单文件版_D002-D015.md:629",
+"film": "D004 \"up!dawn!!\" (placeholder v110)"
+},
+{
+"id": "K342",
+"cn": "原地拧身双转速",
+"en": "In-place twist, double-speed turn",
+"body": "spin / turn",
+"tag": "#spin #beat sync",
+"dur": "2 beats",
+"src": "reports/BATCH5_单文件版_D002-D015.md:635",
+"film": "D004 \"up!dawn!!\" (placeholder v110)"
+},
+{
+"id": "K343",
+"cn": "交叉臂手势收势",
+"en": "Crossed-arms gesture closing",
+"body": "hands / gesture",
+"tag": "#idol #freeze",
+"dur": "2 beats",
+"src": "reports/BATCH5_单文件版_D002-D015.md:641",
+"film": "D004 \"up!dawn!!\" (placeholder v110)"
+},
+{
+"id": "K344",
+"cn": "转体裙摆开花旋",
+"en": "Turn, skirt bloom spin",
+"body": "clothing / fabric, spin / turn",
+"tag": "#cute #spin #signature",
+"dur": "3 beats",
+"src": "reports/BATCH5_单文件版_D002-D015.md:845",
+"film": "D005 \"I Wore the Little Orange Cat!!\" (placeholder v111)"
+},
+{
+"id": "K345",
+"cn": "猫爪手势面部框架",
+"en": "Cat-paw gesture face frame",
+"body": "hands / gesture",
+"tag": "#cute #theme gesture",
+"dur": "2 beats",
+"src": "reports/BATCH5_单文件版_D002-D015.md:851",
+"film": "D005 \"I Wore the Little Orange Cat!!\" (placeholder v111)"
+},
+{
+"id": "K346",
+"cn": "交替弹踢步",
+"en": "Alternating flick-kick steps",
+"body": "legs / feet",
+"tag": "#cute #footwork",
+"dur": "4 beats",
+"src": "reports/BATCH5_单文件版_D002-D015.md:857",
+"film": "D005 \"I Wore the Little Orange Cat!!\" (placeholder v111)"
+},
+{
+"id": "K347",
+"cn": "肩部弹跳侧点步",
+"en": "Shoulder bounce, side touch step",
+"body": "legs / feet",
+"tag": "#cute #groove",
+"dur": "4 beats",
+"src": "reports/BATCH5_单文件版_D002-D015.md:863",
+"film": "D005 \"I Wore the Little Orange Cat!!\" (placeholder v111)"
+},
+{
+"id": "K348",
+"cn": "颊边猫爪定格收势",
+"en": "Cat-paw by cheek freeze closing",
+"body": "hands / gesture",
+"tag": "#cute #freeze closing",
+"dur": "2 beats",
+"src": "reports/BATCH5_单文件版_D002-D015.md:869",
+"film": "D005 \"I Wore the Little Orange Cat!!\" (placeholder v111)"
+},
+{
+"id": "K349",
+"cn": "胸前指己起势(变装前)",
+"en": "Chest-level point-to-self opening (before outfit change)",
+"body": "hands / gesture, clothing / fabric",
+"tag": "#build-up #contrast",
+"dur": "2 beats",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1082",
+"film": "D006 \"Dodge-Step, Off You Go!\" (placeholder v112)"
+},
+{
+"id": "K350",
+"cn": "甩发开势横移律动",
+"en": "Hair toss opening, side-shuffle groove",
+"body": "hair",
+"tag": "#burst #opening",
+"dur": "2 beats",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1088",
+"film": "D006 \"Dodge-Step, Off You Go!\" (placeholder v112)"
+},
+{
+"id": "K351",
+"cn": "胸部弹跳交叉臂",
+"en": "Chest bounce, crossed arms",
+"body": "hands / gesture",
+"tag": "#burst #beat point",
+"dur": "2 beats",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1094",
+"film": "D006 \"Dodge-Step, Off You Go!\" (placeholder v112)"
+},
+{
+"id": "K352",
+"cn": "躯干波浪推肩",
+"en": "Torso wave, shoulder push",
+"body": "hands / gesture, hips / torso",
+"tag": "#burst #continuous flow",
+"dur": "2 beats",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1100",
+"film": "D006 \"Dodge-Step, Off You Go!\" (placeholder v112)"
+},
+{
+"id": "K353",
+"cn": "侧滑闪身步三连",
+"en": "Side-slide dodge-step triple",
+"body": "legs / feet",
+"tag": "#signature #title move #beat sync",
+"dur": "3 half-beats",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1106",
+"film": "D006 \"Dodge-Step, Off You Go!\" (placeholder v112)"
+},
+{
+"id": "K354",
+"cn": "顶胯收势定音",
+"en": "Hip pop closing final note",
+"body": "hips / torso",
+"tag": "#burst #freeze closing",
+"dur": "2 beats",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1112",
+"film": "D006 \"Dodge-Step, Off You Go!\" (placeholder v112)"
+},
+{
+"id": "K355",
+"cn": "双手自裙侧上提至腰侧叉腰位(预备→启动)。",
+"en": "Both hands lift from skirt sides up to waist-level hands-on-hips position (prep → start).",
+"body": "hands / gesture, clothing / fabric, hips / torso",
+"tag": "",
+"dur": "0.44s",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1368",
+"film": "D007 \"It's the President in Slight Disguise\" (c09_huizhang)"
+},
+{
+"id": "K356",
+"cn": "双手续提至胸前、腕外翻;动量来自 K355 的上提惯性。",
+"en": "Both hands continue lifting to chest, wrists turn outward; momentum comes from K355's upward lift.",
+"body": "hands / gesture, spin / turn",
+"tag": "",
+"dur": "0.90–1.83s (≈0.93s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1369",
+"film": "D007 \"It's the President in Slight Disguise\" (c09_huizhang)"
+},
+{
+"id": "K357",
+"cn": "双臂过顶交替挥动 3 拍;2.31H/2.77S 为左右挥的重音。",
+"en": "Both arms wave alternately overhead for 3 beats; left/right wave accents at 2.31H/2.77S.",
+"body": "hands / gesture",
+"tag": "",
+"dur": "1.83–3.25s (≈1.42s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1370",
+"film": "D007 \"It's the President in Slight Disguise\" (c09_huizhang)"
+},
+{
+"id": "K358",
+"cn": "指尖自颊侧下滑掩面再外翻;承接 K357 落臂动量。",
+"en": "Fingertips slide down from cheek side to cover face, then turn outward; carries K357's arm-drop momentum.",
+"body": "hands / gesture, spin / turn",
+"tag": "",
+"dur": "3.25–4.19s (≈0.94s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1371",
+"film": "D007 \"It's the President in Slight Disguise\" (c09_huizhang)"
+},
+{
+"id": "K359",
+"cn": "左右手交替向前弹指 4 组(每拍一组);4.64H/5.13H/6.06H 逐组重音。",
+"en": "Left and right hands alternately snap fingers forward, 4 sets (one per beat).",
+"body": "hands / gesture",
+"tag": "",
+"dur": "4.19–6.52s (≈2.33s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1372",
+"film": "D007 \"It's the President in Slight Disguise\" (c09_huizhang)"
+},
+{
+"id": "K360",
+"cn": "胸前合十微低头(小收束,为抛袖蓄力)。",
+"en": "Hands joined at chest, slight head bow (small close, gathering for sleeve toss).",
+"body": "head, hands / gesture, clothing / fabric",
+"tag": "",
+"dur": "6.52–7.70s (≈1.18s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1373",
+"film": "D007 \"It's the President in Slight Disguise\" (c09_huizhang)"
+},
+{
+"id": "K361",
+"cn": "双臂侧下展开,袖面铺开(抛袖预备位)。",
+"en": "Both arms open down to the sides, sleeves spread (sleeve-toss prep position).",
+"body": "hands / gesture, clothing / fabric",
+"tag": "",
+"dur": "7.70–8.86s (≈1.16s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1374",
+"film": "D007 \"It's the President in Slight Disguise\" (c09_huizhang)"
+},
+{
+"id": "K362",
+"cn": "左袖大抛甩——左袖自体侧扬至头顶再甩落,身体左倾随动;8.86H 起爆,9.32H 袖至顶点,9.80H 落臂。全片视觉峰值。",
+"en": "Big left-sleeve toss — left sleeve rises from the side to overhead and falls, body leans left with it. Visual peak of the film.",
+"body": "clothing / fabric",
+"tag": "",
+"dur": "8.86–9.80s (≈0.94s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1375",
+"film": "D007 \"It's the President in Slight Disguise\" (c09_huizhang)"
+},
+{
+"id": "K363",
+"cn": "右手翻掌上举→左手弹指→右腕外翻;三小节各占一拍。",
+"en": "Right hand turns palm up and lifts → left hand snaps fingers → right wrist turns outward; three beats, one each.",
+"body": "hands / gesture, spin / turn",
+"tag": "",
+"dur": "9.80–11.20s (≈1.40s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1376",
+"film": "D007 \"It's the President in Slight Disguise\" (c09_huizhang)"
+},
+{
+"id": "K364",
+"cn": "双袖左右交替甩 2 组,重心左右移;与 BGM 鼓点逐拍咬合。",
+"en": "Both sleeves swing alternately left-right, 2 sets, weight shifts left-right; locked to the drum beat.",
+"body": "clothing / fabric",
+"tag": "",
+"dur": "11.20–12.61s (≈1.41s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1377",
+"film": "D007 \"It's the President in Slight Disguise\" (c09_huizhang)"
+},
+{
+"id": "K365",
+"cn": "胸前交叉比心→右臂横扫→双手指尖并拢上举过头、腕外翻下压(三段复合链,15.42H 为上举重音)。",
+"en": "Chest-crossed heart → right arm sweep → both hands fingertips joined raised overhead, wrists turn outward and press down (three-part compound chain).",
+"body": "hands / gesture, spin / turn",
+"tag": "",
+"dur": "12.61–15.87s (≈3.26s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1378",
+"film": "D007 \"It's the President in Slight Disguise\" (c09_huizhang)"
+},
+{
+"id": "K366",
+"cn": "双袖回落→头顶比心(17–18.23 保持)→胸前交叉摊开→左右袖摆→收势双臂完全展开站定(22.0–22.85),片尾截止于展开造型(cutoff)。",
+"en": "Sleeves drop back → overhead heart (held 17–18.23) → chest-cross open → left-right sleeve sway → closing: arms fully open standing still; end cuts off on the open pose (cutoff).",
+"body": "hands / gesture, clothing / fabric, hips / torso",
+"tag": "",
+"dur": "15.87–22.85s (≈6.98s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1379",
+"film": "D007 \"It's the President in Slight Disguise\" (c09_huizhang)"
+},
+{
+"id": "K367",
+"cn": "指枪起手,右手食指指镜头,左手叉腰;0.70H 收换。",
+"en": "Finger-gun start: right index finger points at lens, left hand on hip.",
+"body": "hands / gesture, hips / torso",
+"tag": "",
+"dur": "0.00–0.70s (≈0.70s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1629",
+"film": "D008 \"Whose White Moonlight Is It Again\" (c10_baiyueguang)"
+},
+{
+"id": "K368",
+"cn": "右手扶帽檐、头右歪(打招呼意向);动量从 K367 抬臂直接接管。",
+"en": "Right hand touches hat brim, head tilts right (greeting intent); momentum taken directly from K367's arm raise.",
+"body": "head, hands / gesture, prop",
+"tag": "",
+"dur": "0.70–1.64s (≈0.94s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1630",
+"film": "D008 \"Whose White Moonlight Is It Again\" (c10_baiyueguang)"
+},
+{
+"id": "K369",
+"cn": "右手兰花指自下巴斜下拉(俏皮意向)。",
+"en": "Right orchid-finger draws diagonally down from chin (playful intent).",
+"body": "head, hands / gesture",
+"tag": "",
+"dur": "1.64–2.58s (≈0.94s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1631",
+"film": "D008 \"Whose White Moonlight Is It Again\" (c10_baiyueguang)"
+},
+{
+"id": "K370",
+"cn": "双手交替前挥 4–5 组(慢起铺陈,不逐拍);末拍 4.45S 蓄力。",
+"en": "Both hands wave forward alternately 4–5 sets (slow build-up, not per beat); last beat gathers power.",
+"body": "hands / gesture",
+"tag": "",
+"dur": "2.58–4.45s (≈1.87s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1632",
+"film": "D008 \"Whose White Moonlight Is It Again\" (c10_baiyueguang)"
+},
+{
+"id": "K371",
+"cn": "双手自胸前举过头顶向两侧张开,臂全展(k1 锚点帧);4.45S 触发。",
+"en": "Both hands rise from chest over head and open to the sides, arms fully spread.",
+"body": "head, hands / gesture",
+"tag": "",
+"dur": "4.45–5.38s (≈0.93s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1633",
+"film": "D008 \"Whose White Moonlight Is It Again\" (c10_baiyueguang)"
+},
+{
+"id": "K372",
+"cn": "落臂至两颊,左右手交替贴摆 2 组。",
+"en": "Arms drop to both cheeks, left and right hands sway against cheeks alternately, 2 sets.",
+"body": "hands / gesture, hips / torso",
+"tag": "",
+"dur": "5.38–6.80s (≈1.42s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1634",
+"film": "D008 \"Whose White Moonlight Is It Again\" (c10_baiyueguang)"
+},
+{
+"id": "K373",
+"cn": "右手贴脸摆→胸前合拢→放下;6.80H/7.26S/8.20S 三连拍。",
+"en": "Right hand sways by face → hands close at chest → lower; three-beat combo.",
+"body": "hands / gesture, hips / torso",
+"tag": "",
+"dur": "6.80–8.20s (≈1.40s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1635",
+"film": "D008 \"Whose White Moonlight Is It Again\" (c10_baiyueguang)"
+},
+{
+"id": "K374",
+"cn": "胸前交叉→两侧打开(8.67H 重音)。",
+"en": "Chest cross → open to both sides.",
+"body": "full body",
+"tag": "",
+"dur": "8.20–9.13s (≈0.93s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1636",
+"film": "D008 \"Whose White Moonlight Is It Again\" (c10_baiyueguang)"
+},
+{
+"id": "K375",
+"cn": "右手指侧→双手指尖并拢点胸 2 组(10.55S/10.79H/11.01H 半拍切分)。",
+"en": "Right hand points to side → both hands fingertips joined tap chest, 2 sets (half-beat syncopation).",
+"body": "hands / gesture",
+"tag": "",
+"dur": "9.13–11.01s (≈1.88s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1637",
+"film": "D008 \"Whose White Moonlight Is It Again\" (c10_baiyueguang)"
+},
+{
+"id": "K376",
+"cn": "右手贴脸挥→放下→体侧摆(11.48H/11.95H/12.42H 逐拍)。",
+"en": "Right hand waves by face → lowers → sways at side.",
+"body": "hands / gesture, hips / torso",
+"tag": "",
+"dur": "11.01–12.42s (≈1.41s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1638",
+"film": "D008 \"Whose White Moonlight Is It Again\" (c10_baiyueguang)"
+},
+{
+"id": "K377",
+"cn": "脸颊旁快挥(半拍层)→指尖并拢上举→帽侧挥(k2 锚点帧 13.6s);12.88S 起进入全片最密卡点。",
+"en": "Fast wave beside cheek (half-beat layer) → fingertips joined raised → wave by hat; densest beat section starts.",
+"body": "hands / gesture, prop",
+"tag": "",
+"dur": "12.42–14.76s (≈2.34s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1639",
+"film": "D008 \"Whose White Moonlight Is It Again\" (c10_baiyueguang)"
+},
+{
+"id": "K378",
+"cn": "肩侧最后双挥;15.45±0.1s 对焦丢失,画面虚焦中动作继续,片尾 cutoff。",
+"en": "Last double wave at shoulder side; focus lost, motion continues out of focus, end cutoff.",
+"body": "hands / gesture",
+"tag": "",
+"dur": "14.76–15.73s (≈0.97s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1640",
+"film": "D008 \"Whose White Moonlight Is It Again\" (c10_baiyueguang)"
+},
+{
+"id": "K379",
+"cn": "B 角双手抓住 A 角头纱上缘向上抓起,A 角双手上抬配合;0.02S 起手、0.34S 二段发力。",
+"en": "Person B grabs top edge of person A's head veil and lifts it; person A raises both hands to help.",
+"body": "head, hands / gesture, clothing / fabric",
+"tag": "",
+"dur": "0.00–0.74s (≈0.74s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1882",
+"film": "D009 \"This Page of Friendship Should Be Like Orchid Fragrance\" (c11_zhilan) — duo"
+},
+{
+"id": "K380",
+"cn": "头纱扬至最高成拱形,罩向两人;0.79H/1.16H 重音与纱顶同步。",
+"en": "Veil rises to its highest as an arch, covering both.",
+"body": "clothing / fabric",
+"tag": "",
+"dur": "0.74–1.16s (≈0.42s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1883",
+"film": "D009 \"This Page of Friendship Should Be Like Orchid Fragrance\" (c11_zhilan) — duo"
+},
+{
+"id": "K381",
+"cn": "纱落下罩住双人头部;两人向中间靠拢(1.76H/1.96S/2.02H 三连音对齐落纱抖动)。",
+"en": "Veil falls covering both heads; the two move closer together.",
+"body": "head, clothing / fabric",
+"tag": "",
+"dur": "1.16–2.02s (≈0.86s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1884",
+"film": "D009 \"This Page of Friendship Should Be Like Orchid Fragrance\" (c11_zhilan) — duo"
+},
+{
+"id": "K382",
+"cn": "纱内贴脸对视,距离渐近;保持段(纱微摆)。",
+"en": "Face-to-face gaze inside the veil, distance closing; hold segment (veil sways slightly).",
+"body": "face / expression, clothing / fabric, hips / torso",
+"tag": "",
+"dur": "2.02–3.55s (≈1.53s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1885",
+"film": "D009 \"This Page of Friendship Should Be Like Orchid Fragrance\" (c11_zhilan) — duo"
+},
+{
+"id": "K383",
+"cn": "纱内鼻尖相对(距离最贴近全屏);3.55S/4.35S 微调位。",
+"en": "Nose-to-nose inside the veil (closest distance, full frame).",
+"body": "clothing / fabric",
+"tag": "",
+"dur": "3.55–4.77s (≈1.22s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1886",
+"film": "D009 \"This Page of Friendship Should Be Like Orchid Fragrance\" (c11_zhilan) — duo"
+},
+{
+"id": "K384",
+"cn": "【切后】中景双人双手举至头顶整理头纱;切点 1 触发重排。",
+"en": "[After cut] Medium shot: both raise hands overhead to fix the veil; cut 1 triggers re-staging.",
+"body": "hands / gesture, clothing / fabric, camera / transition",
+"tag": "",
+"dur": "4.77–5.14s (≈0.37s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1887",
+"film": "D009 \"This Page of Friendship Should Be Like Orchid Fragrance\" (c11_zhilan) — duo"
+},
+{
+"id": "K385",
+"cn": "双手自头侧落下整理鬓发与纱边;5.14H 对齐。",
+"en": "Both hands drop from head sides, fixing side hair and veil edge.",
+"body": "hair, head, hands / gesture",
+"tag": "",
+"dur": "5.14–6.20s (≈1.06s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1888",
+"film": "D009 \"This Page of Friendship Should Be Like Orchid Fragrance\" (c11_zhilan) — duo"
+},
+{
+"id": "K386",
+"cn": "B 角手搭 A 角肩,双人面向镜头微蹲(Shot2 收势)。",
+"en": "Person B rests hand on person A's shoulder, both face lens in slight squat (Shot 2 closing).",
+"body": "hands / gesture, legs / feet",
+"tag": "",
+"dur": "6.20–7.01s (≈0.81s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1889",
+"film": "D009 \"This Page of Friendship Should Be Like Orchid Fragrance\" (c11_zhilan) — duo"
+},
+{
+"id": "K387",
+"cn": "【切后】近景:B 角面向镜头浅笑,A 角侧脸贴其肩颈;切点 2 卡 7.15H。",
+"en": "[After cut] Close-up: person B faces lens with soft smile, person A cheek against B's shoulder/neck.",
+"body": "face / expression, camera / transition",
+"tag": "",
+"dur": "7.01–8.35s (≈1.34s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1890",
+"film": "D009 \"This Page of Friendship Should Be Like Orchid Fragrance\" (c11_zhilan) — duo"
+},
+{
+"id": "K388",
+"cn": "B 角抬手抚 A 角头/脸侧(主导权强调)。",
+"en": "Person B raises hand to stroke person A's head/face side (emphasizing dominance).",
+"body": "head, hands / gesture",
+"tag": "",
+"dur": "8.35–9.95s (≈1.60s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1891",
+"film": "D009 \"This Page of Friendship Should Be Like Orchid Fragrance\" (c11_zhilan) — duo"
+},
+{
+"id": "K389",
+"cn": "A 角贴向 B 角颈窝,头纱自然垂落半罩两人。",
+"en": "Person A leans into person B's neck hollow, veil falls naturally half-covering both.",
+"body": "clothing / fabric",
+"tag": "",
+"dur": "9.95–11.53s (≈1.58s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1892",
+"film": "D009 \"This Page of Friendship Should Be Like Orchid Fragrance\" (c11_zhilan) — duo"
+},
+{
+"id": "K390",
+"cn": "头纱盖住两人头部,贴脸收束;11.53H 尾音,cutoff。",
+"en": "Veil covers both heads, cheek-to-cheek closing; cutoff.",
+"body": "head, clothing / fabric",
+"tag": "",
+"dur": "11.53–11.98s (≈0.45s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:1893",
+"film": "D009 \"This Page of Friendship Should Be Like Orchid Fragrance\" (c11_zhilan) — duo"
+},
+{
+"id": "K391",
+"cn": "预备,微屈膝,双手胸前低位小幅摆(蓄势);1.35H 触发。",
+"en": "Prep: slight knee bend, both hands small sway low at chest (gathering power).",
+"body": "hands / gesture, legs / feet, hips / torso",
+"tag": "",
+"dur": "0.00–1.35s (≈1.35s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2145",
+"film": "D010 \"You're Under Arrest!\" (lar崽, c15_larzai)"
+},
+{
+"id": "K392",
+"cn": "右腿侧点开步→双腿开立双臂侧展,合拍两步(半拍层启动);2.16S/2.47H/2.58S/2.98S 逐拍。",
+"en": "Right leg side touch step → legs open, arms open sideways, two steps on beat.",
+"body": "hands / gesture, legs / feet",
+"tag": "",
+"dur": "1.35–2.98s (≈1.63s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2146",
+"film": "D010 \"You're Under Arrest!\" (lar崽, c15_larzai)"
+},
+{
+"id": "K393",
+"cn": "双手自肩侧向侧前推掌左右交替 2 组;3.40H/3.72H 对齐。",
+"en": "Both hands push palms forward-sideways from shoulder side, left-right alternating, 2 sets.",
+"body": "hands / gesture",
+"tag": "",
+"dur": "2.98–4.23s (≈1.25s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2147",
+"film": "D010 \"You're Under Arrest!\" (lar崽, c15_larzai)"
+},
+{
+"id": "K394",
+"cn": "右手扶脸侧+左腿小抬(俏皮指向\"逮捕\"意向的动作短句);4.23S 触发。",
+"en": "Right hand on side of face + left leg small lift (playful short phrase pointing to the \"arrest\" intent).",
+"body": "hands / gesture, legs / feet",
+"tag": "",
+"dur": "4.23–5.04s (≈0.81s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2148",
+"film": "D010 \"You're Under Arrest!\" (lar崽, c15_larzai)"
+},
+{
+"id": "K395",
+"cn": "单腿站立小跳,右臂伸直指天花板(全片标志动作,k1 锚点);5.86H 跳起。",
+"en": "One-leg standing small hop, right arm straight pointing to ceiling (film's signature move).",
+"body": "hands / gesture, legs / feet",
+"tag": "",
+"dur": "5.04–6.69s (≈1.65s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2149",
+"film": "D010 \"You're Under Arrest!\" (lar崽, c15_larzai)"
+},
+{
+"id": "K396",
+"cn": "换腿跳,双手头顶虚扶;6.69S 交接动量。",
+"en": "Switch-leg hop, both hands hover above head.",
+"body": "head, hands / gesture, legs / feet",
+"tag": "",
+"dur": "6.69–7.51s (≈0.82s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2150",
+"film": "D010 \"You're Under Arrest!\" (lar崽, c15_larzai)"
+},
+{
+"id": "K397",
+"cn": "双手胸前交叉(下沉蓄力);8.29S 接蹲。",
+"en": "Both hands crossed at chest (sink to gather power); into squat.",
+"body": "hands / gesture, legs / feet",
+"tag": "",
+"dur": "7.51–8.29s (≈0.78s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2151",
+"film": "D010 \"You're Under Arrest!\" (lar崽, c15_larzai)"
+},
+{
+"id": "K398",
+"cn": "开步半蹲,双手向两侧大幅展开;8.53H = 蹲底重音。",
+"en": "Open-step half squat, both hands spread wide to sides; squat-bottom accent.",
+"body": "hands / gesture, legs / feet",
+"tag": "",
+"dur": "8.29–9.16s (≈0.87s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2152",
+"film": "D010 \"You're Under Arrest!\" (lar崽, c15_larzai)"
+},
+{
+"id": "K399",
+"cn": "收手立起,右手指向右侧(指人/点名意向);9.16H/9.57S。",
+"en": "Hands in, stand up, right hand points to the right (point-at-someone / call-out intent).",
+"body": "hands / gesture",
+"tag": "",
+"dur": "9.16–10.29s (≈1.13s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2153",
+"film": "D010 \"You're Under Arrest!\" (lar崽, c15_larzai)"
+},
+{
+"id": "K400",
+"cn": "双手胸前合拢→上抬过头→落,接下蹲;10.29H/10.80S。",
+"en": "Both hands close at chest → lift overhead → lower, into squat.",
+"body": "hands / gesture, legs / feet",
+"tag": "",
+"dur": "10.29–11.61s (≈1.32s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2154",
+"film": "D010 \"You're Under Arrest!\" (lar崽, c15_larzai)"
+},
+{
+"id": "K401",
+"cn": "起身开立,双手指尖相对胸前(k2 锚点);11.61S。",
+"en": "Rise to open stance, both hands fingertips facing at chest.",
+"body": "hands / gesture",
+"tag": "",
+"dur": "11.61–12.45s (≈0.84s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2155",
+"film": "D010 \"You're Under Arrest!\" (lar崽, c15_larzai)"
+},
+{
+"id": "K402",
+"cn": "交叉侧步×2+双臂大幅展开(全片横移最大段);13.26H/13.46H。",
+"en": "Cross side-steps ×2 + both arms spread wide (largest lateral travel in film).",
+"body": "hands / gesture, legs / feet",
+"tag": "",
+"dur": "12.45–14.50s (≈2.05s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2156",
+"film": "D010 \"You're Under Arrest!\" (lar崽, c15_larzai)"
+},
+{
+"id": "K403",
+"cn": "后撤步转身回正,手画弧收;15.73H。",
+"en": "Step back, turn to front, hands draw arc and close.",
+"body": "hands / gesture, legs / feet, spin / turn",
+"tag": "",
+"dur": "14.50–15.73s (≈1.23s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2157",
+"film": "D010 \"You're Under Arrest!\" (lar崽, c15_larzai)"
+},
+{
+"id": "K404",
+"cn": "双手举至头顶比心(全片唯一\"萌\"点,与歌名反差);16.51H。",
+"en": "Both hands raised overhead in heart (film's only \"cute\" point, contrast with song title).",
+"body": "hands / gesture",
+"tag": "",
+"dur": "15.73–16.86s (≈1.13s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2158",
+"film": "D010 \"You're Under Arrest!\" (lar崽, c15_larzai)"
+},
+{
+"id": "K405",
+"cn": "高踢腿×2(左右各一,踢腿高度过腰,手臂反向摆);17.37H/18.19H。",
+"en": "High kicks ×2 (one each leg, above waist height, arms swing opposite).",
+"body": "hands / gesture, legs / feet, hips / torso",
+"tag": "",
+"dur": "16.86–18.19s (≈1.33s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2159",
+"film": "D010 \"You're Under Arrest!\" (lar崽, c15_larzai)"
+},
+{
+"id": "K406",
+"cn": "连续单腿跳×3-4,双臂上举合拢;末拍(19.83S)抬膝举手后画面戛然截止(cutoff,不做落地/收势补全)。",
+"en": "Continuous one-leg hops ×3–4, both arms raised and closed; on last beat knee lifted hands up, frame cuts abruptly (cutoff, no landing/closing added).",
+"body": "hands / gesture, legs / feet, camera / transition",
+"tag": "",
+"dur": "18.19–19.90s (≈1.71s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2160",
+"film": "D010 \"You're Under Arrest!\" (lar崽, c15_larzai)"
+},
+{
+"id": "K407",
+"cn": "循环点开场,胸口特写侧身向左指点→手臂展开扫回,眨眼;与末帧同姿势(Loop-in)。",
+"en": "Loop-point opening: chest close-up, side-on point to the left → arm opens and sweeps back, blink; same pose as last frame (Loop-in).",
+"body": "face / expression, hands / gesture, camera / transition",
+"tag": "",
+"dur": "0.00–1.00s (≈1.00s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2426",
+"film": "D011 \"Third-Person Xuerou Tracer Dance\" (c13_tracer)"
+},
+{
+"id": "K408",
+"cn": "连续旋转,双臂张开带动裙摆,飘带甩出半圆。",
+"en": "Continuous spin, arms open driving skirt, ribbons flung in a semicircle.",
+"body": "hands / gesture, clothing / fabric, spin / turn",
+"tag": "",
+"dur": "1.00–2.20s (≈1.20s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2427",
+"film": "D011 \"Third-Person Xuerou Tracer Dance\" (c13_tracer)"
+},
+{
+"id": "K409",
+"cn": "第二次旋转换背身,收势立定;镜头推近。",
+"en": "Second spin turns to back, closes standing; camera pushes in.",
+"body": "spin / turn, camera / transition",
+"tag": "",
+"dur": "2.20–3.40s (≈1.20s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2428",
+"film": "D011 \"Third-Person Xuerou Tracer Dance\" (c13_tracer)"
+},
+{
+"id": "K410",
+"cn": "手部波浪近脸颊×2,头部随拍倾斜(3.98H 主拍进入)。",
+"en": "Hand waves near cheek ×2, head tilts on the beat.",
+"body": "head, hands / gesture",
+"tag": "",
+"dur": "3.40–5.00s (≈1.60s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2429",
+"film": "D011 \"Third-Person Xuerou Tracer Dance\" (c13_tracer)"
+},
+{
+"id": "K411",
+"cn": "摆胯,双臂下落—上提,6.7s 双手举至脸侧(k1)。",
+"en": "Hip sway, arms drop—lift, at 6.7 s both hands raised to face sides.",
+"body": "hands / gesture, hips / torso",
+"tag": "",
+"dur": "5.00–6.69s (≈1.69s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2430",
+"film": "D011 \"Third-Person Xuerou Tracer Dance\" (c13_tracer)"
+},
+{
+"id": "K412",
+"cn": "双手收到胸前→向外摊开(7.73H)。",
+"en": "Both hands to chest → open outward.",
+"body": "hands / gesture",
+"tag": "",
+"dur": "6.69–8.30s (≈1.61s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2431",
+"film": "D011 \"Third-Person Xuerou Tracer Dance\" (c13_tracer)"
+},
+{
+"id": "K413",
+"cn": "全身侧身双臂完全展开定姿(k3 锚点,8.90H),飘带横飞。",
+"en": "Full-body side-on, arms fully spread freeze pose, ribbons fly sideways.",
+"body": "hands / gesture, clothing / fabric",
+"tag": "",
+"dur": "8.30–9.60s (≈1.30s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2432",
+"film": "D011 \"Third-Person Xuerou Tracer Dance\" (c13_tracer)"
+},
+{
+"id": "K414",
+"cn": "摆胯+侧点步+单腿小踢,交叉步双臂外展(k2 锚点,10.54H)。",
+"en": "Hip sway + side touch step + one-leg small kick, cross step arms open.",
+"body": "hands / gesture, legs / feet, hips / torso",
+"tag": "",
+"dur": "9.60–11.00s (≈1.40s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2433",
+"film": "D011 \"Third-Person Xuerou Tracer Dance\" (c13_tracer)"
+},
+{
+"id": "K415",
+"cn": "侧倾下腰→回正,双手收胸前(11.94H)。",
+"en": "Side lean backbend → return upright, hands to chest.",
+"body": "hands / gesture",
+"tag": "",
+"dur": "11.00–12.45s (≈1.45s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2434",
+"film": "D011 \"Third-Person Xuerou Tracer Dance\" (c13_tracer)"
+},
+{
+"id": "K416",
+"cn": "胸前手部小波浪+原地小踏步(13.36H)。",
+"en": "Small hand waves at chest + in-place small steps.",
+"body": "hands / gesture, legs / feet",
+"tag": "",
+"dur": "12.45–13.80s (≈1.35s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2435",
+"film": "D011 \"Third-Person Xuerou Tracer Dance\" (c13_tracer)"
+},
+{
+"id": "K417",
+"cn": "双臂上举画弧,身体波浪(14.06H)。",
+"en": "Both arms raised drawing arcs, body wave.",
+"body": "hands / gesture",
+"tag": "",
+"dur": "13.80–14.50s (≈0.70s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2436",
+"film": "D011 \"Third-Person Xuerou Tracer Dance\" (c13_tracer)"
+},
+{
+"id": "K418",
+"cn": "旋转→正面双手叉腰定住(k4 锚点,15.23H)。",
+"en": "Spin → front-facing hands on hips freeze.",
+"body": "hands / gesture, hips / torso, spin / turn",
+"tag": "",
+"dur": "14.50–16.20s (≈1.70s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2437",
+"film": "D011 \"Third-Person Xuerou Tracer Dance\" (c13_tracer)"
+},
+{
+"id": "K419",
+"cn": "指尖点脸颊侧,头部左右摆(16.63S)。",
+"en": "Fingertip taps side of cheek, head sways left-right.",
+"body": "head, hands / gesture, hips / torso",
+"tag": "",
+"dur": "16.20–17.10s (≈0.90s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2438",
+"film": "D011 \"Third-Person Xuerou Tracer Dance\" (c13_tracer)"
+},
+{
+"id": "K420",
+"cn": "踏步侧移+手臂大回环,飘带卷起(17.81H)。",
+"en": "Step side move + big arm circle, ribbons curl.",
+"body": "hands / gesture, clothing / fabric, legs / feet",
+"tag": "",
+"dur": "17.10–18.00s (≈0.90s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2439",
+"film": "D011 \"Third-Person Xuerou Tracer Dance\" (c13_tracer)"
+},
+{
+"id": "K421",
+"cn": "收势回到侧身向左指点姿势(=K407 姿势,Loop-out)。",
+"en": "Closing back to side-on point-left pose (= K407 pose, Loop-out).",
+"body": "hands / gesture, camera / transition",
+"tag": "",
+"dur": "18.00–18.85s (≈0.85s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2440",
+"film": "D011 \"Third-Person Xuerou Tracer Dance\" (c13_tracer)"
+},
+{
+"id": "K422",
+"cn": "循环闭合帧(末帧≈首帧),画面截止(cutoff,循环剪辑设计)。",
+"en": "Loop-closing frame (last frame ≈ first frame), frame cutoff (loop-edit design).",
+"body": "camera / transition",
+"tag": "",
+"dur": "18.85–18.90s (≈0.05s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2441",
+"film": "D011 \"Third-Person Xuerou Tracer Dance\" (c13_tracer)"
+},
+{
+"id": "K423",
+"cn": "S1 低角度腿部特写,交叉步行走,湿地面反射流动;切点 3.00(2.91H)。",
+"en": "S1 low-angle leg close-up, cross-step walking, wet ground reflections flowing; cut at 3.00.",
+"body": "legs / feet, floor / kneeling, camera / transition",
+"tag": "",
+"dur": "0.00–3.00s (≈3.00s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2719",
+"film": "D012 \"I'm More Than Just Obsessed With You\" (c14_zhimi)"
+},
+{
+"id": "K424",
+"cn": "S2 中景站立,双手整理衣领/拨发,身体微晃。",
+"en": "S2 medium shot standing, both hands fix collar / brush hair, body sways slightly.",
+"body": "hair, hands / gesture, clothing / fabric",
+"tag": "",
+"dur": "3.00–6.50s (≈3.50s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2720",
+"film": "D012 \"I'm More Than Just Obsessed With You\" (c14_zhimi)"
+},
+{
+"id": "K425",
+"cn": "S3 背面倚栏望城,身体缓慢微转,发丝轻飘。",
+"en": "S3 from behind leaning on railing looking at city, body turns slowly slightly, hair drifts.",
+"body": "hair, spin / turn",
+"tag": "",
+"dur": "6.50–11.07s (≈4.57s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2721",
+"film": "D012 \"I'm More Than Just Obsessed With You\" (c14_zhimi)"
+},
+{
+"id": "K426",
+"cn": "S4 侧面倚栏,手抓栏杆,发丝遮脸,镜头缓推。",
+"en": "S4 side-on leaning on railing, hand grips railing, hair covers face, camera slow push.",
+"body": "hair, hands / gesture, camera / transition",
+"tag": "",
+"dur": "11.07–15.00s (≈3.93s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2722",
+"film": "D012 \"I'm More Than Just Obsessed With You\" (c14_zhimi)"
+},
+{
+"id": "K427",
+"cn": "S5 挎包行走,风把 bob 吹起,步幅自然。",
+"en": "S5 walking with shoulder bag, wind lifts bob haircut, natural stride.",
+"body": "hair, prop, legs / feet",
+"tag": "",
+"dur": "15.00–18.83s (≈3.83s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2723",
+"film": "D012 \"I'm More Than Just Obsessed With You\" (c14_zhimi)"
+},
+{
+"id": "K428",
+"cn": "S6 坐栏杆边缘持烟至唇,单腿屈起,车流光斑流动(18.61S 起)。",
+"en": "S6 sitting on railing edge, cigarette to lips, one leg bent, traffic light spots flowing.",
+"body": "prop, legs / feet, floor / kneeling",
+"tag": "",
+"dur": "18.83–23.13s (≈4.30s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2724",
+"film": "D012 \"I'm More Than Just Obsessed With You\" (c14_zhimi)"
+},
+{
+"id": "K429",
+"cn": "S7 原地旋转,长裙大幅展开成钟形,红尾灯背景流动。",
+"en": "S7 in-place spin, long skirt flares into bell shape, red taillight background flowing.",
+"body": "clothing / fabric, spin / turn, floor / kneeling",
+"tag": "",
+"dur": "23.13–26.50s (≈3.37s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2725",
+"film": "D012 \"I'm More Than Just Obsessed With You\" (c14_zhimi)"
+},
+{
+"id": "K430",
+"cn": "S8 背面近景,发丝摆动(8fps 密帧确认插帧式平滑)。",
+"en": "S8 back close-up, hair swaying (8 fps dense frames confirm interpolation-style smoothness).",
+"body": "hair, hips / torso",
+"tag": "",
+"dur": "26.50–30.27s (≈3.77s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2726",
+"film": "D012 \"I'm More Than Just Obsessed With You\" (c14_zhimi)"
+},
+{
+"id": "K431",
+"cn": "S9 坐地倚栏,握瓶置于膝上,近乎静止微动。",
+"en": "S9 sitting on ground leaning on railing, holding bottle on knees, nearly still micro-motion.",
+"body": "prop, legs / feet, floor / kneeling",
+"tag": "",
+"dur": "30.27–34.13s (≈3.86s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2727",
+"film": "D012 \"I'm More Than Just Obsessed With You\" (c14_zhimi)"
+},
+{
+"id": "K432",
+"cn": "S10 大远景桥中央站立,衣摆飘动。",
+"en": "S10 extreme wide shot standing mid-bridge, coat hem flutters.",
+"body": "full body",
+"tag": "",
+"dur": "34.13–37.63s (≈3.50s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2728",
+"film": "D012 \"I'm More Than Just Obsessed With You\" (c14_zhimi)"
+},
+{
+"id": "K433",
+"cn": "S11 室内沙发,眼镜+持烟至唇,发丝被风吹动;末帧持烟姿势截止(cutoff)。",
+"en": "S11 indoor sofa, glasses + cigarette to lips, hair blown by wind; last frame cutoff on cigarette pose.",
+"body": "hair, prop",
+"tag": "",
+"dur": "37.63–41.70s (≈4.07s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:2729",
+"film": "D012 \"I'm More Than Just Obsessed With You\" (c14_zhimi)"
+},
+{
+"id": "K434",
+"cn": "S1 R1 立塔俯瞰,大衣掀动,发梢飘,英雄式登场亮相(3.13S 白闪出)。",
+"en": "S1 R1 standing on tower looking down, coat flaps, hair tips fly, heroic entrance showcase (white flash out).",
+"body": "hair",
+"tag": "",
+"dur": "0.00–3.20s (≈3.20s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3034",
+"film": "D013 \"Now It's Villain Entrance Time [AI National Producer]\" (c02_villain_ai)"
+},
+{
+"id": "K435",
+"cn": "S2 亮天空剪影,发丝横飞(4.10S 切)。",
+"en": "S2 silhouette against bright sky, hair flies sideways.",
+"body": "hair",
+"tag": "",
+"dur": "3.20–4.15s (≈0.95s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3035",
+"film": "D013 \"Now It's Villain Entrance Time [AI National Producer]\" (c02_villain_ai)"
+},
+{
+"id": "K436",
+"cn": "S3 剪影蹲姿变体(5.09H 切)。",
+"en": "S3 silhouette crouch variant.",
+"body": "legs / feet",
+"tag": "",
+"dur": "4.15–5.00s (≈0.85s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3036",
+"film": "D013 \"Now It's Villain Entrance Time [AI National Producer]\" (c02_villain_ai)"
+},
+{
+"id": "K437",
+"cn": "S4 塔身低角度横移,红色警示灯入画(7.70H whip 出)。",
+"en": "S4 low-angle lateral move along tower, red warning light enters frame (whip out).",
+"body": "hips / torso, camera / transition",
+"tag": "",
+"dur": "5.00–7.95s (≈2.95s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3037",
+"film": "D013 \"Now It's Villain Entrance Time [AI National Producer]\" (c02_villain_ai)"
+},
+{
+"id": "K438",
+"cn": "S5 R2 斜倚塔梁,长靴抬起,警示灯在侧(12.43H 切)。",
+"en": "S5 R2 leaning on tower beam, tall boot raised, warning light at side.",
+"body": "full body",
+"tag": "",
+"dur": "7.95–12.40s (≈4.45s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3038",
+"film": "D013 \"Now It's Villain Entrance Time [AI National Producer]\" (c02_villain_ai)"
+},
+{
+"id": "K439",
+"cn": "S6 屋顶蹲影+黑影阵列,手部蓝光特写(14.87H 切)。",
+"en": "S6 rooftop crouch silhouette + black shadow array, hand blue-glow close-up.",
+"body": "hands / gesture, legs / feet",
+"tag": "",
+"dur": "12.40–15.15s (≈2.75s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3039",
+"film": "D013 \"Now It's Villain Entrance Time [AI National Producer]\" (c02_villain_ai)"
+},
+{
+"id": "K440",
+"cn": "S7 工业内部坠落穿越,whip blur 出(≈19.11H)。",
+"en": "S7 falling through industrial interior, whip blur out.",
+"body": "hips / torso, camera / transition",
+"tag": "",
+"dur": "15.15–19.0s (≈3.85s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3040",
+"film": "D013 \"Now It's Villain Entrance Time [AI National Producer]\" (c02_villain_ai)"
+},
+{
+"id": "K441",
+"cn": "S8 黑色生体机甲形态渐变(形变段,23.53 出)。",
+"en": "S8 black bio-mecha form gradual morph (morph segment).",
+"body": "full body",
+"tag": "",
+"dur": "19.0–23.5s (≈4.50s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3041",
+"film": "D013 \"Now It's Villain Entrance Time [AI National Producer]\" (c02_villain_ai)"
+},
+{
+"id": "K442",
+"cn": "S9 R3 滑板蹲行,手触地蓝光+火花;镜内 whip 25.2 / 27.9–28.7(27.75H 后接摩托)。",
+"en": "S9 R3 crouch-ride skateboard, hand touches ground blue glow + sparks; in-shot whips.",
+"body": "hands / gesture, prop, legs / feet",
+"tag": "",
+"dur": "23.5–29.4s (≈5.90s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3042",
+"film": "D013 \"Now It's Villain Entrance Time [AI National Producer]\" (c02_villain_ai)"
+},
+{
+"id": "K443",
+"cn": "S10 R4 摩托疾驰+翘头+护目镜(31.93H 切)。",
+"en": "S10 R4 motorcycle speeding + wheelie + goggles.",
+"body": "prop, floor / kneeling",
+"tag": "",
+"dur": "29.4–31.80s (≈2.40s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3043",
+"film": "D013 \"Now It's Villain Entrance Time [AI National Producer]\" (c02_villain_ai)"
+},
+{
+"id": "K444",
+"cn": "S11 R5 废墟蹲姿捧能量刃,刃光渐强(36.07/36.71S 切)。",
+"en": "S11 R5 ruins crouch holding energy blade, blade glow intensifies.",
+"body": "prop, legs / feet",
+"tag": "",
+"dur": "31.80–36.45s (≈4.65s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3044",
+"film": "D013 \"Now It's Villain Entrance Time [AI National Producer]\" (c02_villain_ai)"
+},
+{
+"id": "K445",
+"cn": "S12 R6 双色发少女挥水晶巨剑,水花弧线横扫(41.29/41.61H 切)。",
+"en": "S12 R6 two-tone-hair girl swings giant crystal sword, water-splash arc sweep.",
+"body": "face / expression, hair, prop",
+"tag": "",
+"dur": "36.45–41.40s (≈4.95s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3045",
+"film": "D013 \"Now It's Villain Entrance Time [AI National Producer]\" (c02_villain_ai)"
+},
+{
+"id": "K446",
+"cn": "S13 R7 粒子光带绕体旋转,夜城霓虹(46.83H 切)。",
+"en": "S13 R7 particle light ribbon rotates around body, night city neon.",
+"body": "clothing / fabric",
+"tag": "",
+"dur": "41.40–46.9s (≈5.50s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3046",
+"film": "D013 \"Now It's Villain Entrance Time [AI National Producer]\" (c02_villain_ai)"
+},
+{
+"id": "K447",
+"cn": "S14 镰刀巨刃少女横扫,whip blur 出(52.70H)。",
+"en": "S14 scythe giant-blade girl sweep, whip blur out.",
+"body": "prop, hips / torso, camera / transition",
+"tag": "",
+"dur": "46.9–52.5s (≈5.60s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3047",
+"film": "D013 \"Now It's Villain Entrance Time [AI National Producer]\" (c02_villain_ai)"
+},
+{
+"id": "K448",
+"cn": "S15 R8 白色机甲骑士爬行毁坏街道(55.70 入漩涡)。",
+"en": "S15 R8 white mecha knight crawling through destroyed street.",
+"body": "full body",
+"tag": "",
+"dur": "52.6–55.5s (≈2.90s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3048",
+"film": "D013 \"Now It's Villain Entrance Time [AI National Producer]\" (c02_villain_ai)"
+},
+{
+"id": "K449",
+"cn": "S16 径向漩涡转场(55.96S 出)。",
+"en": "S16 radial vortex transition.",
+"body": "camera / transition",
+"tag": "",
+"dur": "55.5–55.85s (≈0.35s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3049",
+"film": "D013 \"Now It's Villain Entrance Time [AI National Producer]\" (c02_villain_ai)"
+},
+{
+"id": "K450",
+"cn": "S17 R9 终幕高台坐姿,橙红能量绸带环绕;末帧截止(cutoff,无收势)。",
+"en": "S17 R9 finale seated on high platform, orange-red energy ribbons surround; last frame cutoff (no closing).",
+"body": "clothing / fabric, floor / kneeling",
+"tag": "",
+"dur": "55.85–60.77s (≈4.92s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3050",
+"film": "D013 \"Now It's Villain Entrance Time [AI National Producer]\" (c02_villain_ai)"
+},
+{
+"id": "K451",
+"cn": "开场 hold,左手叉腰右手垂,身体微右转;0.02S 音乐即入。",
+"en": "Opening hold: left hand on hip, right arm down, body turns slightly right; music enters immediately.",
+"body": "hands / gesture, hips / torso, spin / turn",
+"tag": "",
+"dur": "0.00–1.30s (≈1.30s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3364",
+"film": "D014 \"Lily Porridge\" solo fancam (c04_baihezhou)"
+},
+{
+"id": "K452",
+"cn": "idle 律动——重心左右移+胯小幅顶摆,头随拍歪;2.08S-2.97S 碎拍对应小幅脉冲(4fps 下为微动)。",
+"en": "Idle groove — weight shifts left-right + small hip pops, head tilts on the beat.",
+"body": "head, hips / torso",
+"tag": "",
+"dur": "1.30–4.60s (≈3.30s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3365",
+"film": "D014 \"Lily Porridge\" solo fancam (c04_baihezhou)"
+},
+{
+"id": "K453",
+"cn": "队友自左后入画;主角迈步左前,双臂向下甩落(下切臂)→宽站屈膝;5.12H=甩臂落底。",
+"en": "Teammate enters from back-left; lead steps forward-left, both arms swing down → wide stance knees bent.",
+"body": "hands / gesture, legs / feet",
+"tag": "",
+"dur": "4.60–6.30s (≈1.70s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3366",
+"film": "D014 \"Lily Porridge\" solo fancam (c04_baihezhou)"
+},
+{
+"id": "K454",
+"cn": "宽站双手体前向下画弧×2(波浪下压),膝弹动;6.87H/7.12H 对齐。",
+"en": "Wide stance both hands draw downward arcs in front ×2 (wave press), knees bounce.",
+"body": "hands / gesture, legs / feet",
+"tag": "",
+"dur": "6.30–7.90s (≈1.60s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3367",
+"film": "D014 \"Lily Porridge\" solo fancam (c04_baihezhou)"
+},
+{
+"id": "K455",
+"cn": "起身→双手胸前交叉下压→左出步重心左移顶胯;8.45H=交叉下压底。",
+"en": "Rise → both hands crossed at chest press down → step left, weight left, hip pop.",
+"body": "hands / gesture, legs / feet, hips / torso",
+"tag": "",
+"dur": "7.90–9.50s (≈1.60s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3368",
+"film": "D014 \"Lily Porridge\" solo fancam (c04_baihezhou)"
+},
+{
+"id": "K456",
+"cn": "双臂交替向外开扇,接右侧指向;9.46H/9.60H/9.88H 逐拍。",
+"en": "Both arms alternately fan outward, then point right.",
+"body": "hands / gesture, prop",
+"tag": "",
+"dur": "9.50–11.30s (≈1.80s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3369",
+"film": "D014 \"Lily Porridge\" solo fancam (c04_baihezhou)"
+},
+{
+"id": "K457",
+"cn": "[段级] 中景胸前手部小动作→双臂展开;0.97 网格(12.05/12.31/12.79/13.03/13.99/14.98)。",
+"en": "[section-level] Medium shot small hand moves at chest → arms open.",
+"body": "hands / gesture",
+"tag": "",
+"dur": "11.30–15.90s (≈4.60s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3370",
+"film": "D014 \"Lily Porridge\" solo fancam (c04_baihezhou)"
+},
+{
+"id": "K458",
+"cn": "单腿提膝跳(crane)×2-3:右膝提平脚尖下点,单足小跳,头后仰;15.95H/16.44H 起跳。",
+"en": "One-leg knee-lift hop (crane) ×2–3: right knee lifted level toes pointed down, one-foot small hop, head leans back.",
+"body": "head, hands / gesture, legs / feet",
+"tag": "",
+"dur": "15.90–19.10s (≈3.20s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3371",
+"film": "D014 \"Lily Porridge\" solo fancam (c04_baihezhou)"
+},
+{
+"id": "K459",
+"cn": "[段级] 落地侧点步,双臂体前交叉→打开;20.83S/21.80S。",
+"en": "[section-level] Land side touch step, arms crossed in front → open.",
+"body": "hands / gesture, legs / feet",
+"tag": "",
+"dur": "19.10–24.00s (≈4.90s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3372",
+"film": "D014 \"Lily Porridge\" solo fancam (c04_baihezhou)"
+},
+{
+"id": "K460",
+"cn": "[段级] 横移走位+单手撩发+胯画圈;24.24S-28.63S 主拍逐拍。",
+"en": "[section-level] Lateral walk + one-hand hair lift + hip circles.",
+"body": "hair, hands / gesture, legs / feet",
+"tag": "",
+"dur": "24.00–29.30s (≈5.30s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3373",
+"film": "D014 \"Lily Porridge\" solo fancam (c04_baihezhou)"
+},
+{
+"id": "K461",
+"cn": "卖萌 A——右手肩侧 palm-out 摆→双拳收下巴前顶胯(\"fighting\"萌 pose);30.58H=双拳到位。",
+"en": "Cute A — right hand palm-out wave at shoulder → two fists under chin, hip pop (\"fighting\" cute pose).",
+"body": "head, hands / gesture, hips / torso",
+"tag": "",
+"dur": "29.30–32.30s (≈3.00s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3374",
+"film": "D014 \"Lily Porridge\" solo fancam (c04_baihezhou)"
+},
+{
+"id": "K462",
+"cn": "对角举臂定格:左臂直举斜上,右手点胯,身体右倾 hold≈1.3s(全片标志性 pose)。",
+"en": "Diagonal raised-arm freeze: left arm straight up diagonal, right hand on hip, body leans right hold ≈1.3 s (film's signature pose).",
+"body": "hands / gesture, hips / torso",
+"tag": "",
+"dur": "32.30–33.60s (≈1.30s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3375",
+"film": "D014 \"Lily Porridge\" solo fancam (c04_baihezhou)"
+},
+{
+"id": "K463",
+"cn": "[段级] 落臂→右手上扬甩发→左转 90°回正;36.43S/37.42H/38.39H。",
+"en": "[section-level] Arms drop → right hand lifts tossing hair → turn left 90° back to front.",
+"body": "hair, hands / gesture, spin / turn",
+"tag": "",
+"dur": "33.60–38.50s (≈4.90s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3376",
+"film": "D014 \"Lily Porridge\" solo fancam (c04_baihezhou)"
+},
+{
+"id": "K464",
+"cn": "[段级] 手至领口/腰侧,胯画圈,侧点腿;41.10H/41.81H。",
+"en": "[section-level] Hand to collar / waist side, hip circles, side touch leg.",
+"body": "hands / gesture, clothing / fabric, legs / feet",
+"tag": "",
+"dur": "38.50–44.30s (≈5.80s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3377",
+"film": "D014 \"Lily Porridge\" solo fancam (c04_baihezhou)"
+},
+{
+"id": "K465",
+"cn": "[段级] 手臂下甩+转身右移走位;44.23S-46.68S。",
+"en": "[section-level] Arms swing down + turn, move right.",
+"body": "hands / gesture, spin / turn",
+"tag": "",
+"dur": "44.30–48.00s (≈3.70s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3378",
+"film": "D014 \"Lily Porridge\" solo fancam (c04_baihezhou)"
+},
+{
+"id": "K466",
+"cn": "猫爪 A:双手胸前屈腕猫爪,左右交替前抓,胯随摆(全片记忆点);49.11H/49.85H。",
+"en": "Cat-paw A: both hands bent-wrist cat-paws at chest, alternately grab forward, hips sway with it (film's signature).",
+"body": "hands / gesture, hips / torso",
+"tag": "",
+"dur": "48.00–51.00s (≈3.00s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3379",
+"film": "D014 \"Lily Porridge\" solo fancam (c04_baihezhou)"
+},
+{
+"id": "K467",
+"cn": "猫爪 B——侧身双臂前推掌+深屈膝下沉;52.05H=推掌,54.00H=收。",
+"en": "Cat-paw B — side-on both arms push palms forward + deep knee bend sink.",
+"body": "hands / gesture, legs / feet",
+"tag": "",
+"dur": "51.00–54.20s (≈3.20s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3380",
+"film": "D014 \"Lily Porridge\" solo fancam (c04_baihezhou)"
+},
+{
+"id": "K468",
+"cn": "[段级] 退回中位,双臂上举画弧;56.92H/57.90H/59.85H。",
+"en": "[section-level] Return to center, both arms raised drawing arcs.",
+"body": "hands / gesture",
+"tag": "",
+"dur": "54.20–60.00s (≈5.80s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3381",
+"film": "D014 \"Lily Porridge\" solo fancam (c04_baihezhou)"
+},
+{
+"id": "K469",
+"cn": "[段级] 中景肘圈律动+手部开合;61.81H/62.30H。",
+"en": "[section-level] Medium shot elbow-circle groove + hand open/close.",
+"body": "hands / gesture",
+"tag": "",
+"dur": "60.00–66.00s (≈6.00s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3382",
+"film": "D014 \"Lily Porridge\" solo fancam (c04_baihezhou)"
+},
+{
+"id": "K470",
+"cn": "[段级] 头部绕环大甩发(全片发量最大动势段)。",
+"en": "[section-level] Head circles with big hair toss (largest hair motion in film).",
+"body": "hair, head",
+"tag": "",
+"dur": "66.00–71.00s (≈5.00s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3383",
+"film": "D014 \"Lily Porridge\" solo fancam (c04_baihezhou)"
+},
+{
+"id": "K471",
+"cn": "[段级] 体前交替上提+左右点步;72.53H/73.51S/75.46S/76.44H。",
+"en": "[section-level] Alternating lifts in front of body + left-right touch steps.",
+"body": "legs / feet",
+"tag": "",
+"dur": "71.00–77.80s (≈6.80s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3384",
+"film": "D014 \"Lily Porridge\" solo fancam (c04_baihezhou)"
+},
+{
+"id": "K472",
+"cn": "终段 fist pump ×4:双拳肩侧连续上冲;77.90H-80.33H 密集滚奏逐拍;白裙高跟队友 L→R 穿越。",
+"en": "Final fist pump ×4: both fists at shoulder side punch up continuously; dense roll per beat; white-dress heeled teammate crosses L→R.",
+"body": "hands / gesture, clothing / fabric, prop",
+"tag": "",
+"dur": "77.80–80.80s (≈3.00s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3385",
+"film": "D014 \"Lily Porridge\" solo fancam (c04_baihezhou)"
+},
+{
+"id": "K473",
+"cn": "终段 clap/jazz hands,宽站大幅摆;81.21H。",
+"en": "Final clap / jazz hands, wide stance big sway.",
+"body": "hands / gesture, hips / torso",
+"tag": "",
+"dur": "80.80–82.30s (≈1.50s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3386",
+"film": "D014 \"Lily Porridge\" solo fancam (c04_baihezhou)"
+},
+{
+"id": "K474",
+"cn": "终段双臂外展→双拳收回胸前+深 plie 弹起;82.55H=收拳,83.51S=蹲底。",
+"en": "Final both arms open → both fists back to chest + deep plié bounce up.",
+"body": "hands / gesture",
+"tag": "",
+"dur": "82.30–84.70s (≈2.40s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3387",
+"film": "D014 \"Lily Porridge\" solo fancam (c04_baihezhou)"
+},
+{
+"id": "K475",
+"cn": "[段级] 手侧小波浪+膝弹跳;86.20H-88.40S H 簇。",
+"en": "[section-level] Small hand-side waves + knee bounce.",
+"body": "hands / gesture, legs / feet",
+"tag": "",
+"dur": "84.70–89.00s (≈4.30s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3388",
+"film": "D014 \"Lily Porridge\" solo fancam (c04_baihezhou)"
+},
+{
+"id": "K476",
+"cn": "[段级] 后撤步+背身 3/4 甩发回正;91.32H。",
+"en": "[section-level] Step back + back-turned 3/4 hair toss back to front.",
+"body": "hair, legs / feet",
+"tag": "",
+"dur": "89.00–93.00s (≈4.00s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3389",
+"film": "D014 \"Lily Porridge\" solo fancam (c04_baihezhou)"
+},
+{
+"id": "K477",
+"cn": "终结打气 pose:双拳下巴/肩侧小跳,身体左右摆;93.02H/94.01H/94.49H。",
+"en": "Final cheer pose: both fists at chin/shoulder small hops, body sways left-right.",
+"body": "head, hands / gesture, legs / feet",
+"tag": "",
+"dur": "93.00–95.80s (≈2.80s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3390",
+"film": "D014 \"Lily Porridge\" solo fancam (c04_baihezhou)"
+},
+{
+"id": "K478",
+"cn": "收尾——左拳收胸,右臂下垂,身体右转背 3/4,发梢甩起;96.43H/96.76H;96.83 截止(cutoff,工作人员入画),不补收势。",
+"en": "Ending — left fist to chest, right arm down, body turns right to back 3/4, hair tips fly up; cutoff (crew enters frame), no closing added.",
+"body": "hair, hands / gesture, spin / turn",
+"tag": "",
+"dur": "95.80–96.83s (≈1.03s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3391",
+"film": "D014 \"Lily Porridge\" solo fancam (c04_baihezhou)"
+},
+{
+"id": "K479",
+"cn": "入场待机——5 人侧身纵队站定,双臂自然垂,深蓝紫底灯;无音头(RMS<0.02)。",
+"en": "Entry standby — 5 people standing in side-on column, arms hang naturally, deep blue-purple base light; no audio start (RMS<0.02).",
+"body": "hands / gesture",
+"tag": "",
+"dur": "0.00–8.44s (≈8.44s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3740",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K480",
+"cn": "音乐进 hold——保持站姿,呼吸级微动;8.44H-14.44S 网格空踩。",
+"en": "Music-in hold — keep standing pose, breathing-level micro-motion; grid runs empty.",
+"body": "full body",
+"tag": "",
+"dur": "8.44–14.50s (≈6.06s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3741",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K481",
+"cn": "等待末段微动作——头部依次转向镜头方向,手至领口;15.36S/16.29S/17.21S 对应。",
+"en": "End-of-wait micro-moves — heads turn toward lens one by one, hand to collar.",
+"body": "head, hands / gesture, clothing / fabric",
+"tag": "",
+"dur": "14.50–18.40s (≈3.90s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3742",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K482",
+"cn": "提裙走位→就位——双手提裙缘侧身步;20.90S 首个手臂上举动作(白外套队友前缘);22.76H 定格 pose。",
+"en": "Lift skirt, walk → take position — both hands lift skirt hem, side steps; first arm-raise move; freeze pose.",
+"body": "hands / gesture, clothing / fabric, legs / feet",
+"tag": "",
+"dur": "18.40–22.80s (≈4.40s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3743",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K483",
+"cn": "静默 breakdown A——前排低身侧弯,双臂胸前交叉→展开慢波;音乐骤静段(编曲设计)。",
+"en": "Silent breakdown A — front row low side bend, arms crossed at chest → open in slow wave; music suddenly silent (arrangement design).",
+"body": "hands / gesture",
+"tag": "",
+"dur": "22.80–27.30s (≈4.50s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3744",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K484",
+"cn": "breakdown B——双臂过头 Y 形上举+甩发(28.3),下蹲挥手波;30.58H 亮青 LED 柱亮。",
+"en": "Breakdown B — arms overhead Y-shape + hair toss, squat waving wave; bright cyan LED pillar lights.",
+"body": "hair, hands / gesture, legs / feet",
+"tag": "",
+"dur": "27.30–31.00s (≈3.70s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3745",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K485",
+"cn": "[段级] 主歌 1 A——队形展开,双臂侧平举摆动+跨步侧移;0.925 网格逐拍。",
+"en": "[section-level] Verse 1 A — formation opens, arms side-level swinging + stride side move.",
+"body": "hands / gesture, legs / feet",
+"tag": "",
+"dur": "31.00–38.44s (≈7.44s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3746",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K486",
+"cn": "[段级] 主歌 1 B——手至发侧+胯部律动循环;k47 主角居中帧。",
+"en": "[section-level] Verse 1 B — hand to hair side + hip groove loop.",
+"body": "hair, hands / gesture, hips / torso",
+"tag": "",
+"dur": "38.44–44.50s (≈6.06s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3747",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K487",
+"cn": "[段级] 主歌 1 C——双臂体前推+侧点步;49.05H/49.30H/49.52H 密簇。",
+"en": "[section-level] Verse 1 C — arms push in front + side touch step.",
+"body": "hands / gesture, legs / feet",
+"tag": "",
+"dur": "44.50–50.50s (≈6.00s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3748",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K488",
+"cn": "[段级] 主歌 1 D——走位轮换,主角居中胯画圈;53.22H。",
+"en": "[section-level] Verse 1 D — position rotation, lead centered hip circles.",
+"body": "hips / torso, spin / turn",
+"tag": "",
+"dur": "50.50–56.45s (≈5.95s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3749",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K489",
+"cn": "[段级] 副歌 1 引入——聚拢+手臂上举预备;56.49H。",
+"en": "[section-level] Chorus 1 intro — gather + arms-up prep.",
+"body": "hands / gesture",
+"tag": "",
+"dur": "56.45–60.00s (≈3.55s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3750",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K490",
+"cn": "副歌 1 A——前排 polo 队友居中领舞:宽站 plie+胯左右顶+双臂大幅摆(主角区重叠,见缺口 1);60.14H/60.82H/61.05H。",
+"en": "Chorus 1 A — front-row polo teammate leads center: wide-stance plié + hip pops left-right + big arm swings.",
+"body": "hands / gesture, hips / torso",
+"tag": "",
+"dur": "60.00–63.00s (≈3.00s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3751",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K491",
+"cn": "副歌 1 B——敬礼指额→斜上指伸臂;下蹲猫爪小圈(63.0-63.5)→起胯;63.62H/64.77H。",
+"en": "Chorus 1 B — salute finger to forehead → diagonal-up point extended arm; squat cat-paw small circle → rise hip.",
+"body": "hands / gesture, legs / feet, hips / torso",
+"tag": "",
+"dur": "63.00–66.50s (≈3.50s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3752",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K492",
+"cn": "[段级] 副歌 1 C——身体 roll+手臂交叉下压;65.74H/66.59H/67.52H。",
+"en": "[section-level] Chorus 1 C — body roll + arms crossed press down.",
+"body": "hands / gesture, hips / torso",
+"tag": "",
+"dur": "66.50–71.50s (≈5.00s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3753",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K493",
+"cn": "[段级] 副歌 1 D——开扇手臂+头部甩动;71.91H-75.37H 密集峰值。",
+"en": "[section-level] Chorus 1 D — fan-open arms + head toss.",
+"body": "head, hands / gesture, prop",
+"tag": "",
+"dur": "71.50–76.30s (≈4.80s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3754",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K494",
+"cn": "[段级] 主歌 2 A——散开走位+手至发侧律动;78.60H/80.05H。",
+"en": "[section-level] Verse 2 A — spread-out walk + hand-to-hair-side groove.",
+"body": "hair, hands / gesture, legs / feet",
+"tag": "",
+"dur": "76.30–83.50s (≈7.20s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3755",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K495",
+"cn": "[段级] 主歌 2 B——双人组位交替下蹲起立;88.76H。",
+"en": "[section-level] Verse 2 B — pairs alternately squat and stand.",
+"body": "legs / feet",
+"tag": "",
+"dur": "83.50–88.75s (≈5.25s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3756",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K496",
+"cn": "[段级] 主歌 2 C——藏青马甲队友入画,三角队形,主角胯部律动;93.37H/93.41H。",
+"en": "[section-level] Verse 2 C — navy-vest teammate enters, triangle formation, lead hip groove.",
+"body": "hips / torso",
+"tag": "",
+"dur": "88.75–97.00s (≈8.25s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3757",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K497",
+"cn": "[段级] 主歌 2 D——走位换排+背身过渡;100.29H。",
+"en": "[section-level] Verse 2 D — walk change rows + back-turned transition.",
+"body": "legs / feet, camera / transition",
+"tag": "",
+"dur": "97.00–104.00s (≈7.00s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3758",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K498",
+"cn": "[段级] 主歌 2 收——双臂侧展后收,队形聚拢预备 break;106.35H/106.51H/108.19H/108.60S。",
+"en": "[section-level] Verse 2 close — arms open sideways then close, formation gathers for break.",
+"body": "hands / gesture",
+"tag": "",
+"dur": "104.00–108.60s (≈4.60s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3759",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K499",
+"cn": "灯光 break——109.28-110.14 LED 全变,音乐骤静,回位慢走;113.68H 重建。",
+"en": "Light break — LED fully changes, music suddenly silent, slow walk back to position.",
+"body": "legs / feet",
+"tag": "",
+"dur": "108.60–113.70s (≈5.10s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3760",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K500",
+"cn": "副歌 2 A——背身走位+绿激光扫台;116.0-116.25 回身甩发(头后仰发弧);113.68H/116.45S。",
+"en": "Chorus 2 A — back-turned walk + green laser sweeps stage; turn back hair toss (head back, hair arc).",
+"body": "hair, head, legs / feet",
+"tag": "",
+"dur": "113.70–118.00s (≈4.30s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3761",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K501",
+"cn": "副歌 2 B——双人并肩甩发+手扶发,深后仰下腰(117.25-117.5)回正;118.32H-120.14H 密簇。",
+"en": "Chorus 2 B — duo side by side hair toss + hand on hair, deep lean-back backbend, return.",
+"body": "hair, hands / gesture",
+"tag": "",
+"dur": "118.00–122.00s (≈4.00s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3762",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K502",
+"cn": "[段级] 副歌 2 C——队形轮转,连续胯摆+手臂波浪;122.68H/123.83H/125.46H。",
+"en": "[section-level] Chorus 2 C — formation rotation, continuous hip sway + arm waves.",
+"body": "hands / gesture, hips / torso, spin / turn",
+"tag": "",
+"dur": "122.00–128.00s (≈6.00s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3763",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K503",
+"cn": "[段级] 副歌 2 D——聚拢收势;128.91H/132.14H/133.84H。",
+"en": "[section-level] Chorus 2 D — gather and close.",
+"body": "full body",
+"tag": "",
+"dur": "128.00–133.80s (≈5.80s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3764",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K504",
+"cn": "[段级] bridge A——密度回落,慢速 body roll 队形;135.84H/137.33H。",
+"en": "[section-level] Bridge A — density drops, slow body-roll formation.",
+"body": "hips / torso",
+"tag": "",
+"dur": "133.80–141.00s (≈7.20s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3765",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K505",
+"cn": "[段级] bridge B——强度回升,交替下蹲+双臂上举;142.58H/145.07H/148.06H。",
+"en": "[section-level] Bridge B — intensity rises, alternating squats + both arms raised.",
+"body": "hands / gesture, legs / feet",
+"tag": "",
+"dur": "141.00–150.70s (≈9.70s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3766",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K506",
+"cn": "过渡段——150.05-150.32 LED 变色,音乐收细,队形散开;158.05H 主角 solo 居中甩发。",
+"en": "Transition — LED color change, music thins, formation spreads; lead solo center hair toss.",
+"body": "hair, camera / transition",
+"tag": "",
+"dur": "150.70–158.00s (≈7.30s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3767",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K507",
+"cn": "[段级] 静默蓄力——慢速定点律动,稀疏 onset(159.37H/161.22H/163.06H)。",
+"en": "[section-level] Silent gather-power — slow fixed-point groove, sparse onsets.",
+"body": "hands / gesture",
+"tag": "",
+"dur": "158.00–165.80s (≈7.80s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3768",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K508",
+"cn": "[段级] final chorus A——165.84S 网格回归,队形展开跳点步,双臂交替上举;167.68H/171.37H。",
+"en": "[section-level] Final chorus A — grid returns, formation opens jump touch steps, arms alternately raised.",
+"body": "hands / gesture, legs / feet, spin / turn",
+"tag": "",
+"dur": "165.80–172.30s (≈6.50s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3769",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K509",
+"cn": "[段级] final B——横向走位+甩发;174.15S/177.84S。",
+"en": "[section-level] Final B — lateral walk + hair toss.",
+"body": "hair, legs / feet",
+"tag": "",
+"dur": "172.30–180.10s (≈7.80s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3770",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K510",
+"cn": "[段级] final C——双臂大幅开合,向中央聚拢;187.55 灯光 pop;180.14H-186.14S 密。",
+"en": "[section-level] Final C — arms big open-close, gather to center; light pop.",
+"body": "hands / gesture",
+"tag": "",
+"dur": "180.10–189.40s (≈9.30s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3771",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K511",
+"cn": "终段 drop(全曲最强)——189.42H-192.83H 密集爆发,跳跃开扇队形,双臂上举挥动,发量甩动最大;190.60H/191.00H/191.26H/193.06H。",
+"en": "Final drop (strongest in song) — dense burst, jump fan-open formation, arms raised waving, biggest hair toss.",
+"body": "hair, hands / gesture, prop",
+"tag": "",
+"dur": "189.40–196.50s (≈7.10s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3772",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K512",
+"cn": "终段 B——连续下蹲起+开扇手臂;彩屑自 ~193-200 飘落;194.25H/198.38H/202.07H。",
+"en": "Final B — continuous squat-rise + fan-open arms; confetti falls.",
+"body": "hands / gesture, prop, legs / feet",
+"tag": "",
+"dur": "196.50–205.30s (≈8.80s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3773",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K513",
+"cn": "[段级] 终段 C——一字排开,双臂依次上举波浪;205.52S/207.84H/211.53H。",
+"en": "[section-level] Final C — lined up, arms raised in sequence as a wave.",
+"body": "hands / gesture",
+"tag": "",
+"dur": "205.30–212.00s (≈6.70s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3774",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K514",
+"cn": "终结 pose——指脸/比心收势序列;217.93H 末拍→218.30 音乐戛止,定格(不接任何收势动作)。",
+"en": "Final pose — point-to-face / heart closing sequence; last beat → music stops abruptly, freeze (no closing move added).",
+"body": "hands / gesture",
+"tag": "",
+"dur": "212.00–218.30s (≈6.30s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3775",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K515",
+"cn": "音乐停止——保持终结 pose 2-3s→放松散开;223.86-224.42 灯光转场;欢呼环境声。",
+"en": "Music stopped — hold final pose 2–3 s → relax and spread; light transition; cheering ambience.",
+"body": "camera / transition",
+"tag": "",
+"dur": "218.30–225.00s (≈6.70s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3776",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K516",
+"cn": "[段级] 谢幕互动——主角区白外套+马甲队员居中 finger-gun/比心/指脸(240 帧证据),队友比 V;无音乐。",
+"en": "[section-level] Curtain-call interaction — lead area white-coat + vest teammates center finger-gun / heart / point-to-face, teammates make V.",
+"body": "hands / gesture",
+"tag": "",
+"dur": "225.00–255.00s (≈30.00s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3777",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K517",
+"cn": "[段级] 整排鞠躬——五人横排集体鞠躬后直起挥手。",
+"en": "[section-level] Whole-row bow — five in a row bow together then rise and wave.",
+"body": "hands / gesture",
+"tag": "",
+"dur": "255.00–268.00s (≈13.00s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3778",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+},
+{
+"id": "K518",
+"cn": "[段级] 退场——边退边挥手比心(285 双人比心),走下台阶;画面止于舞台空区(自然结束)。",
+"en": "[section-level] Exit — waving and hearts while backing away, walk down stairs; frame ends on empty stage (natural end).",
+"body": "hands / gesture, legs / feet",
+"tag": "",
+"dur": "268.00–293.60s (≈25.60s)",
+"src": "reports/BATCH5_单文件版_D002-D015.md:3779",
+"film": "D015 \"Shen Yayun AYUNE\" A2O LITE \"NEON\" Show Champion fancam (c03_ayune_neon)"
+}
+]

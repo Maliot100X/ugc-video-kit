@@ -1,0 +1,28 @@
+{
+  "project": "outfit_change_v1",
+  "skill": "H3-AutoVideo-Skillpack/skills/reference-mapper",
+  "references": [
+    {"picture": "ref", "file": "refs/persona_ref.jpg", "role": "identity_costume",
+     "scopes": ["identity (face, hazel eyes, brows, freckles, lips)", "hair", "hoodie outfit", "room look"],
+     "notes": "Constant persona (/workspace/ugc-kit/persona/ref.jpg). Face visible full-front, hair visible, hoodie visible, partial room (bed left, plant upper-left, window right). Used ONLY as GenerateImage reference to build the two start frames; never fed to video directly."},
+    {"picture": "prop-dress", "file": "refs/product_dress.jpg", "role": "prop",
+     "scopes": ["dress shape, satin sheen, straps, cowl neckline, midi length"],
+     "notes": "No face, no person. Product authority only; must not bring its wall/background."},
+    {"picture": "prop-gloves", "file": "refs/product_gloves.jpg", "role": "prop",
+     "scopes": ["glove shape, satin sheen, five separated fingers, elbow length, rolled edge"],
+     "notes": "No face, no hands. Product authority only."},
+    {"picture": 1, "segment": "SEG01", "file": "refs/seg1_start.jpg", "role": "world_master",
+     "scopes": ["identity", "hoodie outfit", "held props (dress on hanger in LEFT hand, gloves in RIGHT hand)", "room", "lighting", "propped-phone framing", "opening pose"],
+     "notes": "I2VA first frame of SEG01. Face visible full-front; framing top of head to mid-thigh; propped-phone eye/chest-height view."},
+    {"picture": 1, "segment": "SEG02", "file": "refs/persona_in_outfit.jpg", "role": "world_master",
+     "scopes": ["identity", "dress + gloves worn", "room", "lighting", "propped-phone framing (one step further back, head to mid-calf)", "opening pose (gloved hands on hips)"],
+     "notes": "I2VA first frame of SEG02 (persona-in-outfit reference). Identity cross-checked vs ref (qc/identity_refs.png). One generation = one outfit state (case 017 iron law)."}
+  ],
+  "assets": [
+    {"label": "<Picture 1>", "role": "world_master", "source": "refs/seg1_start.jpg", "controls": ["identity","hoodie","props","room","light","framing","opening pose"], "preserve": ["face identical to persona ref","hoodie stays on the whole segment"], "forbid": ["any outfit change inside the segment","text"], "scope": "SEG01"},
+    {"label": "<Picture 1>", "role": "world_master", "source": "refs/persona_in_outfit.jpg", "controls": ["identity","dress+gloves","room","light","framing","opening pose"], "preserve": ["face identical to persona ref","dress and gloves stay on the whole segment","no hoodie"], "forbid": ["morphing back","text"], "scope": "SEG02"}
+  ],
+  "per_segment": {"SEG01": ["<Picture 1>=refs/seg1_start.jpg (first frame)"], "SEG02": ["<Picture 1>=refs/persona_in_outfit.jpg (first frame)"]},
+  "warnings": ["SEG02 is NOT chained from SEG01's last frame: the outfit change happens at a hard cut hidden behind satin covering the lens (K280/K266 mechanism, case 017/018 one-state-per-generation law). SEG02 uses the persona-in-outfit reference as its first frame, as the brief requires.",
+               "Room in persona_in_outfit.jpg is a wider view (bed spans more of the background) because she stands one step further back; window right + plant upper-left preserved."]
+}

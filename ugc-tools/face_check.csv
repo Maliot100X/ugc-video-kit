@@ -1,0 +1,3 @@
+name,group,path,crop,detected,n_faces,pass,det_score,face_w,face_h,yaw,pitch,roll,emb_norm,sim_ref,verdict_ref
+vton_ref_dress,all,tests/vton_ref_dress.png,,1,1,640,0.81,313,313,-5.5,-12.2,-18.7,19.51,0.9043,same
+persona_in_outfit,all,/workspace/ugc-kit/samples/outfit_change_v1/refs/persona_in_outfit.jpg,,1,1,640,0.89,134,173,-3.9,-7.7,-18.9,18.74,0.9058,same

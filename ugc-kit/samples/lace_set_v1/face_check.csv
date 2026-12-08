@@ -1,0 +1,2 @@
+name,group,path,crop,detected,n_faces,pass,det_score,face_w,face_h,yaw,pitch,roll,emb_norm,sim_ref,verdict_ref
+seg2_start,all,refs/seg2_start.png,,1,1,640,0.826,442,633,-7.4,-9.4,-8.8,19.1,0.7346,same

@@ -1,0 +1,141 @@
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+gtts 2.5.4 requires click<8.2,>=7.1, but you have click 8.5.1 which is incompatible.
+Installing dependencies...
+Switching to root user to install dependencies...
+Get:1 http://deb.debian.org/debian trixie InRelease [140 kB]
+Get:2 http://deb.debian.org/debian trixie-updates InRelease [47.3 kB]
+Get:3 http://deb.debian.org/debian-security trixie-security InRelease [43.4 kB]
+Get:4 http://deb.debian.org/debian trixie/main amd64 Packages [9679 kB]
+Get:5 https://dl.google.com/linux/chrome-stable/deb stable InRelease [2548 B]
+Get:6 http://deb.debian.org/debian trixie-updates/main amd64 Packages [1108 B]
+Get:7 http://deb.debian.org/debian-security trixie-security/main amd64 Packages [318 kB]
+Get:8 https://dl.google.com/linux/chrome-stable/deb stable/main amd64 Packages [1403 B]
+Fetched 10.2 MB in 1s (13.2 MB/s)
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+libasound2t64 is already the newest version (1.2.14-1+deb13u1).
+libasound2t64 set to manually installed.
+libatk-bridge2.0-0t64 is already the newest version (2.56.2-1+deb13u2).
+libatk-bridge2.0-0t64 set to manually installed.
+libatk1.0-0t64 is already the newest version (2.56.2-1+deb13u2).
+libatk1.0-0t64 set to manually installed.
+libatspi2.0-0t64 is already the newest version (2.56.2-1+deb13u2).
+libatspi2.0-0t64 set to manually installed.
+libcairo2 is already the newest version (1.18.4-1+b1).
+libcairo2 set to manually installed.
+libcups2t64 is already the newest version (2.4.10-3+deb13u2).
+libcups2t64 set to manually installed.
+libdbus-1-3 is already the newest version (1.16.2-2).
+libdrm2 is already the newest version (2.4.124-2).
+libdrm2 set to manually installed.
+libgbm1 is already the newest version (25.0.7-2+deb13u1).
+libgbm1 set to manually installed.
+libglib2.0-0t64 is already the newest version (2.84.4-3~deb13u5).
+libglib2.0-0t64 set to manually installed.
+libnspr4 is already the newest version (2:4.36-1).
+libnspr4 set to manually installed.
+libnss3 is already the newest version (2:3.110-1+deb13u5).
+libnss3 set to manually installed.
+libpango-1.0-0 is already the newest version (1.56.3-1).
+libpango-1.0-0 set to manually installed.
+libx11-6 is already the newest version (2:1.8.12-1).
+libxcb1 is already the newest version (1.17.0-2+b1).
+libxcomposite1 is already the newest version (1:0.4.6-1).
+libxcomposite1 set to manually installed.
+libxdamage1 is already the newest version (1:1.1.6-1+b2).
+libxext6 is already the newest version (2:1.3.4-1+b3).
+libxfixes3 is already the newest version (1:6.0.0-2+b4).
+libxkbcommon0 is already the newest version (1.7.0-2).
+libxkbcommon0 set to manually installed.
+libxrandr2 is already the newest version (2:1.5.4-1+b3).
+xvfb is already the newest version (2:21.1.16-1.3+deb13u4).
+fonts-noto-color-emoji is already the newest version (2.051-0+deb13u1).
+libfontconfig1 is already the newest version (2.15.0-2.3).
+libfontconfig1 set to manually installed.
+libfreetype6 is already the newest version (2.13.3+dfsg-1+deb13u2).
+libfreetype6 set to manually installed.
+fonts-liberation is already the newest version (1:2.1.5-3).
+Recommended packages:
+  fonts-ipafont-mincho fonts-tlwg-loma
+The following NEW packages will be installed:
+  fonts-freefont-ttf fonts-ipafont-gothic fonts-tlwg-loma-otf fonts-unifont
+  fonts-wqy-zenhei xfonts-scalable
+0 upgraded, 6 newly installed, 0 to remove and 16 not upgraded.
+Need to get 19.0 MB of archives.
+After this operation, 78.2 MB of additional disk space will be used.
+Get:1 http://deb.debian.org/debian trixie/main amd64 fonts-ipafont-gothic all 00303-23 [3515 kB]
+Get:2 http://deb.debian.org/debian trixie/main amd64 fonts-freefont-ttf all 20211204+svn4273-2 [5318 kB]
+Get:3 http://deb.debian.org/debian trixie/main amd64 fonts-tlwg-loma-otf all 1:0.7.3-1 [147 kB]
+Get:4 http://deb.debian.org/debian trixie/main amd64 fonts-unifont all 1:15.1.01-1 [2211 kB]
+Get:5 http://deb.debian.org/debian trixie/main amd64 fonts-wqy-zenhei all 0.9.45-8 [7479 kB]
+Get:6 http://deb.debian.org/debian trixie/main amd64 xfonts-scalable all 1:1.0.3-1.3 [306 kB]
+Fetched 19.0 MB in 0s (62.5 MB/s)
+Selecting previously unselected package fonts-ipafont-gothic.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 38240 files and directories currently installed.)
+Preparing to unpack .../0-fonts-ipafont-gothic_00303-23_all.deb ...
+Unpacking fonts-ipafont-gothic (00303-23) ...
+Selecting previously unselected package fonts-freefont-ttf.
+Preparing to unpack .../1-fonts-freefont-ttf_20211204+svn4273-2_all.deb ...
+Unpacking fonts-freefont-ttf (20211204+svn4273-2) ...
+Selecting previously unselected package fonts-tlwg-loma-otf.
+Preparing to unpack .../2-fonts-tlwg-loma-otf_1%3a0.7.3-1_all.deb ...
+Unpacking fonts-tlwg-loma-otf (1:0.7.3-1) ...
+Selecting previously unselected package fonts-unifont.
+Preparing to unpack .../3-fonts-unifont_1%3a15.1.01-1_all.deb ...
+Unpacking fonts-unifont (1:15.1.01-1) ...
+Selecting previously unselected package fonts-wqy-zenhei.
+Preparing to unpack .../4-fonts-wqy-zenhei_0.9.45-8_all.deb ...
+Unpacking fonts-wqy-zenhei (0.9.45-8) ...
+Selecting previously unselected package xfonts-scalable.
+Preparing to unpack .../5-xfonts-scalable_1%3a1.0.3-1.3_all.deb ...
+Unpacking xfonts-scalable (1:1.0.3-1.3) ...
+Setting up fonts-wqy-zenhei (0.9.45-8) ...
+Setting up fonts-freefont-ttf (20211204+svn4273-2) ...
+Setting up fonts-tlwg-loma-otf (1:0.7.3-1) ...
+Setting up fonts-ipafont-gothic (00303-23) ...
+update-alternatives: using /usr/share/fonts/opentype/ipafont-gothic/ipag.ttf to provide /usr/share/fonts/truetype/fonts-japanese-gothic.ttf (fonts-japanese-gothic.ttf) in auto mode
+Setting up xfonts-scalable (1:1.0.3-1.3) ...
+Setting up fonts-unifont (1:15.1.01-1) ...
+Processing triggers for fontconfig (2.15.0-2.3) ...
+Downloading Chrome for Testing 159.0.8154.6 (playwright chromium v1255) from https://cdn.playwright.dev/builds/cft/159.0.8154.6/linux64/chrome-linux64.zip
+|                                                                                |   0% of 199.3 MiB
+|■■■■■■■■                                                                        |  10% of 199.3 MiB
+|■■■■■■■■■■■■■■■■                                                                |  20% of 199.3 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 199.3 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 199.3 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 199.3 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 199.3 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 199.3 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 199.3 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 199.3 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 199.3 MiB
+Chrome for Testing 159.0.8154.6 (playwright chromium v1255) downloaded to /home/box/.cache/ms-playwright/chromium-1255
+Downloading FFmpeg (playwright ffmpeg v1013) from https://cdn.playwright.dev/dbazure/download/playwright/builds/ffmpeg/1013/ffmpeg-linux.zip
+|                                                                                |   0% of 2.2 MiB
+|■■■■■■■■                                                                        |  10% of 2.2 MiB
+|■■■■■■■■■■■■■■■■                                                                |  20% of 2.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 2.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 2.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 2.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 2.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 2.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 2.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 2.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 2.2 MiB
+FFmpeg (playwright ffmpeg v1013) downloaded to /home/box/.cache/ms-playwright/ffmpeg-1013
+Downloading Chrome Headless Shell 159.0.8154.6 (playwright chromium-headless-shell v1255) from https://cdn.playwright.dev/builds/cft/159.0.8154.6/linux64/chrome-headless-shell-linux64.zip
+|                                                                                |   0% of 125.7 MiB
+|■■■■■■■■                                                                        |  10% of 125.7 MiB
+|■■■■■■■■■■■■■■■■                                                                |  20% of 125.7 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 125.7 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 125.7 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 125.7 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 125.7 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 125.7 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 125.7 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 125.7 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 125.7 MiB
+Chrome Headless Shell 159.0.8154.6 (playwright chromium-headless-shell v1255) downloaded to /home/box/.cache/ms-playwright/chromium_headless_shell-1255
+ALL_INSTALLED

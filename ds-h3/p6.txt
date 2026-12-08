@@ -1,0 +1,13 @@
+10.000s, 16:9, photorealistic live-action cinematic film, Taisho-era Japan. <IMAGE_0> = cast lineup, sole authority for faces, hair, costumes and prop appearance: LEFT = Tanjiro, SECOND = Nezuko, THIRD = Zenitsu, RIGHT = Inosuke. Never redesign, merge, swap or duplicate them. WORLD (same in all shots): straight packed-earth street, two-story dark-timber machiya with grey tiled roofs, red-white paper lanterns, one telegraph pole, alleys; street runs east-west. CANON: Nezuko never in direct sunlight, bamboo muzzle always on, kicks only; Zenitsu fights only asleep; no blood or gore; slain demons crumble to ash. CAMERA LAW: one real camera, one continuous take, no cuts, no digital zoom, no orbit, no angle numbers; camera moves only when a written action triggers it, on the same timestamp. MUSIC: 96 BPM, beat 0.625s, bar 2.5s; downbeats 0.000/2.500/5.000/7.500. No dialogue, no text on screen, not anime, not CGI. SHOT 6/6 BEFORE THE SUN. Pre-dawn blue with pale eastern band; NO direct sun until 5.000. Cast: Tanjiro, Nezuko (until inside box), Zenitsu, Inosuke. No demon.
+PROPS: Tanjiro and Zenitsu swords sheathed all shot; Inosuke blades lowered. Box: on back > on ground 1.250 door facing camera > OPEN 1.875 > Nezuko inside 3.750 > door SHUT 4.375 > on his back 5.625 with Nezuko inside.
+TIMELINE:
+0.000-1.250 Tanjiro kneels (knee down 0.625), box lands 1.250.
+1.250-1.875 slides door open.
+1.875-3.750 Nezuko nods to him, crouches and smoothly shrinks to child size 2.500, crawls in 3.125, feet vanish 3.750.
+3.750-5.000 he slides door shut 4.375, palm on the box; at 5.000, only now, the sun's rim rises at the street's end and gold light floods the street.
+5.000-6.250 straps on 5.625, stands 6.250.
+6.250-7.500 Zenitsu (awake, rubbing eyes) steps to his left, Inosuke to his right.
+7.500-10.000 all three walk together into the sunrise, away from camera, never looking back, footfall every beat; Tanjiro touches the box strap 8.750; walk continues to the last frame.
+CAMERA: START on the road 1.5m behind the box spot, lens 45cm above ground, aimed horizontally east along the street center; vanishing point at frame center. PATH: none, static the whole shot, no pan, no rise. TRIGGER: none permitted. END: same as start. FRAMING: three small silhouettes walking into the sunburst, box on Tanjiro's back, long shadows reaching back to the lens.
+AUDIO: koto, shakuhachi lullaby 1.875, wood clack 4.375, D-major string swell 5.000, ensemble 7.500, final chord 9.375 ringing out.
+EXIT: film ending, camera never moved.

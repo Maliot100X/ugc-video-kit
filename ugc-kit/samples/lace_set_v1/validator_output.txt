@@ -1,0 +1,6 @@
+== task/project.json
+PROMPT VALIDATION OK (1 file(s))
+exit 0
+== project_dance_gate.json
+PROMPT VALIDATION OK (1 file(s))
+exit 0

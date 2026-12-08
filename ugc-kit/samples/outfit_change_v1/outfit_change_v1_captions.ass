@@ -1,0 +1,74 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1088
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TT,Montserrat,80,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,2,2,90,90,700,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.00,TT,,0,0,0,,{\c&H00D7FF&}Okay,{\c&HFFFFFF&} hoodie girl
+Dialogue: 0,0:00:01.00,0:00:01.22,TT,,0,0,0,,Okay, {\c&H00D7FF&}hoodie{\c&HFFFFFF&} girl
+Dialogue: 0,0:00:01.22,0:00:01.40,TT,,0,0,0,,Okay, hoodie {\c&H00D7FF&}girl{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.42,0:00:01.70,TT,,0,0,0,,{\c&H00D7FF&}to{\c&HFFFFFF&} date night, watch.
+Dialogue: 0,0:00:01.70,0:00:01.90,TT,,0,0,0,,to {\c&H00D7FF&}date{\c&HFFFFFF&} night, watch.
+Dialogue: 0,0:00:01.90,0:00:02.18,TT,,0,0,0,,to date {\c&H00D7FF&}night,{\c&HFFFFFF&} watch.
+Dialogue: 0,0:00:02.18,0:00:02.77,TT,,0,0,0,,to date night, {\c&H00D7FF&}watch.{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.80,0:00:02.88,TT,,0,0,0,,{\c&H00D7FF&}This{\c&HFFFFFF&} black satin
+Dialogue: 0,0:00:02.88,0:00:03.22,TT,,0,0,0,,This {\c&H00D7FF&}black{\c&HFFFFFF&} satin
+Dialogue: 0,0:00:03.22,0:00:03.68,TT,,0,0,0,,This black {\c&H00D7FF&}satin{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.70,0:00:04.02,TT,,0,0,0,,{\c&H00D7FF&}slip{\c&HFFFFFF&} dress,
+Dialogue: 0,0:00:04.02,0:00:04.62,TT,,0,0,0,,slip {\c&H00D7FF&}dress,{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.64,0:00:04.78,TT,,0,0,0,,{\c&H00D7FF&}look{\c&HFFFFFF&} how it moves.
+Dialogue: 0,0:00:04.78,0:00:05.00,TT,,0,0,0,,look {\c&H00D7FF&}how{\c&HFFFFFF&} it moves.
+Dialogue: 0,0:00:05.00,0:00:05.14,TT,,0,0,0,,look how {\c&H00D7FF&}it{\c&HFFFFFF&} moves.
+Dialogue: 0,0:00:05.14,0:00:05.77,TT,,0,0,0,,look how it {\c&H00D7FF&}moves.{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.12,0:00:06.40,TT,,0,0,0,,{\c&H00D7FF&}It's{\c&HFFFFFF&} so soft
+Dialogue: 0,0:00:06.40,0:00:06.68,TT,,0,0,0,,It's {\c&H00D7FF&}so{\c&HFFFFFF&} soft
+Dialogue: 0,0:00:06.68,0:00:07.26,TT,,0,0,0,,It's so {\c&H00D7FF&}soft{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.28,0:00:07.66,TT,,0,0,0,,{\c&H00D7FF&}and{\c&HFFFFFF&} the straps adjust
+Dialogue: 0,0:00:07.66,0:00:07.80,TT,,0,0,0,,and {\c&H00D7FF&}the{\c&HFFFFFF&} straps adjust
+Dialogue: 0,0:00:07.80,0:00:08.24,TT,,0,0,0,,and the {\c&H00D7FF&}straps{\c&HFFFFFF&} adjust
+Dialogue: 0,0:00:08.24,0:00:08.99,TT,,0,0,0,,and the straps {\c&H00D7FF&}adjust{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.42,0:00:09.72,TT,,0,0,0,,{\c&H00D7FF&}and{\c&HFFFFFF&} these gloves
+Dialogue: 0,0:00:09.72,0:00:10.02,TT,,0,0,0,,and {\c&H00D7FF&}these{\c&HFFFFFF&} gloves
+Dialogue: 0,0:00:10.02,0:00:10.42,TT,,0,0,0,,and these {\c&H00D7FF&}gloves{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.44,0:00:10.80,TT,,0,0,0,,{\c&H00D7FF&}go{\c&HFFFFFF&} past the elbow.
+Dialogue: 0,0:00:10.80,0:00:11.12,TT,,0,0,0,,go {\c&H00D7FF&}past{\c&HFFFFFF&} the elbow.
+Dialogue: 0,0:00:11.12,0:00:11.36,TT,,0,0,0,,go past {\c&H00D7FF&}the{\c&HFFFFFF&} elbow.
+Dialogue: 0,0:00:11.36,0:00:11.99,TT,,0,0,0,,go past the {\c&H00D7FF&}elbow.{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.30,0:00:12.38,TT,,0,0,0,,{\c&H00D7FF&}Give{\c&HFFFFFF&} me one sec.
+Dialogue: 0,0:00:12.38,0:00:12.50,TT,,0,0,0,,Give {\c&H00D7FF&}me{\c&HFFFFFF&} one sec.
+Dialogue: 0,0:00:12.50,0:00:12.68,TT,,0,0,0,,Give me {\c&H00D7FF&}one{\c&HFFFFFF&} sec.
+Dialogue: 0,0:00:12.68,0:00:13.17,TT,,0,0,0,,Give me one {\c&H00D7FF&}sec.{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.62,0:00:15.09,TT,,0,0,0,,{\c&H00D7FF&}Okay.{\c&HFFFFFF&} Same girl.
+Dialogue: 0,0:00:15.09,0:00:15.09,TT,,0,0,0,,Okay. {\c&H00D7FF&}Same{\c&HFFFFFF&} girl.
+Dialogue: 0,0:00:15.09,0:00:15.65,TT,,0,0,0,,Okay. Same {\c&H00D7FF&}girl.{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.85,0:00:15.90,TT,,0,0,0,,{\c&H00D7FF&}See{\c&HFFFFFF&} how the satin
+Dialogue: 0,0:00:15.90,0:00:16.09,TT,,0,0,0,,See {\c&H00D7FF&}how{\c&HFFFFFF&} the satin
+Dialogue: 0,0:00:16.09,0:00:16.25,TT,,0,0,0,,See how {\c&H00D7FF&}the{\c&HFFFFFF&} satin
+Dialogue: 0,0:00:16.25,0:00:16.61,TT,,0,0,0,,See how the {\c&H00D7FF&}satin{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.62,0:00:16.79,TT,,0,0,0,,{\c&H00D7FF&}just{\c&HFFFFFF&} falls?
+Dialogue: 0,0:00:16.79,0:00:17.57,TT,,0,0,0,,just {\c&H00D7FF&}falls?{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.14,0:00:18.20,TT,,0,0,0,,{\c&H00D7FF&}And{\c&HFFFFFF&} the back.
+Dialogue: 0,0:00:18.20,0:00:18.32,TT,,0,0,0,,And {\c&H00D7FF&}the{\c&HFFFFFF&} back.
+Dialogue: 0,0:00:18.32,0:00:18.91,TT,,0,0,0,,And the {\c&H00D7FF&}back.{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.45,0:00:20.05,TT,,0,0,0,,{\c&H00D7FF&}Look.{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.59,0:00:23.06,TT,,0,0,0,,{\c&H00D7FF&}Hoodie's{\c&HFFFFFF&} my lazy day.
+Dialogue: 0,0:00:23.06,0:00:23.23,TT,,0,0,0,,Hoodie's {\c&H00D7FF&}my{\c&HFFFFFF&} lazy day.
+Dialogue: 0,0:00:23.23,0:00:23.52,TT,,0,0,0,,Hoodie's my {\c&H00D7FF&}lazy{\c&HFFFFFF&} day.
+Dialogue: 0,0:00:23.52,0:00:23.95,TT,,0,0,0,,Hoodie's my lazy {\c&H00D7FF&}day.{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.96,0:00:24.01,TT,,0,0,0,,{\c&H00D7FF&}This{\c&HFFFFFF&} is my
+Dialogue: 0,0:00:24.01,0:00:24.14,TT,,0,0,0,,This {\c&H00D7FF&}is{\c&HFFFFFF&} my
+Dialogue: 0,0:00:24.14,0:00:24.29,TT,,0,0,0,,This is {\c&H00D7FF&}my{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.30,0:00:24.52,TT,,0,0,0,,{\c&H00D7FF&}going{\c&HFFFFFF&} out me.
+Dialogue: 0,0:00:24.52,0:00:24.77,TT,,0,0,0,,going {\c&H00D7FF&}out{\c&HFFFFFF&} me.
+Dialogue: 0,0:00:24.77,0:00:25.26,TT,,0,0,0,,going out {\c&H00D7FF&}me.{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.32,0:00:25.41,TT,,0,0,0,,{\c&H00D7FF&}Want{\c&HFFFFFF&} the link?
+Dialogue: 0,0:00:25.41,0:00:25.59,TT,,0,0,0,,Want {\c&H00D7FF&}the{\c&HFFFFFF&} link?
+Dialogue: 0,0:00:25.59,0:00:26.05,TT,,0,0,0,,Want the {\c&H00D7FF&}link?{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.19,0:00:26.27,TT,,0,0,0,,{\c&H00D7FF&}Comment{\c&HFFFFFF&} satin.
+Dialogue: 0,0:00:26.27,0:00:27.02,TT,,0,0,0,,Comment {\c&H00D7FF&}satin.{\c&HFFFFFF&}

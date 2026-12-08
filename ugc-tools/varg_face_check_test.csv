@@ -1,0 +1,4 @@
+name,group,path,crop,detected,n_faces,pass,det_score,face_w,face_h,yaw,pitch,roll,emb_norm,sim_ref,verdict_ref
+persona_in_outfit,all,/workspace/ugc-kit/samples/outfit_change_v1/refs/persona_in_outfit.jpg,,1,1,640,0.89,134,173,-3.9,-7.7,-18.9,18.74,0.9058,same
+seg1_start,all,/workspace/ugc-kit/samples/outfit_change_v1/refs/seg1_start.jpg,,1,1,640,0.896,190,261,-2.2,-8.9,-18.3,18.93,0.9349,same
+option_B_blonde,all,/workspace/ugc-kit/persona/option_B_blonde.jpg,,1,1,640,0.781,297,375,-14.1,-5.6,-17.9,17.4,0.4901,same

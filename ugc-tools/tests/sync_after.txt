@@ -1,0 +1,9 @@
+video=/workspace/ugc-tools/tests/seg1_first4.5s_latentsync.mp4
+window=2.0s step=1.0s (offset frames@25fps; conf >=5 good, 3-5 weak, <3 bad)
+track  start    end offset   conf  verdict
+    0   0.00   2.00      0   4.17  WEAK
+    0   1.00   3.00      0   6.90  GOOD
+    0   2.00   4.00      0   9.52  GOOD
+    0   3.00   4.56      0   6.51  GOOD
+    0   4.00   4.56      0   3.25  WEAK
+    0 WHOLE TRACK 0.00-4.56s: offset=0 conf=7.33

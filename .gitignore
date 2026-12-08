@@ -1,0 +1,50 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# python envs / caches
+venvs/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.cache/
+.insightface/
+node_modules/
+
+# third-party repos (cloned by setup.sh at pinned commits — see SOURCES.md)
+h3-ecosystem/H3-AutoVideo-Skillpack/
+h3-ecosystem/video-to-h3-prompt/
+h3-ecosystem/audio-lyric-splitter/
+h3-ecosystem/video-forge/
+h3-ecosystem/infinite-creation/
+ugc-tools/syncnet_python/
+ugc-tools/syncnet_tmp/
+ugc-tools/syncnet_work/
+ugc-tools/guides/grok-imagine-prompt-1.5-guide/
+ugc-tools/guides/awesome-grok-imagine-1-5-prompts/
+ugc-tools/varg/
+ugc-tools/skills/
+
+# model weights
+*.model
+!ugc-kit/tools/.argos/**
+*.pth
+*.onnx
+*.safetensors
+*.ckpt
+
+# raw media / intermediates
+**/segments/
+**/joined_raw.*
+*.wav
+ugc-kit/samples/*/qc/final/
+ugc-kit/samples/*/qc/seg*_take*/
+ugc-kit/samples/*/qc/dense/
+
+# setup log
+setup_run.log
+ugc-kit/samples/lace_set_v1/lace_set_v1.mp4

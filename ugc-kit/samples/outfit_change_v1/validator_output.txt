@@ -1,0 +1,16 @@
+== task/project.json (mode=ugc, all 3 generated prompts)
+PROMPT VALIDATION OK (1 file(s))
+exit 0
+== project_dance_gate.json (mode=dance: choreography ledger + entry-state gates)
+PROMPT VALIDATION OK (1 file(s))
+exit 0
+== check_composition catalogs
+CATALOGS VERIFIED: 7 个目录，680 个编号（原编号 558，索引别名 122）——每个锚点都是库中唯一标题，每条引句都是该节逐字原文，原编号全部在库内，别名不与库内编号重合。
+== manual: CJK=0, <d> tags=0, degrees/metres=none
+prompts/seg1_gen.txt:0
+prompts/seg1_gen_take2.txt:0
+prompts/seg2_gen.txt:0
+prompts/seg1_gen.txt:0
+prompts/seg1_gen_take2.txt:0
+prompts/seg2_gen.txt:0
+none

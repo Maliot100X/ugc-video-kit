@@ -1,0 +1,12 @@
+10.000s, 16:9, photorealistic live-action cinematic film, Taisho-era Japan. <IMAGE_0> = cast lineup, sole authority for faces, hair, costumes and prop appearance: LEFT = Tanjiro, SECOND = Nezuko, THIRD = Zenitsu, RIGHT = Inosuke. Never redesign, merge, swap or duplicate them. WORLD (same in all shots): straight packed-earth street, two-story dark-timber machiya with grey tiled roofs, red-white paper lanterns, one telegraph pole, alleys; street runs east-west. CANON: Nezuko never in direct sunlight, bamboo muzzle always on, kicks only; Zenitsu fights only asleep; no blood or gore; slain demons crumble to ash. CAMERA LAW: one real camera, one continuous take, no cuts, no digital zoom, no orbit, no angle numbers; camera moves only when a written action triggers it, on the same timestamp. MUSIC: 96 BPM, beat 0.625s, bar 2.5s; downbeats 0.000/2.500/5.000/7.500. No dialogue, no text on screen, not anime, not CGI. SHOT 1/6 SCENT AT SUNSET. Cast: Tanjiro only (Nezuko hidden in box). Light: low orange sun behind him in the west; sun drops behind roofs at 8.750, blue dusk.
+PROPS: sword SHEATHED at left hip all shot (never drawn); wooden box ON HIS BACK, door CLOSED, Nezuko inside.
+TIMELINE:
+0.000-2.500 already mid-stride walking toward camera, footfall every beat, left hand on box strap; box bumps on 2.500.
+2.500-3.125 stride shortens, feet plant 3.125.
+3.125-4.375 long inhale, head snaps toward a dark alley on screen right at 3.750, earrings swing, eyes lock 4.375.
+4.375-6.250 knees sink, right hand grips hilt at 5.000, blade stays sheathed; holds ready stance, two breaths.
+6.250-8.125 left palm lands softly on the box side at 6.875, looks back at it, small nod 7.500, looks forward 8.125.
+8.125-10.000 sun sets 8.750; decisive right-foot step toward alley and lens at 9.375.
+CAMERA: START center of road 3m in front of him, lens at his chest height, aimed at chest and face, backlit. PATH: operator walks backward at his walking speed keeping head-to-knee framing, decelerates from 2.500, stops when his feet plant at 3.125 (about 2m away); locked to the end. TRIGGER: his walk / his stop. END: same spot, chest height. FRAMING: waist-up, hand on hilt, hand on box, alley glow behind.
+AUDIO: shakuhachi over koto, soft taiko 0.000 & 2.500, shamisen pluck 3.750, wood clap 5.000, koto harmonic 6.875, string swell 7.500.
+EXIT HOOK: blue dusk, weight arriving on forward right foot, hand on sheathed hilt, palm on box, eyes on the alley.

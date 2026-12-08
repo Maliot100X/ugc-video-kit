@@ -1,0 +1,12 @@
+/home/box/.cache/uv/archive-v0/YrVzyyy5F8J1F3jZ/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/home/box/.cache/uv/archive-v0/YrVzyyy5F8J1F3jZ/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+[00:00.000 --> 00:02.400]  Okay, hoodie girl to date night watch.
+[00:02.860 --> 00:05.660]  This black satin slip dress, look how it moves.
+[00:06.260 --> 00:08.940]  It's so soft and the straps adjust
+[00:09.740 --> 00:11.860]  and these gloves go past the elbow.
+[00:12.440 --> 00:13.040]  Give me one sec.
+[00:00.000 --> 00:05.820]  Okay. Same girl. See how the satin just falls? And the back. Look.
+[00:08.960 --> 00:13.140]  Hoodie's my lazy day. This is my going out me. Want the link? Comment satin.
+done

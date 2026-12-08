@@ -1,0 +1,2 @@
+name,group,path,crop,detected,n_faces,pass,det_score,face_w,face_h,yaw,pitch,roll,emb_norm,sim_ref,verdict_ref
+seg2_start_crop_tight,all,seg2_start_crop_tight.jpg,,1,1,640,0.834,307,405,-3.1,-7.5,-19.3,19.43,0.7209,same

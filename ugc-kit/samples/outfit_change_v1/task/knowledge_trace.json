@@ -1,0 +1,17 @@
+{"chains":[
+{"id":"K139","source":"dance-motion-chain-h3.md:3242 《青花瓷翻唱》00:3.6-7.6s","reason":"talking micro-activity for the spoken hook"},
+{"id":"K185","source":"dance-motion-chain-h3.md:3606 《韩立代为师看看》00.0-03.0s","reason":"talk-to-camera prop showcase: item swings in first, free arm presents"},
+{"id":"K166","source":"dance-motion-chain-h3.md:3446 《春诗》28.0-31.2s","reason":"push item from chest toward lens, smile blooms (product to lens)"},
+{"id":"K169","source":"dance-motion-chain-h3.md:3474 《贵气纱裙》00.4-03.0s","reason":"pinch fabric, eyes rise to lens first"},
+{"id":"K242","source":"dance-motion-chain-h3.md:4069","reason":"sweep item up to cheek turned toward lens (gloves)"},
+{"id":"K280","source":"dance-motion-chain-h3.md:4382 《我的发》01.425-01.55s","reason":"occluder over frame = real jump-cut outfit change"},
+{"id":"K266","source":"dance-motion-chain-h3.md:4268 《杀杀杀》05.25-05.62s","reason":"blur seam hides the cut"},
+{"id":"K349","source":"BATCH5_单文件版_D002-D015.md:1082","reason":"arms fall open to show the outfit around the change cut"},
+{"id":"K170","source":"dance-motion-chain-h3.md:3480 《贵气纱裙》05.8-09.2s","reason":"hands slide down drapery waist to hips"},
+{"id":"K320","source":"dance-motion-chain-h3.md:4707 《热舞计划》00.03-01.09s","reason":"turn with hair inertia to show the back, look back"},
+{"id":"K248","source":"dance-motion-chain-h3.md:4120 《香槟纱》08.2-10.6s","reason":"hair tuck, gaze drops and flicks to lens"},
+{"id":"K195","source":"dance-motion-chain-h3.md:3687 《乱码 B·沙发》0-2.3s","reason":"hand on chest, lean toward camera"},
+{"id":"K74","source":"dance-motion-chain-h3.md:2761 《旗袍夜景》00:15.7-16.8s","reason":"wink into toothy smile held to the end"}],
+"templates":["J8 V7 :2154","J9 V8 :2186","J10 V9 :2207","E10 :848","E5 :742","I.0/I.1/I.22 (chapter I)","H0 :931"],
+"case_studies":["010 snap-lock","012 lamp-rhythm A/B","017 sock right-entry","018 contact-cut six looks","033 purple cat-ear bedroom","009 cos swap"],
+"environment_reconstructed_by_text": false}

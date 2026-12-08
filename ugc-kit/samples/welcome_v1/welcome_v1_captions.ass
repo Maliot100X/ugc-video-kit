@@ -1,0 +1,19 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1088
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TT,Montserrat,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,6,2,2,90,90,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.28,0:00:02.01,TT,,0,0,0,,Hey, come here for a sec,
+Dialogue: 0,0:00:02.86,0:00:03.95,TT,,0,0,0,,Welcome to my page.
+Dialogue: 0,0:00:04.72,0:00:08.21,TT,,0,0,0,,It's all girls' clothing, cute everyday pieces I'd actually wear.
+Dialogue: 0,0:00:10.30,0:00:12.67,TT,,0,0,0,,This cream hoodie is so soft,
+Dialogue: 0,0:00:13.14,0:00:14.65,TT,,0,0,0,,I basically live in it.
+Dialogue: 0,0:00:15.42,0:00:16.79,TT,,0,0,0,,So follow along, okay?
+Dialogue: 0,0:00:17.38,0:00:18.87,TT,,0,0,0,,I'll post new drops soon.
